@@ -1,0 +1,58 @@
+\babel@toc {spanish}{}\relax 
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {1.1}{\ignorespaces Matriz comparativa entre herramientas de entrenamiento clínico actuales y la solución propuesta.}}{14}{table.caption.15}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {2.1}{\ignorespaces Matriz de cálculo del camino crítico para la planificación temporal.}}{20}{table.caption.16}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Funciones principales del sistema}}{24}{table.caption.21}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Caracterización de los usuarios}}{25}{table.caption.22}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces Componentes externos y su propósito}}{29}{table.4.1}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Requisitos funcionales: gestión de usuarios y acceso}}{30}{table.4.2}%
+\contentsline {table}{\numberline {4.3}{\ignorespaces Requisitos funcionales: administración institucional}}{31}{table.4.3}%
+\contentsline {table}{\numberline {4.4}{\ignorespaces Requisitos funcionales: gestión académica}}{32}{table.4.4}%
+\contentsline {table}{\numberline {4.5}{\ignorespaces Requisitos funcionales: gestión de casos clínicos y guías de referencia}}{33}{table.4.5}%
+\contentsline {table}{\numberline {4.6}{\ignorespaces Requisitos funcionales: resolución del caso}}{35}{table.4.6}%
+\contentsline {table}{\numberline {4.7}{\ignorespaces Requisitos funcionales: evaluación y retroalimentación}}{36}{table.4.7}%
+\contentsline {table}{\numberline {4.8}{\ignorespaces Requisitos funcionales: progreso y seguimiento}}{37}{table.4.8}%
+\contentsline {table}{\numberline {4.9}{\ignorespaces Catálogo de casos de uso por actor, requisitos y datos principales}}{44}{table.4.9}%
+\contentsline {table}{\numberline {4.10}{\ignorespaces Especificación detallada del caso de uso CU-01}}{44}{table.4.10}%
+\contentsline {table}{\numberline {4.11}{\ignorespaces Especificación detallada del caso de uso CU-11}}{45}{table.4.11}%
+\contentsline {table}{\numberline {4.12}{\ignorespaces Especificación detallada de los casos de uso CU-15 y CU-18}}{46}{table.4.12}%
+\contentsline {table}{\numberline {4.13}{\ignorespaces Resumen de módulos del modelo de datos}}{48}{table.4.13}%
+\contentsline {table}{\numberline {4.14}{\ignorespaces Trazabilidad entre requisitos funcionales y tablas del modelo (RF-01 a RF-17)}}{50}{table.4.14}%
+\contentsline {table}{\numberline {4.15}{\ignorespaces Trazabilidad entre requisitos funcionales y tablas del modelo (RF-18 a RF-33)}}{51}{table.4.15}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {5.1}{\ignorespaces Presupuesto temporalizado por tareas del ciclo de investigación}}{59}{table.caption.40}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {B.1}{\ignorespaces Diccionario de datos: \texttt {perfil\_\allowbreak {}usuario}}}{74}{table.B.1}%
+\contentsline {table}{\numberline {B.2}{\ignorespaces Diccionario de datos: \texttt {dominio\_\allowbreak {}institucional}}}{74}{table.B.2}%
+\contentsline {table}{\numberline {B.3}{\ignorespaces Diccionario de datos: \texttt {carrera}}}{74}{table.B.3}%
+\contentsline {table}{\numberline {B.4}{\ignorespaces Diccionario de datos: \texttt {asignatura}}}{75}{table.B.4}%
+\contentsline {table}{\numberline {B.5}{\ignorespaces Diccionario de datos: \texttt {docente\_\allowbreak {}asignatura}}}{75}{table.B.5}%
+\contentsline {table}{\numberline {B.6}{\ignorespaces Diccionario de datos: \texttt {seccion}}}{75}{table.B.6}%
+\contentsline {table}{\numberline {B.7}{\ignorespaces Diccionario de datos: \texttt {inscripcion}}}{75}{table.B.7}%
+\contentsline {table}{\numberline {B.8}{\ignorespaces Diccionario de datos: \texttt {asignacion\_\allowbreak {}caso}}}{76}{table.B.8}%
+\contentsline {table}{\numberline {B.9}{\ignorespaces Diccionario de datos: \texttt {respuesta\_\allowbreak {}asignacion}}}{76}{table.B.9}%
+\contentsline {table}{\numberline {B.10}{\ignorespaces Diccionario de datos: \texttt {tema\_\allowbreak {}clinico}}}{76}{table.B.10}%
+\contentsline {table}{\numberline {B.11}{\ignorespaces Diccionario de datos: \texttt {caso}}}{77}{table.B.11}%
+\contentsline {table}{\numberline {B.12}{\ignorespaces Diccionario de datos: \texttt {caso\_\allowbreak {}tema}}}{77}{table.B.12}%
+\contentsline {table}{\numberline {B.13}{\ignorespaces Diccionario de datos: \texttt {version\_\allowbreak {}caso}}}{77}{table.B.13}%
+\contentsline {table}{\numberline {B.14}{\ignorespaces Diccionario de datos: \texttt {categoria\_\allowbreak {}ficha}}}{78}{table.B.14}%
+\contentsline {table}{\numberline {B.15}{\ignorespaces Diccionario de datos: \texttt {hecho\_\allowbreak {}clinico}}}{78}{table.B.15}%
+\contentsline {table}{\numberline {B.16}{\ignorespaces Diccionario de datos: \texttt {formulacion\_\allowbreak {}hecho}}}{78}{table.B.16}%
+\contentsline {table}{\numberline {B.17}{\ignorespaces Diccionario de datos: \texttt {alternativa}}}{79}{table.B.17}%
+\contentsline {table}{\numberline {B.18}{\ignorespaces Diccionario de datos: \texttt {alternativa\_\allowbreak {}hecho}}}{79}{table.B.18}%
+\contentsline {table}{\numberline {B.19}{\ignorespaces Diccionario de datos: \texttt {guia\_\allowbreak {}clinica}}}{79}{table.B.19}%
+\contentsline {table}{\numberline {B.20}{\ignorespaces Diccionario de datos: \texttt {apartado\_\allowbreak {}guia}}}{80}{table.B.20}%
+\contentsline {table}{\numberline {B.21}{\ignorespaces Diccionario de datos: \texttt {intento}}}{80}{table.B.21}%
+\contentsline {table}{\numberline {B.22}{\ignorespaces Diccionario de datos: \texttt {interaccion}}}{80}{table.B.22}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {C.1}{\ignorespaces Información General de GNU/Linux}}{87}{table.caption.42}%
+\contentsline {table}{\numberline {C.2}{\ignorespaces Ejemplo tabla con barras}}{87}{table.caption.43}%
+\contentsline {table}{\numberline {C.3}{\ignorespaces Ejemplo tabla con barras}}{88}{table.caption.44}%
+\contentsline {table}{\numberline {C.4}{\ignorespaces Títulos de varias columnas y filas}}{88}{table.caption.45}%

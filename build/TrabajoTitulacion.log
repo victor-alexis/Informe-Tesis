@@ -1,0 +1,4510 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.12.19)  20 DEC 2026 10:35
+entering extended mode
+ restricted \write18 enabled.
+ file:line:error style messages enabled.
+ %&-line parsing enabled.
+**./TrabajoTitulacion.tex
+(TrabajoTitulacion.tex
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-11-26>
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/base\report.cls
+Document Class: report 2026-06-04 v1.4n Standard LaTeX document class
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/base\size12.clo
+File: size12.clo 2026-06-04 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count276
+\c@chapter=\count277
+\c@section=\count278
+\c@subsection=\count279
+\c@subsubsection=\count280
+\c@paragraph=\count281
+\c@subparagraph=\count282
+\c@figure=\count283
+\c@table=\count284
+\abovecaptionskip=\skip50
+\belowcaptionskip=\skip51
+\bibindent=\dimen150
+)
+(Macros.tex
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLa
+TeX and XeLaTeX
+\babel@savecnt=\count285
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
+ne 2100.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
+ne 2102.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
+e 2104.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
+e 2105.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
+on input line 2106.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
+on input line 2108.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
+on input line 2133.
+\U@D=\dimen151
+\l@unhyphenated=\language79
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count286
+Package babel Info: Configuration files are deprecated, as
+(babel)             they can break document portability.
+(babel)             Reported on input line 4357.
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
+ babel
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/es\babel
+-spanish.tex)
+Package babel Info: Importing font and identification data for 'spanish'
+(babel)             from babel-es.ini. Reported on input line 4485.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/babel-spanish\spanish.l
+df
+Language: spanish.ldf 2021/05/27 v5.0q Spanish support from the babel system
+\es@quottoks=\toks17
+\es@quotdepth=\count287
+Package babel Info: Making " an active character on input line 570.
+Package babel Info: Making . an active character on input line 675.
+Package babel Info: Making < an active character on input line 722.
+Package babel Info: Making > an active character on input line 722.
+))
+LaTeX Encoding Info:    Redeclaring text command \guillemotleft (encoding OT1) 
+on input line 20.
+LaTeX Encoding Info:    Redeclaring text command \guillemotright (encoding OT1)
+ on input line 20.
+ (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/roboto\roboto.sty
+Package: roboto 2022/09/10 (Bob Tennent) Supports Roboto fonts for all LaTeX en
+gines.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifxetex.sty
+Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2026/11/17 v1.0h TeX engine tests
+))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifluatex.sty
+Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
+Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
+\XKV@toks=\toks18
+\XKV@tempa@toks=\toks19
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\keyval.tex))
+\XKV@depth=\count288
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+)) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
+Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2026-07-31 v2.2a Standard LaTeX package
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/fontaxes\fontaxes.sty
+Package: fontaxes 2026-01-02 v2.0.2 Font selection axes (deprecated)
+Applying: [2024-11-01] Use figureversions if present on input line 74.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/figureversions\figureve
+rsions.sty
+Package: figureversions 2025-04-29 v1.0.1 Figure versions
+)
+Already applied: [0000-00-00] Fall back to v1 on input line 76.
+))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2026/11/24 v6.3a Page Geometry
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2026/10/27 v1.7 ifvtex compatibility package
+)
+\Gm@cnth=\count289
+\Gm@cntv=\count290
+\c@Gm@tempcnt=\count291
+\Gm@bindingoffset=\dimen152
+\Gm@wd@mp=\dimen153
+\Gm@odd@mp=\dimen154
+\Gm@even@mp=\dimen155
+\Gm@layoutwidth=\dimen156
+\Gm@layoutheight=\dimen157
+\Gm@layouthoffset=\dimen158
+\Gm@layoutvoffset=\dimen159
+\Gm@dimlist=\toks20
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.sty
+Package: setspace 2022/12/04 v6.7b set line spacing
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2026-06-26 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+fg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen160
+\Gin@req@width=\dimen161
+) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2026-08-26 v2.18e AMS math features
+\@mathmargin=\skip52
+For additional information on amsmath, use the `?' option.
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2026/06/26 v2.01 AMS text
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks21
+\ex@=\dimen162
+))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen163
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count292
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count293
+\leftroot@=\count294
+LaTeX Info: Redefining \overline on input line 370.
+LaTeX Info: Redefining \colon on input line 381.
+\classnum@=\count295
+\DOTSCASE@=\count296
+LaTeX Info: Redefining \ldots on input line 467.
+LaTeX Info: Redefining \dots on input line 470.
+LaTeX Info: Redefining \cdots on input line 591.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 693.
+LaTeX Info: Redefining \Big on input line 694.
+LaTeX Info: Redefining \bigg on input line 695.
+LaTeX Info: Redefining \Bigg on input line 696.
+\big@size=\dimen164
+LaTeX Font Info:    Redeclaring font encoding OML on input line 714.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 715.
+\macc@depth=\count297
+LaTeX Info: Redefining \bmod on input line 876.
+LaTeX Info: Redefining \pmod on input line 881.
+LaTeX Info: Redefining \smash on input line 911.
+LaTeX Info: Redefining \relbar on input line 941.
+LaTeX Info: Redefining \Relbar on input line 942.
+\c@MaxMatrixCols=\count298
+\dotsspace@=\muskip17
+\c@parentequation=\count299
+\dspbrk@lvl=\count300
+\tag@help=\toks22
+\row@=\count301
+\column@=\count302
+\maxfields@=\count303
+\andhelp@=\toks23
+\eqnshift@=\dimen165
+\alignsep@=\dimen166
+\tagshift@=\dimen167
+\tagwidth@=\dimen168
+\totwidth@=\dimen169
+\lineht@=\dimen170
+\@envbody=\toks24
+\multlinegap=\skip53
+\multlinetaggap=\skip54
+\mathdisplay@stack=\toks25
+LaTeX Info: Redefining \[ on input line 2937.
+LaTeX Info: Redefining \] on input line 2938.
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsthm.sty
+Package: amsthm 2020/05/29 v2.20.6
+\thm@style=\toks26
+\thm@bodyfont=\toks27
+\thm@headfont=\toks28
+\thm@notefont=\toks29
+\thm@headpunct=\toks30
+\thm@preskip=\skip55
+\thm@postskip=\skip56
+\thm@headsep=\skip57
+\dth@everypar=\toks31
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\color.sty
+Package: color 2026-05-17 v1.3f Standard LaTeX Color (DPC)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: pdftex.def on input line 149.
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
+Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2026/06/26 v2.7b Tabular extension package (FMi)
+\col@sep=\dimen171
+\ar@mcellbox=\box55
+\extrarowheight=\dimen172
+\NC@list=\toks32
+\extratabsurround=\skip58
+\backup@length=\skip59
+\ar@cellbox=\box56
+)
+new hooks used!!
+\minrowclearance=\skip60
+\rownum=\count304
+) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/tools\multicol.sty
+Package: multicol 2026/06/26 v2.0b multicolumn formatting (FMi)
+\c@tracingmulticols=\count305
+\mult@box=\box57
+\multicol@leftmargin=\dimen173
+\c@unbalance=\count306
+\c@collectmore=\count307
+\doublecol@number=\count308
+\multicoltolerance=\count309
+\multicolpretolerance=\count310
+\full@width=\dimen174
+\page@free=\dimen175
+\premulticols=\dimen176
+\postmulticols=\dimen177
+\multicolsep=\skip61
+\multicolbaselineskip=\skip62
+\partial@page=\box58
+\last@line=\box59
+\mc@boxedresult=\box60
+\maxbalancingoverflow=\dimen178
+\mult@rightbox=\box61
+\mult@grightbox=\box62
+\mult@firstbox=\box63
+\mult@gfirstbox=\box64
+\@tempa=\box65
+\@tempa=\box66
+\@tempa=\box67
+\@tempa=\box68
+\@tempa=\box69
+\@tempa=\box70
+\@tempa=\box71
+\@tempa=\box72
+\@tempa=\box73
+\@tempa=\box74
+\@tempa=\box75
+\@tempa=\box76
+\@tempa=\box77
+\@tempa=\box78
+\@tempa=\box79
+\@tempa=\box80
+\@tempa=\box81
+\@tempa=\box82
+\@tempa=\box83
+\@tempa=\box84
+\@tempa=\box85
+\@tempa=\box86
+\@tempa=\box87
+\@tempa=\box88
+\@tempa=\box89
+\@tempa=\box90
+\@tempa=\box91
+\@tempa=\box92
+\@tempa=\box93
+\@tempa=\box94
+\@tempa=\box95
+\@tempa=\box96
+\@tempa=\box97
+\@tempa=\box98
+\@tempa=\box99
+\@tempa=\box100
+\c@minrows=\count311
+\c@columnbadness=\count312
+\c@finalcolumnbadness=\count313
+\last@try=\dimen179
+\multicolovershoot=\dimen180
+\multicolundershoot=\dimen181
+\mult@nat@firstbox=\box101
+\colbreak@box=\box102
+\mc@col@check@num=\count314
+\g__mc_curr_col_int=\count315
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count316
+\float@exts=\toks33
+\float@box=\box103
+\@float@everytoks=\toks34
+\@floatcapt=\box104
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
+\lst@mode=\count317
+\lst@gtempboxa=\box105
+\lst@token=\toks35
+\lst@length=\count318
+\lst@currlwidth=\dimen182
+\lst@column=\count319
+\lst@pos=\count320
+\lst@lostspace=\dimen183
+\lst@width=\dimen184
+\lst@newlines=\count321
+\lst@lineno=\count322
+\lst@maxwidth=\dimen185
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
+File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+\c@lstnumber=\count323
+\lst@skipnumbers=\count324
+\lst@framebox=\box106
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
+File: listings.cfg 2025/11/14 1.11b listings configuration
+))
+Package: listings 2025/11/14 1.11b (Carsten Heinz)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/sidecap\sidecap.sty
+Package: sidecap 2023/01/24 v1.7a SideCap Package (RN/HjG)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+Package: ifthen 2026-06-01 v1.1e Standard LaTeX ifthen package (DPC)
+)
+\SC@BOXWD=\dimen186
+\SC@CAPWD=\dimen187
+\SC@tempdima=\dimen188
+\SC@tempdimb=\dimen189
+\c@SC@C=\count325
+\SC@BOX=\box107
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/tools\xspace.sty
+Package: xspace 2014/10/28 v1.13 Space after command names (DPC,MH)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/eepic\epic.sty
+Enhancements to Picture Environment. Version 1.2 - Released June 1, 1986
+\@@multicnt=\count326
+\d@lta=\count327
+\@delta=\dimen190
+\@@delta=\dimen191
+\@gridcnt=\count328
+\@joinkind=\count329
+\@dotgap=\dimen192
+\@ddotgap=\dimen193
+\@x@diff=\count330
+\@y@diff=\count331
+\x@diff=\dimen194
+\y@diff=\dimen195
+\@dotbox=\box108
+\num@segments=\count332
+\num@segmentsi=\count333
+\@datafile=\read3
+) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/eepic\eepic.sty
+Extension to Epic and LaTeX. Version 1.1e - Released Dec 21, 1999
+\@gphlinewidth=\count334
+\@eepictcnt=\count335
+\@tempdimc=\dimen196
+\maxovaldiam=\dimen197
+\@filltype=\box109
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/algorithms\algorithm.st
+y
+Package: algorithm 2009/08/24 v0.1 Document Style `algorithm' - floating enviro
+nment
+\@float@every@algorithm=\toks36
+\c@algorithm=\count336
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/algorithmicx\algpseudoc
+ode.sty
+Package: algpseudocode 
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/algorithmicx\algorithmi
+cx.sty
+Package: algorithmicx 2005/04/27 v1.2 Algorithmicx
+
+Document Style algorithmicx 1.2 - a greatly improved `algorithmic' style
+\c@ALG@line=\count337
+\c@ALG@rem=\count338
+\c@ALG@nested=\count339
+\ALG@tlm=\skip63
+\ALG@thistlm=\skip64
+\c@ALG@Lnr=\count340
+\c@ALG@blocknr=\count341
+\c@ALG@storecount=\count342
+\c@ALG@tmpcounter=\count343
+\ALG@tmplength=\skip65
+)
+Document Style - pseudocode environments for use with the `algorithmicx' style
+) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\enitkv@toks@=\toks37
+\labelindent=\skip66
+\enit@outerparindent=\dimen198
+\enit@toks=\toks38
+\enit@inbox=\box110
+\enit@count@id=\count344
+\enitdp@description=\count345
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape-nom
+etadata.sty
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
+F (HO)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/caption\subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen199
+\captionmargin=\dimen256
+\caption@leftmargin=\dimen257
+\caption@rightmargin=\dimen258
+\caption@width=\dimen259
+\caption@indent=\dimen260
+\caption@parindent=\dimen261
+\caption@hangindent=\dimen262
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count346
+\c@continuedfloat=\count347
+Package caption Info: float package is loaded.
+Package caption Info: listings package is loaded.
+Package caption Info: sidecap package is loaded.
+)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count348
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count349
+)
+==> First Aid for subcaption.sty applied!
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.sty
+Package: csquotes 2026-05-19 v5.2p context-sensitive quotations (JAW)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count350
+)
+\csq@reset=\count351
+\csq@gtype=\count352
+\csq@glevel=\count353
+\csq@qlevel=\count354
+\csq@maxlvl=\count355
+\csq@tshold=\count356
+\csq@ltx@everypar=\toks39
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.def
+File: csquotes.def 2026-05-19 v5.2p csquotes generic definitions (JAW)
+)
+Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
+Package csquotes Info: ... configuration file loaded successfully.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.cfg
+File: csquotes.cfg 
+)) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.st
+y
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen263
+\lightrulewidth=\dimen264
+\cmidrulewidth=\dimen265
+\belowrulesep=\dimen266
+\belowbottomsep=\dimen267
+\aboverulesep=\dimen268
+\abovetopsep=\dimen269
+\cmidrulesep=\dimen270
+\cmidrulekern=\dimen271
+\defaultaddspace=\dimen272
+\@cmidla=\count357
+\@cmidlb=\count358
+\@aboverulesep=\dimen273
+\@belowrulesep=\dimen274
+\@thisruleclass=\count359
+\@lastruleclass=\count360
+\@thisrulewidth=\dimen275
+) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/wrapfig\wrapfig.sty
+\wrapoverhang=\dimen276
+\WF@size=\dimen277
+\c@WF@wrappedlines=\count361
+\WF@box=\box111
+\WF@everypar=\toks40
+Package: wrapfig 2003/01/31  v 3.6
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/units\units.sty
+Package: units 1998/08/04 v0.9b Typesetting units
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/units\nicefrac.sty
+Package: nicefrac 1998/08/04 v0.9b Nice fractions
+\L@UnitsRaiseDisplaystyle=\skip67
+\L@UnitsRaiseTextstyle=\skip68
+\L@UnitsRaiseScriptstyle=\skip69
+))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.
+sty
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.st
+y
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-common.tex
+\pgfutil@everybye=\toks41
+\pgfutil@tempdima=\dimen278
+\pgfutil@tempdimb=\dimen279
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+-latex.def
+\pgfutil@abb=\box112
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
+code.tex
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2026-08-01 v3.1.12 (3.1.12)
+))
+Package: pgf 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.
+sty
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.
+sty
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s.code.tex
+Package: pgfsys 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+.code.tex
+\pgfkeys@pathtoks=\toks42
+\pgfkeys@temptoks=\toks43
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+libraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks44
+))
+\pgf@x=\dimen280
+\pgf@y=\dimen281
+\pgf@xa=\dimen282
+\pgf@ya=\dimen283
+\pgf@xb=\dimen284
+\pgf@yb=\dimen285
+\pgf@xc=\dimen286
+\pgf@yc=\dimen287
+\pgf@xd=\dimen288
+\pgf@yd=\dimen289
+\w@pgf@writea=\write3
+\r@pgf@reada=\read4
+\c@pgf@counta=\count362
+\c@pgf@countb=\count363
+\c@pgf@countc=\count364
+\c@pgf@countd=\count365
+\t@pgf@toka=\toks45
+\t@pgf@tokb=\toks46
+\t@pgf@tokc=\toks47
+\pgf@sys@id@count=\count366
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
+fg
+File: pgf.cfg 2026-08-01 v3.1.12 (3.1.12)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-pdftex.def
+File: pgfsys-pdftex.def 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+s-common-pdf.def
+File: pgfsys-common-pdf.def 2026-08-01 v3.1.12 (3.1.12)
+)))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+ssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfsyssoftpath@smallbuffer@items=\count367
+\pgfsyssoftpath@bigbuffer@items=\count368
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+sprotocol.code.tex
+File: pgfsysprotocol.code.tex 2026-08-01 v3.1.12 (3.1.12)
+))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+LaTeX Info: Redefining \color on input line 762.
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+e.code.tex
+Package: pgfcore 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
+.tex
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.
+code.tex)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparse
+r.code.tex
+\pgfmath@dimen=\dimen290
+\pgfmath@count=\count369
+\pgfmath@box=\box113
+\pgfmath@toks=\toks48
+\pgfmath@stack@operand=\toks49
+\pgfmath@stack@operation=\toks50
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.code.tex)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.basic.code.tex)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.trigonometric.code.tex)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.random.code.tex)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.comparison.code.tex)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.base.code.tex)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.round.code.tex)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.misc.code.tex)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+ions.integerarithmetics.code.tex)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.
+code.tex)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat
+.code.tex
+\c@pgfmathroundto@lastzeros=\count370
+))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.
+tex)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epoints.code.tex
+File: pgfcorepoints.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@picminx=\dimen291
+\pgf@picmaxx=\dimen292
+\pgf@picminy=\dimen293
+\pgf@picmaxy=\dimen294
+\pgf@pathminx=\dimen295
+\pgf@pathmaxx=\dimen296
+\pgf@pathminy=\dimen297
+\pgf@pathmaxy=\dimen298
+\pgf@xx=\dimen299
+\pgf@xy=\dimen300
+\pgf@yx=\dimen301
+\pgf@yy=\dimen302
+\pgf@zx=\dimen303
+\pgf@zy=\dimen304
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@path@lastx=\dimen305
+\pgf@path@lasty=\dimen306
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathusage.code.tex
+File: pgfcorepathusage.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@shorten@end@additional=\dimen307
+\pgf@shorten@start@additional=\dimen308
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+escopes.code.tex
+File: pgfcorescopes.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfpic=\box114
+\pgf@hbox=\box115
+\pgf@layerbox@main=\box116
+\pgf@picture@serial@count=\count371
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+egraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgflinewidth=\dimen309
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransformations.code.tex
+File: pgfcoretransformations.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@pt@x=\dimen310
+\pgf@pt@y=\dimen311
+\pgf@pt@temp=\dimen312
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+equick.code.tex
+File: pgfcorequick.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eobjects.code.tex
+File: pgfcoreobjects.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+earrows.code.tex
+File: pgfcorearrows.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfarrowsep=\dimen313
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eshade.code.tex
+File: pgfcoreshade.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@max=\dimen314
+\pgf@sys@shading@range@num=\count372
+\pgf@shadingcount=\count373
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eimage.code.tex
+File: pgfcoreimage.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+eexternal.code.tex
+File: pgfcoreexternal.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfexternal@startupbox=\box117
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+elayers.code.tex
+File: pgfcorelayers.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+etransparency.code.tex
+File: pgfcoretransparency.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+epatterns.code.tex
+File: pgfcorepatterns.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+erdf.code.tex
+File: pgfcorerdf.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+shapes.code.tex
+File: pgfmoduleshapes.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfnodeparttextbox=\box118
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+plot.code.tex
+File: pgfmoduleplot.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-0-65.sty
+Package: pgfcomp-version-0-65 2026-08-01 v3.1.12 (3.1.12)
+\pgf@nodesepstart=\dimen315
+\pgf@nodesepend=\dimen316
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+mp-version-1-18.sty
+Package: pgfcomp-version-1-18 2026-08-01 v3.1.12 (3.1.12)
+))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.st
+y
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.s
+ty
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+.code.tex))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
+.tex))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.
+code.tex
+Package: pgffor 2026-08-01 v3.1.12 (3.1.12)
+\pgffor@iter=\dimen317
+\pgffor@skip=\dimen318
+\pgffor@stack=\toks51
+\pgffor@toks=\toks52
+))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z\tikz.code.tex
+Package: tikz 2026-08-01 v3.1.12 (3.1.12)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+aryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgf@plot@mark@count=\count374
+\pgfplotmarksize=\dimen319
+)
+\tikz@lastx=\dimen320
+\tikz@lasty=\dimen321
+\tikz@lastxsaved=\dimen322
+\tikz@lastysaved=\dimen323
+\tikz@lastmovetox=\dimen324
+\tikz@lastmovetoy=\dimen325
+\tikzleveldistance=\dimen326
+\tikzsiblingdistance=\dimen327
+\tikz@figbox=\box119
+\tikz@figbox@bg=\box120
+\tikz@tempbox=\box121
+\tikz@tempbox@bg=\box122
+\tikztreelevel=\count375
+\tikznumberofchildren=\count376
+\tikznumberofcurrentchild=\count377
+\tikz@fig@count=\count378
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+matrix.code.tex
+File: pgfmodulematrix.code.tex 2026-08-01 v3.1.12 (3.1.12)
+\pgfmatrixcurrentrow=\count379
+\pgfmatrixcurrentcolumn=\count380
+\pgf@matrix@numberofcolumns=\count381
+)
+\tikz@expandcount=\count382
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+z/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2026-08-01 v3.1.12 (3.1.12)
+)))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcolorbox.sty
+Package: tcolorbox 2026/05/28 version 6.10.0 text color boxes
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/tools\verbatim.sty
+Package: verbatim 2026-08-17 v1.5z LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks53
+\verbatim@line=\toks54
+\verbatim@in@stream=\read5
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/environ\environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/trimspaces\trimspaces.s
+ty
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+))
+\tcb@titlebox=\box123
+\tcb@upperbox=\box124
+\tcb@lowerbox=\box125
+\tcb@phantombox=\box126
+\c@tcbbreakpart=\count383
+\c@tcblayer=\count384
+\c@tcolorbox@number=\count385
+\l__tcobox_tmpa_box=\box127
+\l__tcobox_tmpa_dim=\dimen328
+\tcb@temp=\box128
+\tcb@temp=\box129
+\tcb@temp=\box130
+\tcb@temp=\box131
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/datetime\datetime.sty
+Package: datetime 2015/03/20 v2.60 Date Time Package
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/fmtcount\fmtcount.sty
+Package: fmtcount 2026/11/11 v3.13 Displaying the values of LaTeX counters (NT,
+VB,NE)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/fmtcount\fcprefix.sty
+Package: fcprefix 2012/09/28
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/fmtcount\fcnumparser.st
+y
+Package: fcnumparser 2017/06/15
+\fc@digit@counter=\count386
+))
+\c@padzeroesN=\count387
+\fc@tmpcatcode=\count388
+\@DT@modctr=\count389
+\@ordinalctr=\count390
+\@orgargctr=\count391
+\@strctr=\count392
+\@tmpstrctr=\count393
+\@DT@loopN=\count394
+\@DT@X=\count395
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/datetime\datetime-defau
+lts.sty
+Package: datetime-defaults 2013/09/10
+)
+\@day=\count396
+\@month=\count397
+\@year=\count398
+\c@HOUR=\count399
+\c@HOURXII=\count400
+\c@MINUTE=\count401
+\c@TOHOUR=\count402
+\c@TOMINUTE=\count403
+\c@SECOND=\count404
+\currenthour=\count405
+\currentminute=\count406
+\currentsecond=\count407
+Package datetime Info: No datetime.cfg file found, using default settings on in
+put line 308.
+\@dtctr=\count408
+\dayofyear=\count409
+\dayofweek=\count410
+LaTeX Info: Redefining \today on input line 736.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/datetime\dt-spanish.def
+File: dt-spanish.def 2013/09/10
+LaTeX Info: Redefining \datespanish on input line 85.
+)
+\dt@a=\toks55
+\dt@b=\toks56
+) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/cite\cite.sty
+LaTeX Info: Redefining \cite on input line 302.
+LaTeX Info: Redefining \nocite on input line 332.
+Package: cite 2015/02/27  v 5.5
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/tools\layout.sty
+Package: layout 2026-08-12 v1.2f Show layout parameters
+\oneinch=\count411
+\cnt@paperwidth=\count412
+\cnt@paperheight=\count413
+\cnt@hoffset=\count414
+\cnt@voffset=\count415
+\cnt@textheight=\count416
+\cnt@textwidth=\count417
+\cnt@topmargin=\count418
+\cnt@oddsidemargin=\count419
+\cnt@evensidemargin=\count420
+\cnt@headheight=\count421
+\cnt@headsep=\count422
+\cnt@marginparsep=\count423
+\cnt@marginparwidth=\count424
+\cnt@marginparpush=\count425
+\cnt@footskip=\count426
+\fheight=\count427
+\ref@top=\count428
+\ref@hoffset=\count429
+\ref@voffset=\count430
+\ref@head=\count431
+\ref@body=\count432
+\ref@foot=\count433
+\ref@margin=\count434
+\ref@marginwidth=\count435
+\ref@marginpar=\count436
+\Interval=\count437
+\ExtraYPos=\count438
+\PositionX=\count439
+\PositionY=\count440
+\ArrowLength=\count441
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/lipsum\lipsum.sty
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/l3keys2e\l3k
+eys2e.sty
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+Package: expl3 2026-11-26 L3 programming layer (loader) 
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\l3backend-pdft
+ex.def
+File: l3backend-pdftex.def 2026-11-26 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count442
+))
+Package: l3keys2e 2025-10-09 LaTeX2e option processing using LaTeX3 keys
+)
+Package: lipsum 2021-09-20 v2.7 150 paragraphs of Lorem Ipsum dummy text
+\g__lipsum_par_int=\count443
+\l__lipsum_a_int=\count444
+\l__lipsum_b_int=\count445
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/lipsum\lipsum.ltd.tex))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip70
+\multirow@cntb=\count446
+\multirow@dima=\skip71
+\bigstrutjot=\dimen329
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+Package: longtable 2026-10-05 v4.28 Multi-page Table package (DPC)
+\LTleft=\skip72
+\LTright=\skip73
+\LTpre=\skip74
+\LTpost=\skip75
+\LTchunksize=\count447
+\LTcapwidth=\dimen330
+\LT@head=\box132
+\LT@firsthead=\box133
+\LT@foot=\box134
+\LT@lastfoot=\box135
+\LT@gbox=\box136
+\LT@cols=\count448
+\LT@rows=\count449
+\c@LT@tables=\count450
+\c@LT@chunks=\count451
+\LT@p@ftn=\toks57
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/mdframed\mdframed.sty
+Package: mdframed 2013/07/01 1.9b: mdframed
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2026-10-27 v3.17 Key value format for package options (HO)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+))
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
+e.sty
+Package: xparse 2025-10-09 L3 Experimental document command parser
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-abspage.sty
+Package: zref-abspage 2026-09-16 v2.38 Module abspage for zref (HO)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/zref\zref-base.sty
+Package: zref-base 2026-09-16 v2.38 Module base for zref (HO)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+ty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+keys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+.sty
+Package: pdftexcmds 2026-10-28 v0.34 Utility functions of pdfTeX for LuaTeX (HO
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/etexcmds\etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/auxhook\auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+)
+Package zref Info: New property list: main on input line 772.
+Package zref Info: New property: default on input line 773.
+Package zref Info: New property: page on input line 774.
+)
+\c@abspage=\count452
+Package zref Info: New property: abspage on input line 68.
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/needspace\needspace.sty
+Package: needspace 2026/10/13 v1.3f reserve vertical space
+)
+\mdf@templength=\skip76
+\c@mdf@globalstyle@cnt=\count453
+\mdf@skipabove@length=\skip77
+\mdf@skipbelow@length=\skip78
+\mdf@leftmargin@length=\skip79
+\mdf@rightmargin@length=\skip80
+\mdf@innerleftmargin@length=\skip81
+\mdf@innerrightmargin@length=\skip82
+\mdf@innertopmargin@length=\skip83
+\mdf@innerbottommargin@length=\skip84
+\mdf@splittopskip@length=\skip85
+\mdf@splitbottomskip@length=\skip86
+\mdf@outermargin@length=\skip87
+\mdf@innermargin@length=\skip88
+\mdf@linewidth@length=\skip89
+\mdf@innerlinewidth@length=\skip90
+\mdf@middlelinewidth@length=\skip91
+\mdf@outerlinewidth@length=\skip92
+\mdf@roundcorner@length=\skip93
+\mdf@footenotedistance@length=\skip94
+\mdf@userdefinedwidth@length=\skip95
+\mdf@needspace@length=\skip96
+\mdf@frametitleaboveskip@length=\skip97
+\mdf@frametitlebelowskip@length=\skip98
+\mdf@frametitlerulewidth@length=\skip99
+\mdf@frametitleleftmargin@length=\skip100
+\mdf@frametitlerightmargin@length=\skip101
+\mdf@shadowsize@length=\skip102
+\mdf@extratopheight@length=\skip103
+\mdf@subtitleabovelinewidth@length=\skip104
+\mdf@subtitlebelowlinewidth@length=\skip105
+\mdf@subtitleaboveskip@length=\skip106
+\mdf@subtitlebelowskip@length=\skip107
+\mdf@subtitleinneraboveskip@length=\skip108
+\mdf@subtitleinnerbelowskip@length=\skip109
+\mdf@subsubtitleabovelinewidth@length=\skip110
+\mdf@subsubtitlebelowlinewidth@length=\skip111
+\mdf@subsubtitleaboveskip@length=\skip112
+\mdf@subsubtitlebelowskip@length=\skip113
+\mdf@subsubtitleinneraboveskip@length=\skip114
+\mdf@subsubtitleinnerbelowskip@length=\skip115
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/mdframed\md-frame-0.mdf
+File: md-frame-0.mdf 2013/07/01\ 1.9b: md-frame-0
+)
+\mdf@frametitlebox=\box137
+\mdf@footnotebox=\box138
+\mdf@splitbox@one=\box139
+\mdf@splitbox@two=\box140
+\mdf@splitbox@save=\box141
+\mdfsplitboxwidth=\skip116
+\mdfsplitboxtotalwidth=\skip117
+\mdfsplitboxheight=\skip118
+\mdfsplitboxdepth=\skip119
+\mdfsplitboxtotalheight=\skip120
+\mdfframetitleboxwidth=\skip121
+\mdfframetitleboxtotalwidth=\skip122
+\mdfframetitleboxheight=\skip123
+\mdfframetitleboxdepth=\skip124
+\mdfframetitleboxtotalheight=\skip125
+\mdffootnoteboxwidth=\skip126
+\mdffootnoteboxtotalwidth=\skip127
+\mdffootnoteboxheight=\skip128
+\mdffootnoteboxdepth=\skip129
+\mdffootnoteboxtotalheight=\skip130
+\mdftotallinewidth=\skip131
+\mdfboundingboxwidth=\skip132
+\mdfboundingboxtotalwidth=\skip133
+\mdfboundingboxheight=\skip134
+\mdfboundingboxdepth=\skip135
+\mdfboundingboxtotalheight=\skip136
+\mdf@freevspace@length=\skip137
+\mdf@horizontalwidthofbox@length=\skip138
+\mdf@verticalmarginwhole@length=\skip139
+\mdf@horizontalspaceofbox=\skip140
+\mdfsubtitleheight=\skip141
+\mdfsubsubtitleheight=\skip142
+\c@mdfcountframes=\count454
+
+****** mdframed patching \endmdf@trivlist
+
+****** -- success******
+
+\mdf@envdepth=\count455
+\c@mdf@env@i=\count456
+\c@mdf@env@ii=\count457
+\c@mdf@zref@counter=\count458
+Package zref Info: New property: mdf@pagevalue on input line 895.
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip143
+\f@nch@offset@elh=\skip144
+\f@nch@offset@erh=\skip145
+\f@nch@offset@olh=\skip146
+\f@nch@offset@orh=\skip147
+\f@nch@offset@elf=\skip148
+\f@nch@offset@erf=\skip149
+\f@nch@offset@olf=\skip150
+\f@nch@offset@orf=\skip151
+\f@nch@height=\skip152
+\f@nch@footalignment=\skip153
+\f@nch@widthL=\skip154
+\f@nch@widthC=\skip155
+\f@nch@widthR=\skip156
+\@temptokenb=\toks58
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2026-12-01 v7.01u Hypertext links for LaTeX
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+ty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/nameref\nameref.sty
+Package: nameref 2026-11-03 v2.60 Cross-referencing by name of section
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+lestring.sty
+Package: gettitlestring 2026/10/27 v1.6a Cleanup title references (HO)
+)
+\c@section@level=\count459
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+ty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen331
+\Hy@linkcounter=\count460
+\Hy@pagecounter=\count461
+ (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2026-12-01 v7.01u Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+) (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count462
+ (C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2026-12-01 v7.01u Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4198.
+Package hyperref Info: Link nesting OFF on input line 4203.
+Package hyperref Info: Hyper index ON on input line 4206.
+Package hyperref Info: Plain pages OFF on input line 4213.
+Package hyperref Info: Backreferencing OFF on input line 4218.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4465.
+\c@Hy@tempcnt=\count463
+LaTeX Info: Redefining \url on input line 4807.
+\XeTeXLinkMargin=\dimen332
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count464
+\Field@Width=\dimen333
+\Fld@charsize=\dimen334
+Package hyperref Info: Hyper figures OFF on input line 6093.
+Package hyperref Info: Link nesting OFF on input line 6098.
+Package hyperref Info: Hyper index ON on input line 6101.
+Package hyperref Info: backreferencing OFF on input line 6108.
+Package hyperref Info: Link coloring OFF on input line 6113.
+Package hyperref Info: Link coloring with OCG OFF on input line 6118.
+Package hyperref Info: PDF/A mode OFF on input line 6123.
+\Hy@abspage=\count465
+\c@Item=\count466
+\c@Hfootnote=\count467
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2026-12-01 v7.01u Hyperref driver for pdfTeX
+\HyAnn@Count=\count468
+\Fld@listcount=\count469
+\c@bookmark@seq@number=\count470
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+echeck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+ounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip157
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/eso-pic\eso-pic.sty
+Package: eso-pic 2026/05/31 v3.0e eso-pic (RN)
+\ESO@tempdima=\dimen335
+\ESO@tempdimb=\dimen336
+)
+\c@ejemplo=\count471
+\c@cuadro1=\count472
+\c@solucion=\count473
+\c@definir=\count474
+\c@prueba=\count475
+\c@demostracion=\count476
+\c@obs=\count477
+\c@entrada=\count478
+\c@salida=\count479
+\c@theorem=\count480
+\c@lem=\count481
+\c@prop=\count482
+\c@coro=\count483
+\c@exam=\count484
+\c@test=\count485
+\c@defi=\count486
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+Package csquotes Info: Checking for multilingual support...
+Package csquotes Info: ... found 'babel' package.
+Package csquotes Info: Adjusting default style.
+Package csquotes Info: Redefining alias 'default' -> 'spanish'.
+LaTeX Font Info:    Trying to load font information for T1+Roboto-LF on input l
+ine 22.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/roboto\t1roboto-lf.fd
+File: T1Roboto-LF.fd 2019/12/11 (autoinst) Font definitions for T1/Roboto-LF.
+)
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/n' aliased to
+(Font)              `T1/Roboto-LF/regular/n' on input line 22.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/n' will be
+(Font)              scaled to size 12.0pt on input line 22.
+
+(C:\Users\victo\Downloads\Proyecto_de_Titulacion\build\TrabajoTitulacion.aux
+LaTeX Info: Redefining \. on input line 13.
+LaTeX Info: Redefining \% on input line 13.
+Package babel Info: 'spanish' activates 'spanish' shorthands.
+(babel)             Reported on input line 13.
+)
+\openout1 = `TrabajoTitulacion.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Info: Redefining \. on input line 22.
+LaTeX Info: Redefining \% on input line 22.
+\c@mv@tabular=\count487
+\c@mv@boldtabular=\count488
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: letterpaper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: includehead includefoot 
+* h-part:(L,W,R)=(56.9055pt, 500.484pt, 56.9055pt)
+* v-part:(T,H,B)=(56.9055pt, 681.15898pt, 56.9055pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=500.484pt
+* \textheight=614.15898pt
+* \oddsidemargin=-15.36449pt
+* \evensidemargin=-15.36449pt
+* \topmargin=-15.36449pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=44.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+ii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count489
+\scratchdimen=\dimen337
+\scratchbox=\box142
+\nofMPsegments=\count490
+\nofMParguments=\count491
+\everyMPshowfont=\toks59
+\MPscratchCnt=\count492
+\MPscratchDim=\dimen338
+\MPnumerator=\count493
+\makeMPintoPDFobject=\count494
+\everyMPtoPDFconversion=\toks60
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+ase.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+fg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+\c@lstlisting=\count495
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/ragged2e\ragged2e.sty
+Package: ragged2e 2023/06/22 v3.6 ragged2e Package
+\CenteringLeftskip=\skip158
+\RaggedLeftLeftskip=\skip159
+\RaggedRightLeftskip=\skip160
+\CenteringRightskip=\skip161
+\RaggedLeftRightskip=\skip162
+\RaggedRightRightskip=\skip163
+\CenteringParfillskip=\skip164
+\RaggedLeftParfillskip=\skip165
+\RaggedRightParfillskip=\skip166
+\JustifyingParfillskip=\skip167
+\CenteringParindent=\skip168
+\RaggedLeftParindent=\skip169
+\RaggedRightParindent=\skip170
+\JustifyingParindent=\skip171
+)
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: hyperref package is loaded.
+Package caption Info: longtable package is loaded.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+)
+Package caption Info: wrapfig package is loaded.
+Package caption Info: End \AtBeginDocument code.
+Package hyperref Info: Link coloring OFF on input line 22.
+
+(C:\Users\victo\Downloads\Proyecto_de_Titulacion\build\TrabajoTitulacion.out)
+(C:\Users\victo\Downloads\Proyecto_de_Titulacion\build\TrabajoTitulacion.out)
+\@outlinefile=\write4
+\openout4 = `TrabajoTitulacion.out'.
+
+Package babel Info: Main language set to 'spanish'.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/n' aliased to
+(Font)              `T1/Roboto-LF/regular/n' on input line 29.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/n' will be
+(Font)              scaled to size 20.74pt on input line 29.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/n' aliased to
+(Font)              `T1/Roboto-LF/regular/n' on input line 29.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/n' will be
+(Font)              scaled to size 24.88pt on input line 29.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/b/n' aliased to
+(Font)              `T1/Roboto-LF/bold/n' on input line 29.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/bold/n' will be
+(Font)              scaled to size 24.88pt on input line 29.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/n' aliased to
+(Font)              `T1/Roboto-LF/regular/n' on input line 29.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/n' will be
+(Font)              scaled to size 14.4pt on input line 29.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/it' aliased to
+(Font)              `T1/Roboto-LF/regular/it' on input line 29.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/it' will be
+(Font)              scaled to size 14.4pt on input line 29.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/n' aliased to
+(Font)              `T1/Roboto-LF/regular/n' on input line 29.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/n' will be
+(Font)              scaled to size 17.28pt on input line 29.
+<images/portada.png, id=390, 614.295pt x 794.7291pt>
+File: images/portada.png Graphic file (type png)
+<use images/portada.png>
+Package pdftex.def Info: images/portada.png  used on input line 29.
+(pdftex.def)             Requested size: 614.33098pt x 795.00606pt.
+
+[1
+
+{C:/Users/victo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/vict
+o/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/roboto/rbto_b5rac7.enc} <./imag
+es/portada.png>] (Agradecimientos.tex) (Resumen.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/sc' aliased to
+(Font)              `T1/Roboto-LF/regular/sc' on input line 1.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/sc' will be
+(Font)              scaled to size 12.0pt on input line 1.
+[1
+
+
+{C:/Users/victo/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/roboto/rbto_shbyj
+m.enc}]
+LaTeX Font Info:    Font shape `T1/Roboto-LF/b/n' aliased to
+(Font)              `T1/Roboto-LF/bold/n' on input line 8.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/bold/n' will be
+(Font)              scaled to size 12.0pt on input line 8.
+)
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[2
+
+]
+(C:\Users\victo\Downloads\Proyecto_de_Titulacion\build\TrabajoTitulacion.toc
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/b/sc' aliased to
+(Font)              `T1/Roboto-LF/bold/sc' on input line 2.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/bold/sc' will be
+(Font)              scaled to size 12.0pt on input line 2.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 4.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 4.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[3
+
+]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[4]
+LaTeX Font Info:    Font shape `T1/Roboto-LF/b/n' aliased to
+(Font)              `T1/Roboto-LF/bold/n' on input line 90.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/bold/n' will be
+(Font)              scaled to size 8.0pt on input line 90.
+)
+\tf@toc=\write5
+\openout5 = `TrabajoTitulacion.toc'.
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[5]
+(C:\Users\victo\Downloads\Proyecto_de_Titulacion\build\TrabajoTitulacion.lof
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/n' aliased to
+(Font)              `T1/Roboto-LF/regular/n' on input line 19.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/n' will be
+(Font)              scaled to size 8.0pt on input line 19.
+)
+\tf@lof=\write6
+\openout6 = `TrabajoTitulacion.lof'.
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[6
+
+]
+(C:\Users\victo\Downloads\Proyecto_de_Titulacion\build\TrabajoTitulacion.lot
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[7
+
+])
+\tf@lot=\write7
+\openout7 = `TrabajoTitulacion.lot'.
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[8]
+(C:\Users\victo\Downloads\Proyecto_de_Titulacion\build\TrabajoTitulacion.lol)
+\tf@lol=\write8
+\openout8 = `TrabajoTitulacion.lol'.
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[9
+
+] (Capitulo1.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.1 \chapter
+            {FormulaciÃ³n del Proyecto}\label{formulacion} [1
+
+]
+Cap\'{\i }tulo 1.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/b/n' aliased to
+(Font)              `T1/Roboto-LF/bold/n' on input line 5.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/bold/n' will be
+(Font)              scaled to size 17.28pt on input line 5.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[2
+
+]
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/it' aliased to
+(Font)              `T1/Roboto-LF/regular/it' on input line 17.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/it' will be
+(Font)              scaled to size 12.0pt on input line 17.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[3]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[4]
+LaTeX Font Info:    Font shape `T1/Roboto-LF/b/n' aliased to
+(Font)              `T1/Roboto-LF/bold/n' on input line 46.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/bold/n' will be
+(Font)              scaled to size 14.4pt on input line 46.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[5]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[6]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[7]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[8]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[9]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[10]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[11]
+LaTeX Font Info:    Trying to load font information for TS1+Roboto-LF on input 
+line 166.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/roboto\ts1roboto-lf.fd
+File: TS1Roboto-LF.fd 2019/12/11 (autoinst) Font definitions for TS1/Roboto-LF.
+
+)
+LaTeX Font Info:    Font shape `TS1/Roboto-LF/m/n' aliased to
+(Font)              `TS1/Roboto-LF/regular/n' on input line 166.
+LaTeX Font Info:    Font shape `TS1/Roboto-LF/regular/n' will be
+(Font)              scaled to size 12.0pt on input line 166.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[12{C:/Users/victo/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/roboto/rbto_oc
+bbsb.enc}]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[13]
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/n' aliased to
+(Font)              `T1/Roboto-LF/regular/n' on input line 182.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/n' will be
+(Font)              scaled to size 10.0pt on input line 182.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/b/n' aliased to
+(Font)              `T1/Roboto-LF/bold/n' on input line 189.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/bold/n' will be
+(Font)              scaled to size 10.0pt on input line 189.
+
+Underfull \hbox (badness 10000) in paragraph at lines 189--189
+[]|\T1/Roboto-LF/bold/n/10 Herramienta
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 189--189
+[]|\T1/Roboto-LF/bold/n/10 Modalidad de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 189--189
+[]|\T1/Roboto-LF/bold/n/10 Retroalimentación
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 189--189
+[]|\T1/Roboto-LF/bold/n/10 Adherencia a
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 189--189
+\T1/Roboto-LF/bold/n/10 guías del MIN-
+ []
+
+
+Underfull \hbox (badness 4726) in paragraph at lines 189--190
+\T1/Roboto-LF/bold/n/10 te-tri-cia y Pue-ri-
+ []
+
+
+Underfull \hbox (badness 1502) in paragraph at lines 191--191
+[]|\T1/Roboto-LF/regular/n/10 No (me-nús en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 191--191
+[]|\T1/Roboto-LF/regular/n/10 Sí (orien-ta-da a
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 191--191
+\T1/Roboto-LF/regular/n/10 ses-gos cog-ni-ti-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 193--193
+[]|\T1/Roboto-LF/regular/n/10 EMERGE
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 193--193
+[]|\T1/Roboto-LF/regular/n/10 No (se-lec-ción
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 193--193
+\T1/Roboto-LF/regular/n/10 por me-nús y
+ []
+
+
+Underfull \hbox (badness 1082) in paragraph at lines 193--194
+[]|\T1/Roboto-LF/regular/n/10 No (me-di-ci-na de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 195--195
+[]|\T1/Roboto-LF/regular/n/10 Web-SP /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 195--195
+\T1/Roboto-LF/regular/n/10 DxR Cli-ni-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 195--195
+[]|\T1/Roboto-LF/regular/n/10 No (for-mu-la-
+ []
+
+
+Underfull \hbox (badness 3428) in paragraph at lines 195--195
+[]|\T1/Roboto-LF/regular/n/10 Parcial (con-tras-ta
+ []
+
+
+Underfull \hbox (badness 2591) in paragraph at lines 195--195
+[]|\T1/Roboto-LF/regular/n/10 No (es-tán-dar in-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 197--197
+[]|\T1/Roboto-LF/regular/n/10 Chatbots
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 197--197
+\T1/Roboto-LF/regular/n/10 con
+ []
+
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/it' aliased to
+(Font)              `T1/Roboto-LF/regular/it' on input line 197.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/it' will be
+(Font)              scaled to size 10.0pt on input line 197.
+
+Underfull \hbox (badness 10000) in paragraph at lines 197--197
+[]|\T1/Roboto-LF/regular/n/10 Sí / Op-cio-nal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 197--197
+\T1/Roboto-LF/regular/n/10 (\T1/Roboto-LF/regular/it/10 Speech-to-
+ []
+
+
+Underfull \hbox (badness 5832) in paragraph at lines 197--197
+[]|\T1/Roboto-LF/regular/n/10 Parcial (ge-ne-ra-da
+ []
+
+
+Underfull \hbox (badness 2486) in paragraph at lines 197--197
+\T1/Roboto-LF/regular/n/10 por IA sin re-glas
+ []
+
+
+Underfull \hbox (badness 1142) in paragraph at lines 197--198
+[]|\T1/Roboto-LF/regular/n/10 No (ca-sos mé-di-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 199--199
+[]|\T1/Roboto-LF/regular/n/10 Juegos se-
+ []
+
+
+Underfull \hbox (badness 6412) in paragraph at lines 199--199
+\T1/Roboto-LF/regular/n/10 rios co-la-bo-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 199--199
+[]|\T1/Roboto-LF/regular/n/10 Colaborativa
+ []
+
+
+Underfull \hbox (badness 3260) in paragraph at lines 199--199
+[]|\T1/Roboto-LF/regular/n/10 No (pre-sen-cial
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 199--199
+\T1/Roboto-LF/regular/n/10 o for-mu-la-rios
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 199--199
+[]|\T1/Roboto-LF/regular/n/10 Parcial (re-tro-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 199--199
+\T1/Roboto-LF/regular/n/10 ali-men-ta-ción
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 199--200
+[]|\T1/Roboto-LF/regular/n/10 No (ur-gen-cias,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 199--200
+\T1/Roboto-LF/regular/n/10 en-fer-me-ría,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 201--201
+[]|\T1/Roboto-LF/regular/n/10 Solución
+ []
+
+
+Underfull \hbox (badness 7613) in paragraph at lines 201--201
+\T1/Roboto-LF/regular/n/10 y Co-la-bo-ra-ti-va
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 201--201
+[]|\T1/Roboto-LF/regular/n/10 Sí (per-ti-nen-cia
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 201--201
+\T1/Roboto-LF/regular/n/10 de pre-gun-tas y
+ []
+
+
+Underfull \hbox (badness 1152) in paragraph at lines 201--201
+\T1/Roboto-LF/regular/n/10 y li-te-ra-tu-ra chi-le-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 201--202
+[]|\T1/Roboto-LF/regular/n/10 Sí (Obs-te-tri-cia,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 201--202
+\T1/Roboto-LF/regular/n/10 Pue-ri-cul-tu-ra y
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[14]) (Capitulo2.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[15]
+Cap\'{\i }tulo 2.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[16
+
+]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[17]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[18]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[19]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[20]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[21]) (Capitulo3.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[22]
+Cap\'{\i }tulo 3.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[23
+
+]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[24]
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+\T1/Roboto-LF/regular/n/10 te-tri-cia y Pue-ri-cul-tu-ra.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+\T1/Roboto-LF/regular/n/10 Po-see co-no-ci-mien-tos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 80--80
+\T1/Roboto-LF/regular/n/10 clí-ni-cos en for-ma-ción
+ []
+
+
+Underfull \hbox (badness 6412) in paragraph at lines 80--80
+\T1/Roboto-LF/regular/n/10 y ma-ne-ja he-rra-mien-tas
+ []
+
+
+Underfull \hbox (badness 4132) in paragraph at lines 80--80
+[]|\T1/Roboto-LF/regular/n/10 Resuelve ca-sos, for-mu-la
+ []
+
+
+Underfull \hbox (badness 2744) in paragraph at lines 80--80
+\T1/Roboto-LF/regular/n/10 pre-gun-tas, to-ma de-ci-sio-
+ []
+
+
+Underfull \hbox (badness 2932) in paragraph at lines 80--80
+\T1/Roboto-LF/regular/n/10 nes y re-vi-sa su re-tro-ali-
+ []
+
+
+Underfull \hbox (badness 1132) in paragraph at lines 80--81
+[]|\T1/Roboto-LF/regular/n/10 Una in-ter-faz sim-ple, ins-truc-cio-
+ []
+
+
+Underfull \hbox (badness 1796) in paragraph at lines 82--82
+\T1/Roboto-LF/regular/n/10 área clí-ni-ca. No re-quie-
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[25]) (Capitulo4.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[26]
+Cap\'{\i }tulo 4.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[27
+
+]
+Underfull \hbox (badness 3158) in paragraph at lines 51--51
+[]|\T1/Roboto-LF/regular/n/10 Servicio de re-co-no-ci-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 59--59
+[]|\T1/Roboto-LF/regular/n/10 Almacenamiento de
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[28]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[29]
+Underfull \hbox (badness 1701) in paragraph at lines 107--108
+\T1/Roboto-LF/regular/n/8 cio-nes de ad-mi-nis-tra-dor; una
+ []
+
+
+Underfull \hbox (badness 1755) in paragraph at lines 107--108
+\T1/Roboto-LF/regular/n/8 cuen-ta per-so-nal de es-tu-dian-
+ []
+
+
+Underfull \hbox (badness 1478) in paragraph at lines 135--135
+[]|\T1/Roboto-LF/regular/n/8 Permitir crear, edi-tar y des-ac-
+ []
+
+
+Underfull \hbox (badness 4779) in paragraph at lines 135--135
+\T1/Roboto-LF/regular/n/8 ti-var ca-rre-ras uni-ver-si-ta-rias y
+ []
+
+
+Underfull \hbox (badness 1881) in paragraph at lines 135--135
+\T1/Roboto-LF/regular/n/8 rre-ra, o \T1/cmtt/m/n/8 Nombre\T1/Roboto-LF/regular/
+n/8 , \T1/cmtt/m/n/8 Codigo\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_Carrer
+a
+ []
+
+
+Underfull \hbox (badness 2401) in paragraph at lines 135--135
+\T1/Roboto-LF/regular/n/8 y \T1/cmtt/m/n/8 Activa \T1/Roboto-LF/regular/n/8 pa-
+ra asig-na-tu-ra (más \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 1348) in paragraph at lines 135--136
+[]|\T1/Roboto-LF/regular/n/8 No se per-mi-ten nom-bres du-
+ []
+
+
+Underfull \hbox (badness 4156) in paragraph at lines 135--136
+\T1/Roboto-LF/regular/n/8 du-pli-ca-dos de asig-na-tu-ra en
+ []
+
+
+Underfull \hbox (badness 3746) in paragraph at lines 137--137
+[]|\T1/Roboto-LF/regular/n/8 Permitir ges-tio-nar la lis-ta de
+ []
+
+
+Underfull \hbox (badness 1348) in paragraph at lines 137--137
+[]|\T1/Roboto-LF/regular/n/8 Entrada con ca-de-na \T1/cmtt/m/n/8 Dominio \T1/Ro
+boto-LF/regular/n/8 en mi-
+ []
+
+
+Underfull \hbox (badness 1694) in paragraph at lines 137--138
+[]|\T1/Roboto-LF/regular/n/8 Al agre-gar o eli-mi-nar un do-
+ []
+
+
+Underfull \hbox (badness 2932) in paragraph at lines 137--138
+\T1/Roboto-LF/regular/n/8 in-me-dia-to la cla-si-fi-ca-ción de
+ []
+
+
+Underfull \hbox (badness 1472) in paragraph at lines 139--139
+\T1/Roboto-LF/regular/n/8 o \T1/cmtt/m/n/8 inactivo\T1/Roboto-LF/regular/n/8 );
+ e \T1/cmtt/m/n/8 ID_Docente \T1/Roboto-LF/regular/n/8 con \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 139--139
+\T1/cmtt/m/n/8 Asignatura\T1/Roboto-LF/regular/n/8 . Sa-li-da con per-fil en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 139--139
+\T1/cmtt/m/n/8 Rol\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Estado\T1/Roboto-L
+F/regular/n/8 , \T1/cmtt/m/n/8 Creado_en\T1/Roboto-LF/regular/n/8 ), víncu-lo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 139--139
+\T1/Roboto-LF/regular/n/8 en \T1/cmtt/m/n/8 docente_asignatura \T1/Roboto-LF/re
+gular/n/8 (\T1/cmtt/m/n/8 Fecha_
+ []
+
+
+Underfull \hbox (badness 1264) in paragraph at lines 139--140
+\T1/Roboto-LF/regular/n/8 cep-cio-nes, pa-ra los ro-les do-
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[30]
+Underfull \hbox (badness 3219) in paragraph at lines 167--167
+[]|\T1/Roboto-LF/regular/n/8 Permitir crear, edi-tar y ce-rrar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--167
+\T1/Roboto-LF/regular/n/8 sec-cio-nes vin-cu-la-das a una
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--167
+\T1/Roboto-LF/regular/n/8 in-di-can-do nom-bre y pe-rio-do
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--167
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 Nombre\T1/Roboto-LF/reg
+ular/n/8 , \T1/cmtt/m/n/8 Periodo\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 167--167
+\T1/cmtt/m/n/8 Asignatura\T1/Roboto-LF/regular/n/8 , es-ta-do \T1/cmtt/m/n/8 Ac
+tiva \T1/Roboto-LF/regular/n/8 e \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 4954) in paragraph at lines 169--169
+[]|\T1/Roboto-LF/regular/n/8 Permitir in-vi-tar es-tu-dian-tes a
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 169--169
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Seccion\T1/Roboto-LF
+/regular/n/8 , di-rec-ción
+ []
+
+
+Underfull \hbox (badness 3049) in paragraph at lines 169--169
+\T1/Roboto-LF/regular/n/8 o lis-ta-do de \T1/cmtt/m/n/8 Correo \T1/Roboto-LF/re
+gular/n/8 en mi-nús-cu-las
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 169--169
+\T1/Roboto-LF/regular/n/8 e \T1/cmtt/m/n/8 ID_Invitador \T1/Roboto-LF/regular/n
+/8 des-de la se-sión
+ []
+
+
+Underfull \hbox (badness 1097) in paragraph at lines 169--169
+\T1/Roboto-LF/regular/n/8 do-cen-te. Sa-li-da con per-fi-les pre-crea-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 169--169
+\T1/Roboto-LF/regular/n/8 dos en \T1/cmtt/m/n/8 perfil_usuario \T1/Roboto-LF/re
+gular/n/8 (\T1/cmtt/m/n/8 Estado
+ []
+
+
+Underfull \hbox (badness 3049) in paragraph at lines 169--169
+\T1/Roboto-LF/regular/n/8 pen-dien-te, \T1/cmtt/m/n/8 Rol \T1/Roboto-LF/regular
+/n/8 es-tu-dian-te), re-gis-tros
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 169--169
+\T1/Roboto-LF/regular/n/8 en \T1/cmtt/m/n/8 inscripcion \T1/Roboto-LF/regular/n
+/8 (\T1/cmtt/m/n/8 ID_Seccion\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 1389) in paragraph at lines 169--169
+\T1/cmtt/m/n/8 Estudiante\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Estado \T1/
+Roboto-LF/regular/n/8 in-vi-ta-da, \T1/cmtt/m/n/8 Fecha_
+ []
+
+
+Underfull \hbox (badness 5008) in paragraph at lines 169--169
+\T1/cmtt/m/n/8 Invitacion\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_Invitado
+r\T1/Roboto-LF/regular/n/8 ), co-rreos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 169--169
+\T1/Roboto-LF/regular/n/8 de avi-so en-via-dos y re-su-men de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 171--171
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Seccion\T1/Roboto-LF
+/regular/n/8 , \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 171--171
+\T1/cmtt/m/n/8 Estudiante \T1/Roboto-LF/regular/n/8 y de-ci-sión (\T1/cmtt/m/n/
+8 activa \T1/Roboto-LF/regular/n/8 o
+ []
+
+
+Underfull \hbox (badness 5985) in paragraph at lines 171--171
+\T1/cmtt/m/n/8 rechazada\T1/Roboto-LF/regular/n/8 , o \T1/cmtt/m/n/8 retirada \
+T1/Roboto-LF/regular/n/8 al re-gis-trar
+ []
+
+
+Underfull \hbox (badness 6741) in paragraph at lines 171--171
+\T1/Roboto-LF/regular/n/8 re-ti-ro). Sa-li-da con avi-so pre-vio de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 171--171
+\T1/Roboto-LF/regular/n/8 vi-si-bi-li-dad do-cen-te, fi-la ac-tua-li-za-da
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 171--171
+\T1/Roboto-LF/regular/n/8 en \T1/cmtt/m/n/8 inscripcion \T1/Roboto-LF/regular/n
+/8 (\T1/cmtt/m/n/8 Estado\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Fecha_
+ []
+
+
+Underfull \hbox (badness 3088) in paragraph at lines 171--171
+\T1/Roboto-LF/regular/n/8 del es-ta-do de vi-si-bi-li-dad en am-bas
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 171--171
+[]|\T1/Roboto-LF/regular/n/8 Estud. /
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 173--173
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Seccion\T1/Roboto-LF
+/regular/n/8 , \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 173--173
+\T1/cmtt/m/n/8 Caso\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Modalidad \T1/Rob
+oto-LF/regular/n/8 (\T1/cmtt/m/n/8 obligatoria \T1/Roboto-LF/regular/n/8 o
+ []
+
+
+Underfull \hbox (badness 2922) in paragraph at lines 173--173
+\T1/Roboto-LF/regular/n/8 Sa-li-da con re-gis-tro en \T1/cmtt/m/n/8 asignacion_
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 173--173
+\T1/cmtt/m/n/8 caso \T1/Roboto-LF/regular/n/8 (\T1/cmtt/m/n/8 ID_Asignacion\T1/
+Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Creado_en \T1/Roboto-LF/regular/n/8 y
+ []
+
+
+Underfull \hbox (badness 4193) in paragraph at lines 173--173
+\T1/Roboto-LF/regular/n/8 pa-rá-me-tros), no-ti-fi-ca-ción por co-rreo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 175--175
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Asignacion\T1/Roboto
+-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 1789) in paragraph at lines 175--175
+\T1/Roboto-LF/regular/n/8 (\T1/cmtt/m/n/8 aceptada \T1/Roboto-LF/regular/n/8 o 
+\T1/cmtt/m/n/8 rechazada\T1/Roboto-LF/regular/n/8 ). Sa-li-da con
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 175--175
+\T1/Roboto-LF/regular/n/8 re-gis-tro per-sis-ti-do en \T1/cmtt/m/n/8 respuesta_
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 175--175
+\T1/cmtt/m/n/8 asignacion \T1/Roboto-LF/regular/n/8 (\T1/cmtt/m/n/8 ID_Asignaci
+on\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 175--175
+\T1/cmtt/m/n/8 Estudiante\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Respuesta\T
+1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Fecha_
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[31]
+Underfull \hbox (badness 5637) in paragraph at lines 203--203
+\T1/Roboto-LF/regular/n/8 rra-dor, re-gis-tran-do me-ta-da-tos
+ []
+
+
+Underfull \hbox (badness 1590) in paragraph at lines 203--203
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Asignatura \T1/Robot
+o-LF/regular/n/8 (nu-lo si
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 203--203
+\T1/cmtt/m/n/8 Revelacion\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Orden\T1/Ro
+boto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_Categoria\T1/Roboto-LF/regular/n/8 ).
+ []
+
+
+Underfull \hbox (badness 3148) in paragraph at lines 203--203
+\T1/Roboto-LF/regular/n/8 Sa-li-da con fi-las en \T1/cmtt/m/n/8 caso \T1/Roboto
+-LF/regular/n/8 (\T1/cmtt/m/n/8 ID_Autor
+ []
+
+
+Underfull \hbox (badness 1521) in paragraph at lines 203--204
+\T1/Roboto-LF/regular/n/8 cen-te, si el ca-so es ge-ne-ral)
+ []
+
+
+Underfull \hbox (badness 1292) in paragraph at lines 205--205
+[]|\T1/Roboto-LF/regular/n/8 Permitir cla-si-fi-car el ca-so por
+ []
+
+
+Underfull \hbox (badness 1303) in paragraph at lines 205--205
+\T1/Roboto-LF/regular/n/8 diag-nós-ti-co y tra-ta-mien-to con
+ []
+
+
+Underfull \hbox (badness 1742) in paragraph at lines 205--205
+\T1/Roboto-LF/regular/n/8 chos sus-ten-tan o con-tra-di-cen
+ []
+
+
+Underfull \hbox (badness 1924) in paragraph at lines 205--205
+\T1/Roboto-LF/regular/n/8 op-cio-nal, for-mu-la-cio-nes (\T1/cmtt/m/n/8 Respues
+ta_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 205--205
+\T1/cmtt/m/n/8 Paciente\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Pregunta_Suge
+rida\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 205--205
+\T1/cmtt/m/n/8 Hecho\T1/Roboto-LF/regular/n/8 ), al-ter-na-ti-vas (\T1/cmtt/m/n
+/8 Tipo\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Texto\T1/Roboto-LF/regular/n/
+8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 205--205
+\T1/cmtt/m/n/8 Valoracion\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Orden\T1/Ro
+boto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_Version\T1/Roboto-LF/regular/n/8 ) y
+ []
+
+
+Underfull \hbox (badness 1496) in paragraph at lines 205--205
+\T1/Roboto-LF/regular/n/8 víncu-los (\T1/cmtt/m/n/8 ID_Alternativa\T1/Roboto-LF
+/regular/n/8 , \T1/cmtt/m/n/8 ID_Hecho\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 6510) in paragraph at lines 205--205
+\T1/cmtt/m/n/8 Relacion\T1/Roboto-LF/regular/n/8 ). Sa-li-da con re-gis-tros en
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 205--205
+\T1/cmtt/m/n/8 caso_tema\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 formulacion_
+hecho\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 205--205
+\T1/cmtt/m/n/8 alternativa \T1/Roboto-LF/regular/n/8 y \T1/cmtt/m/n/8 alternati
+va_hecho\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 1831) in paragraph at lines 205--206
+\T1/Roboto-LF/regular/n/8 va co-rrec-ta de diag-nós-ti-co y
+ []
+
+
+Underfull \hbox (badness 1325) in paragraph at lines 205--206
+\T1/Roboto-LF/regular/n/8 sis-ten-tes; los he-chos cla-ve y
+ []
+
+
+Underfull \hbox (badness 1117) in paragraph at lines 207--207
+[]|\T1/Roboto-LF/regular/n/8 Publicar una ver-sión del ca-so
+ []
+
+
+Underfull \hbox (badness 2409) in paragraph at lines 207--207
+\T1/Roboto-LF/regular/n/8 do-cen-te dis-tin-to del au-tor de
+ []
+
+
+Underfull \hbox (badness 2635) in paragraph at lines 207--207
+\T1/Roboto-LF/regular/n/8 la ver-sión (\T1/cmtt/m/n/8 version_caso.ID_
+ []
+
+
+Underfull \hbox (badness 2376) in paragraph at lines 207--207
+\T1/cmtt/m/n/8 Autor\T1/Roboto-LF/regular/n/8 ), asig-na-do a la mis-ma
+ []
+
+
+Underfull \hbox (badness 1014) in paragraph at lines 207--207
+\T1/Roboto-LF/regular/n/8 del ac-tor. Sa-li-da con \T1/cmtt/m/n/8 Estado \T1/Ro
+boto-LF/regular/n/8 ac-tua-li-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 207--207
+[]|\T1/Roboto-LF/regular/n/8 Docente /
+ []
+
+
+Underfull \hbox (badness 3612) in paragraph at lines 207--208
+\T1/Roboto-LF/regular/n/8 se ofre-ce a los es-tu-dian-tes;
+ []
+
+
+Underfull \hbox (badness 1418) in paragraph at lines 207--208
+\T1/Roboto-LF/regular/n/8 el apro-ba-dor es do-cen-te dis-
+ []
+
+
+Underfull \hbox (badness 2359) in paragraph at lines 207--208
+\T1/Roboto-LF/regular/n/8 tin-to del au-tor de la ver-sión
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 207--208
+\T1/Roboto-LF/regular/n/8 (\T1/cmtt/m/n/8 version_caso.ID_Autor\T1/Roboto-LF/re
+gular/n/8 ); al
+ []
+
+
+Underfull \hbox (badness 2903) in paragraph at lines 207--208
+\T1/Roboto-LF/regular/n/8 la an-te-rior pu-bli-ca-da pa-sa a
+ []
+
+
+Underfull \hbox (badness 2088) in paragraph at lines 207--208
+\T1/Roboto-LF/regular/n/8 tra-dor sin al-te-rar in-ten-tos ya
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 209--209
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 Titulo\T1/Roboto-LF/reg
+ular/n/8 , \T1/cmtt/m/n/8 Organismo\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 6445) in paragraph at lines 209--209
+\T1/cmtt/m/n/8 Anio\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Activa\T1/Roboto-
+LF/regular/n/8 , \T1/cmtt/m/n/8 ID_Cargador\T1/Roboto-LF/regular/n/8 , ar-chi-v
+o
+ []
+
+
+Underfull \hbox (badness 4673) in paragraph at lines 209--209
+\T1/Roboto-LF/regular/n/8 PDF (má-xi-mo 25 MB) y apar-ta-dos
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 209--209
+\T1/Roboto-LF/regular/n/8 (\T1/cmtt/m/n/8 Codigo_Seccion\T1/Roboto-LF/regular/n
+/8 , \T1/cmtt/m/n/8 Titulo_Apartado\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 209--209
+\T1/cmtt/m/n/8 Contenido_Referencia\T1/Roboto-LF/regular/n/8 ). Sa-li-da con
+ []
+
+
+Underfull \hbox (badness 1320) in paragraph at lines 211--211
+[]|\T1/Roboto-LF/regular/n/8 Permitir crear, edi-tar y ac-ti-var
+ []
+
+
+Underfull \hbox (badness 1231) in paragraph at lines 211--211
+\T1/Roboto-LF/regular/n/8 o des-ac-ti-var blo-ques re-uti-li-za-
+ []
+
+
+Underfull \hbox (badness 4217) in paragraph at lines 211--211
+\T1/cmtt/m/n/8 Apartado \T1/Roboto-LF/regular/n/8 y re-fe-ren-cias \T1/cmtt/m/n
+/8 ID_Hecho \T1/Roboto-LF/regular/n/8 o
+ []
+
+
+Underfull \hbox (badness 1472) in paragraph at lines 211--211
+\T1/cmtt/m/n/8 ID_Alternativa\T1/Roboto-LF/regular/n/8 . Sa-li-da con fi-las en
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 211--211
+\T1/cmtt/m/n/8 bloque_retro \T1/Roboto-LF/regular/n/8 (\T1/cmtt/m/n/8 ID_Bloque
+\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Creado_
+ []
+
+
+Underfull \hbox (badness 2818) in paragraph at lines 211--211
+\T1/cmtt/m/n/8 en\T1/Roboto-LF/regular/n/8 ) y \T1/cmtt/m/n/8 bloque_apartado\T
+1/Roboto-LF/regular/n/8 , cam-po \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 3492) in paragraph at lines 213--213
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Guia\T1/Roboto-LF/re
+gular/n/8 , se-lec-ción op-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 213--213
+\T1/Roboto-LF/regular/n/8 orien-ta-ti-vos (\T1/cmtt/m/n/8 Contexto_Atencion\T1/
+Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 213--213
+\T1/cmtt/m/n/8 Dificultad\T1/Roboto-LF/regular/n/8 ). Sa-li-da con pro-pues-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 213--213
+\T1/Roboto-LF/regular/n/8 ta en es-ta-do \T1/cmtt/m/n/8 borrador \T1/Roboto-LF/
+regular/n/8 con cam-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 213--213
+\T1/Roboto-LF/regular/n/8 pos su-ge-ri-dos pa-ra \T1/cmtt/m/n/8 version_caso\T1
+/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 213--213
+\T1/cmtt/m/n/8 hecho_clinico\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 formulac
+ion_hecho\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[32]
+Underfull \hbox (badness 1895) in paragraph at lines 241--241
+[]|\T1/Roboto-LF/regular/n/8 Mostrar los ca-sos pu-bli-ca-dos
+ []
+
+
+Underfull \hbox (badness 4378) in paragraph at lines 241--241
+\T1/Roboto-LF/regular/n/8 se-gún su ni-vel de vi-si-bi-li-dad
+ []
+
+
+Underfull \hbox (badness 1038) in paragraph at lines 241--241
+\T1/Roboto-LF/regular/n/8 en cur-so, \T1/cmtt/m/n/8 Fecha_Inicio\T1/Roboto-LF/r
+egular/n/8 , \T1/cmtt/m/n/8 ID_Version
+ []
+
+
+Underfull \hbox (badness 1668) in paragraph at lines 241--242
+[]|\T1/Roboto-LF/regular/n/8 Una cuen-ta per-so-nal so-lo vi-
+ []
+
+
+Underfull \hbox (badness 2503) in paragraph at lines 243--243
+\T1/Roboto-LF/regular/n/8 to de pre-gun-ta (\T1/cmtt/m/n/8 Texto_Estudiante\T1/
+Roboto-LF/regular/n/8 ).
+ []
+
+
+Underfull \hbox (badness 2922) in paragraph at lines 243--243
+\T1/Roboto-LF/regular/n/8 Sa-li-da con re-gis-tro en \T1/cmtt/m/n/8 interaccion
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 243--243
+\T1/Roboto-LF/regular/n/8 (\T1/cmtt/m/n/8 ID_Interaccion\T1/Roboto-LF/regular/n
+/8 , \T1/cmtt/m/n/8 Orden\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Tipo \T1/Ro
+boto-LF/regular/n/8 pre-
+ []
+
+
+Underfull \hbox (badness 3482) in paragraph at lines 243--243
+\T1/Roboto-LF/regular/n/8 gun-ta, \T1/cmtt/m/n/8 Medio_Entrada \T1/Roboto-LF/re
+gular/n/8 tex-to, \T1/cmtt/m/n/8 Texto_
+ []
+
+
+Underfull \hbox (badness 1584) in paragraph at lines 245--245
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Intento \T1/Roboto-L
+F/regular/n/8 en cur-so y
+ []
+
+
+Underfull \hbox (badness 1215) in paragraph at lines 245--245
+\T1/Roboto-LF/regular/n/8 mi-cró-fono. Sa-li-da con tex-to trans-cri-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 245--245
+\T1/Roboto-LF/regular/n/8 to (\T1/cmtt/m/n/8 Texto_Estudiante\T1/Roboto-LF/regu
+lar/n/8 ), re-gis-tro en
+ []
+
+
+Underfull \hbox (badness 7397) in paragraph at lines 245--245
+\T1/cmtt/m/n/8 Tipo \T1/Roboto-LF/regular/n/8 pre-gun-ta, \T1/cmtt/m/n/8 Medio_
+Entrada \T1/Roboto-LF/regular/n/8 voz,
+ []
+
+
+Underfull \hbox (badness 5064) in paragraph at lines 245--245
+\T1/cmtt/m/n/8 Texto_Estudiante\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Fecha
+_Hora\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 6842) in paragraph at lines 245--245
+\T1/cmtt/m/n/8 Intento\T1/Roboto-LF/regular/n/8 ) y des-car-te in-me-dia-to del
+
+ []
+
+
+Underfull \hbox (badness 4954) in paragraph at lines 247--247
+[]|\T1/Roboto-LF/regular/n/8 Responder ca-da pre-gun-ta en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 247--247
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Intento\T1/Roboto-LF
+/regular/n/8 , \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 247--247
+\T1/cmtt/m/n/8 Interaccion\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Texto_Estu
+diante \T1/Roboto-LF/regular/n/8 y
+ []
+
+
+Underfull \hbox (badness 4819) in paragraph at lines 247--247
+\T1/Roboto-LF/regular/n/8 lis-ta ce-rra-da de he-chos de la \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 6141) in paragraph at lines 247--247
+\T1/cmtt/m/n/8 Entregada \T1/Roboto-LF/regular/n/8 e \T1/cmtt/m/n/8 ID_Formulac
+ion \T1/Roboto-LF/regular/n/8 (nu-lo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 247--247
+\T1/Roboto-LF/regular/n/8 sin coin-ci-den-cia) ac-tua-li-za-dos en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 247--247
+\T1/cmtt/m/n/8 interaccion\T1/Roboto-LF/regular/n/8 , even-tual re-gis-tro en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 247--247
+\T1/cmtt/m/n/8 hecho_revelado \T1/Roboto-LF/regular/n/8 (\T1/cmtt/m/n/8 ID_Inte
+nto\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 1210) in paragraph at lines 247--247
+\T1/cmtt/m/n/8 Hecho\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Fecha_Hora\T1/Ro
+boto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_Interaccion\T1/Roboto-LF/regular/n/8 )
+ []
+
+
+Underfull \hbox (badness 1173) in paragraph at lines 249--249
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 Respuesta_Entregada \T1
+/Roboto-LF/regular/n/8 y
+ []
+
+
+Underfull \hbox (badness 1117) in paragraph at lines 249--249
+\T1/Roboto-LF/regular/n/8 per-fil \T1/cmtt/m/n/8 Voz \T1/Roboto-LF/regular/n/8 
+de-fi-ni-do en \T1/cmtt/m/n/8 version_caso\T1/Roboto-LF/regular/n/8 .
+ []
+
+
+Underfull \hbox (badness 1796) in paragraph at lines 251--251
+\T1/Roboto-LF/regular/n/8 si-co y los exá-me-nes com-ple-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 251--251
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Intento \T1/Roboto-L
+F/regular/n/8 en cur-so
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 251--251
+\T1/Roboto-LF/regular/n/8 e iden-ti-fi-ca-dor del examen so-li-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 251--251
+\T1/Roboto-LF/regular/n/8 ci-ta-do (\T1/cmtt/m/n/8 ID_Hecho \T1/Roboto-LF/regul
+ar/n/8 con mo-men-to
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 251--251
+\T1/cmtt/m/n/8 al_solicitar\T1/Roboto-LF/regular/n/8 ). Sa-li-da con fi-la en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 251--251
+\T1/cmtt/m/n/8 interaccion \T1/Roboto-LF/regular/n/8 (\T1/cmtt/m/n/8 Tipo \T1/R
+oboto-LF/regular/n/8 so-li-ci-tud de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 251--251
+\T1/Roboto-LF/regular/n/8 examen, \T1/cmtt/m/n/8 Medio_Entrada\T1/Roboto-LF/reg
+ular/n/8 , \T1/cmtt/m/n/8 Texto_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 251--251
+\T1/cmtt/m/n/8 Estudiante\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Respuesta_E
+ntregada\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 251--251
+\T1/cmtt/m/n/8 revelado \T1/Roboto-LF/regular/n/8 y re-sul-ta-do vi-si-ble del
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 251--252
+[]|\T1/Roboto-LF/regular/n/8 La in-for-ma-ción de ca-da
+ []
+
+
+Underfull \hbox (badness 6016) in paragraph at lines 251--252
+\T1/Roboto-LF/regular/n/8 examen apa-re-ce úni-ca-men-te
+ []
+
+
+Underfull \hbox (badness 4479) in paragraph at lines 251--252
+\T1/Roboto-LF/regular/n/8 des-pués de ser so-li-ci-ta-da y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 253--253
+\T1/Roboto-LF/regular/n/8 re-gis-tros en \T1/cmtt/m/n/8 decision_estudiante
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 253--253
+\T1/cmtt/m/n/8 Seleccion\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Fecha_Hora\T
+1/Roboto-LF/regular/n/8 ), es-ta-do
+ []
+
+
+Underfull \hbox (badness 1009) in paragraph at lines 255--255
+\T1/Roboto-LF/regular/n/8 ve-la-dos, así co-mo des-car-tar-lo
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 255--255
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Estudiante \T1/Robot
+o-LF/regular/n/8 de la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 255--255
+\T1/Roboto-LF/regular/n/8 so-li-ci-ta-da (reanu-dar o des-car-tar).
+ []
+
+
+Underfull \hbox (badness 3209) in paragraph at lines 255--255
+\T1/Roboto-LF/regular/n/8 Sa-li-da con es-ta-do com-ple-to del in-
+ []
+
+
+Underfull \hbox (badness 5970) in paragraph at lines 255--255
+\T1/Roboto-LF/regular/n/8 de \T1/cmtt/m/n/8 interaccion \T1/Roboto-LF/regular/n
+/8 y lis-ta de \T1/cmtt/m/n/8 hecho_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 255--255
+\T1/cmtt/m/n/8 revelado\T1/Roboto-LF/regular/n/8 ) al reanu-dar, o es-ta-do
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Intento\T1/Roboto-LF
+/regular/n/8 , \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+\T1/cmtt/m/n/8 Alternativa \T1/Roboto-LF/regular/n/8 se-lec-cio-na-da y tex-to
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 257--257
+\T1/Roboto-LF/regular/n/8 co-lum-na \T1/cmtt/m/n/8 Justificacion \T1/Roboto-LF/
+regular/n/8 per-sis-ti-da
+ []
+
+
+Underfull \hbox (badness 2735) in paragraph at lines 257--257
+\T1/Roboto-LF/regular/n/8 en \T1/cmtt/m/n/8 decision_estudiante \T1/Roboto-LF/r
+egular/n/8 (o nu-la si
+ []
+
+
+Underfull \hbox (badness 1776) in paragraph at lines 257--257
+\T1/Roboto-LF/regular/n/8 se omi-te), vi-si-ble pa-ra el es-tu-dian-te
+ []
+
+
+Underfull \hbox (badness 1688) in paragraph at lines 257--257
+\T1/Roboto-LF/regular/n/8 y en se-gui-mien-to do-cen-te de ca-sos
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[33]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[34]
+Underfull \hbox (badness 3271) in paragraph at lines 285--285
+[]|\T1/Roboto-LF/regular/n/8 Calcular el re-sul-ta-do me-dian-
+ []
+
+
+Underfull \hbox (badness 1701) in paragraph at lines 285--285
+\T1/Roboto-LF/regular/n/8 te re-glas de-ter-mi-nis-tas de-fi-ni-
+ []
+
+
+Underfull \hbox (badness 8000) in paragraph at lines 285--285
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Intento \T1/Roboto-L
+F/regular/n/8 fi-na-li-za-do,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 285--285
+\T1/Roboto-LF/regular/n/8 re-gis-tros de \T1/cmtt/m/n/8 interaccion\T1/Roboto-L
+F/regular/n/8 , \T1/cmtt/m/n/8 hecho_
+ []
+
+
+Underfull \hbox (badness 1845) in paragraph at lines 285--285
+\T1/cmtt/m/n/8 revelado \T1/Roboto-LF/regular/n/8 y \T1/cmtt/m/n/8 decision_est
+udiante\T1/Roboto-LF/regular/n/8 , y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 285--285
+\T1/cmtt/m/n/8 Valoracion\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_Competen
+cia\T1/Roboto-LF/regular/n/8 ).
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 285--285
+\T1/Roboto-LF/regular/n/8 Sa-li-da con fi-la en \T1/cmtt/m/n/8 evaluacion_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 285--285
+\T1/cmtt/m/n/8 intento \T1/Roboto-LF/regular/n/8 (\T1/cmtt/m/n/8 Puntaje_Anamne
+sis\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 285--285
+\T1/cmtt/m/n/8 Puntaje_Diagnostico\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Pu
+ntaje_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 285--285
+\T1/cmtt/m/n/8 Tratamiento\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Bonificaci
+on_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 285--285
+\T1/cmtt/m/n/8 Voz\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Fecha_Evaluacion\T
+1/Roboto-LF/regular/n/8 ), fi-las en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 285--285
+\T1/cmtt/m/n/8 resultado_competencia \T1/Roboto-LF/regular/n/8 (\T1/cmtt/m/n/8 
+ID_Tema\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 1701) in paragraph at lines 287--287
+\T1/Roboto-LF/regular/n/8 com-pa-ra-das con la res-pues-ta
+ []
+
+
+Underfull \hbox (badness 1735) in paragraph at lines 289--289
+[]|\T1/Roboto-LF/regular/n/8 Mostrar la fuen-te do-cu-men-tal
+ []
+
+
+Underfull \hbox (badness 4416) in paragraph at lines 289--289
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Intento \T1/Roboto-L
+F/regular/n/8 y fi-las de
+ []
+
+
+Underfull \hbox (badness 5490) in paragraph at lines 289--289
+\T1/cmtt/m/n/8 retroalimentacion_intento \T1/Roboto-LF/regular/n/8 li-ga-das
+ []
+
+
+Underfull \hbox (badness 4084) in paragraph at lines 289--289
+\T1/Roboto-LF/regular/n/8 pli-ca-ción de \T1/cmtt/m/n/8 bloque_retro \T1/Roboto
+-LF/regular/n/8 (\T1/cmtt/m/n/8 Titulo\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 289--289
+\T1/cmtt/m/n/8 Contenido\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Tipo\T1/Robo
+to-LF/regular/n/8 ), mar-ca tem-po-ral
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 289--289
+\T1/cmtt/m/n/8 Visualizada_en \T1/Roboto-LF/regular/n/8 y ci-ta do-cu-men-tal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 289--289
+\T1/cmtt/m/n/8 clinica\T1/Roboto-LF/regular/n/8 ; \T1/cmtt/m/n/8 Codigo_Seccion
+\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Titulo_
+ []
+
+
+Underfull \hbox (badness 1946) in paragraph at lines 291--291
+\T1/Roboto-LF/regular/n/8 cio-nes re-gis-tra-das con me-dio
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 291--291
+[]|\T1/Roboto-LF/regular/n/8 Entrada con fi-las de \T1/cmtt/m/n/8 interaccion
+ []
+
+
+Underfull \hbox (badness 3354) in paragraph at lines 291--291
+\T1/Roboto-LF/regular/n/8 de ti-po \T1/cmtt/m/n/8 pregunta \T1/Roboto-LF/regula
+r/n/8 aso-cia-das al \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 291--291
+\T1/cmtt/m/n/8 Voz \T1/Roboto-LF/regular/n/8 al-ma-ce-na-do en \T1/cmtt/m/n/8 e
+valuacion_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 293--293
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Intento \T1/Roboto-L
+F/regular/n/8 asig-na-do,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 293--293
+\T1/cmtt/m/n/8 ID_Revisor \T1/Roboto-LF/regular/n/8 (do-cen-te asig-na-do a
+ []
+
+
+Underfull \hbox (badness 1571) in paragraph at lines 293--293
+\T1/Roboto-LF/regular/n/8 la asig-na-tu-ra de la sec-ción) y tex-to
+ []
+
+
+Underfull \hbox (badness 1430) in paragraph at lines 293--293
+\T1/cmtt/m/n/8 Comentario_Revisor\T1/Roboto-LF/regular/n/8 . Sa-li-da con co-
+ []
+
+
+Underfull \hbox (badness 6348) in paragraph at lines 293--293
+\T1/Roboto-LF/regular/n/8 en \T1/cmtt/m/n/8 evaluacion_intento\T1/Roboto-LF/reg
+ular/n/8 , sin al-te-rar
+ []
+
+
+Underfull \hbox (badness 2662) in paragraph at lines 293--294
+[]|\T1/Roboto-LF/regular/n/8 Solo un do-cen-te asig-na-do a
+ []
+
+
+Underfull \hbox (badness 6252) in paragraph at lines 293--294
+\T1/Roboto-LF/regular/n/8 el co-men-ta-rio, sin mo-di-fi-car
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[35]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[36]
+Underfull \hbox (badness 10000) in paragraph at lines 322--322
+\T1/Roboto-LF/regular/n/8 re-vi-sar su his-to-rial, pun-ta-jes
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 322--322
+\T1/Roboto-LF/regular/n/8 des-glo-sa-dos y re-tro-ali-men-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 322--322
+\T1/Roboto-LF/regular/n/8 ta-ción, di-fe-ren-cian-do ca-sos
+ []
+
+
+Underfull \hbox (badness 5331) in paragraph at lines 322--322
+\T1/Roboto-LF/regular/n/8 asig-na-dos y prác-ti-ca li-bre, y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 322--322
+\T1/Roboto-LF/regular/n/8 con-sul-tar en qué sec-cio-nes
+ []
+
+
+Underfull \hbox (badness 2318) in paragraph at lines 322--322
+\T1/Roboto-LF/regular/n/8 el do-cen-te tie-ne ha-bi-li-ta-da la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 322--322
+[]|\T1/Roboto-LF/regular/n/8 Entrada con \T1/cmtt/m/n/8 ID_Estudiante \T1/Robot
+o-LF/regular/n/8 de la
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 322--322
+\T1/Roboto-LF/regular/n/8 se-sión y fil-tros op-cio-na-les (ti-po
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 322--322
+\T1/Roboto-LF/regular/n/8 de prác-ti-ca o es-ta-do). Sa-li-da con
+ []
+
+
+Underfull \hbox (badness 2096) in paragraph at lines 322--322
+\T1/Roboto-LF/regular/n/8 lis-ta-do cro-no-ló-gi-co (\T1/cmtt/m/n/8 ID_Intento\
+T1/Roboto-LF/regular/n/8 , ca-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 322--322
+\T1/Roboto-LF/regular/n/8 so, ver-sión, \T1/cmtt/m/n/8 Estado\T1/Roboto-LF/regu
+lar/n/8 , \T1/cmtt/m/n/8 Fecha_Inicio\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 322--322
+\T1/cmtt/m/n/8 Fecha_Fin\T1/Roboto-LF/regular/n/8 , pun-ta-jes des-glo-sa-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 322--322
+\T1/Roboto-LF/regular/n/8 dos y to-tal de-ri-va-do), de-ta-lle de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 322--322
+\T1/cmtt/m/n/8 retroalimentacion_intento \T1/Roboto-LF/regular/n/8 y sec-
+ []
+
+
+Underfull \hbox (badness 2521) in paragraph at lines 324--324
+\T1/Roboto-LF/regular/n/8 mer in-ten-to en pla-zo pa-ra obli-ga-to-
+ []
+
+
+Underfull \hbox (badness 1342) in paragraph at lines 324--324
+\T1/Roboto-LF/regular/n/8 bre (can-ti-dad y tiem-po sin ca-sos ni
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[37
+
+]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[38]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[39]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[40]
+<images/Diagrama_Casos_Uso.png, id=1070, 1158.3275pt x 1764.5925pt>
+File: images/Diagrama_Casos_Uso.png Graphic file (type png)
+<use images/Diagrama_Casos_Uso.png>
+Package pdftex.def Info: images/Diagrama_Casos_Uso.png  used on input line 387.
+
+(pdftex.def)             Requested size: 330.5863pt x 503.61415pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[41]
+Underfull \hbox (badness 10000) in paragraph at lines 413--413
+[]|\T1/Roboto-LF/regular/n/8 RF-01, RF-02,
+ []
+
+
+Underfull \hbox (badness 1902) in paragraph at lines 413--413
+[]|\T1/Roboto-LF/regular/n/8 Correo, có-di-go OTP o to-ken
+ []
+
+
+Underfull \hbox (badness 2111) in paragraph at lines 415--415
+[]|\T1/cmtt/m/n/8 Nombre\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Codigo\T1/Ro
+boto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_Carrera\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 415--416
+[]|\T1/Roboto-LF/regular/n/8 Registros en \T1/cmtt/m/n/8 carrera \T1/Roboto-LF/
+regular/n/8 y
+ []
+
+
+Underfull \hbox (badness 7415) in paragraph at lines 415--416
+\T1/cmtt/m/n/8 asignatura\T1/Roboto-LF/regular/n/8 , con-fir-ma-ción o
+ []
+
+
+Underfull \hbox (badness 3557) in paragraph at lines 419--419
+[]|\T1/Roboto-LF/regular/n/8 Gestionar per-fi-les do-cen-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 419--419
+\T1/Roboto-LF/regular/n/8 tes, ad-mi-nis-tra-do-res y
+ []
+
+
+Underfull \hbox (badness 2980) in paragraph at lines 419--419
+[]|\T1/cmtt/m/n/8 Nombre\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Correo \T1/R
+oboto-LF/regular/n/8 ins-ti-tu-cio-nal,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 419--420
+[]|\T1/Roboto-LF/regular/n/8 Perfil pen-dien-te o ac-tua-li-
+ []
+
+
+Underfull \hbox (badness 1910) in paragraph at lines 419--420
+\T1/Roboto-LF/regular/n/8 za-do y víncu-lo en \T1/cmtt/m/n/8 docente_
+ []
+
+
+Underfull \hbox (badness 2435) in paragraph at lines 421--421
+[]|\T1/Roboto-LF/regular/n/8 Gestionar sec-cio-nes aca-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 421--421
+[]|\T1/cmtt/m/n/8 Nombre\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Periodo\T1/R
+oboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_
+ []
+
+
+Underfull \hbox (badness 2035) in paragraph at lines 423--423
+[]|\T1/Roboto-LF/regular/n/8 Invitar es-tu-dian-tes a una
+ []
+
+
+Underfull \hbox (badness 1072) in paragraph at lines 423--423
+[]|\T1/Roboto-LF/regular/n/8 Docente; sec. co-
+ []
+
+
+Underfull \hbox (badness 7595) in paragraph at lines 423--423
+[]|\T1/cmtt/m/n/8 ID_Seccion\T1/Roboto-LF/regular/n/8 , co-rreos ins-ti-tu-
+ []
+
+
+Underfull \hbox (badness 4792) in paragraph at lines 423--424
+[]|\T1/Roboto-LF/regular/n/8 Perfiles pen-dien-tes, fi-las en
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--425
+[]|\T1/Roboto-LF/regular/n/8 Estud. inst., Do-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--425
+[]|\T1/cmtt/m/n/8 ID_Seccion\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_Estud
+iante\T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--426
+[]|\T1/Roboto-LF/regular/n/8 Aviso pre-vio de vi-si-bi-li-dad
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 425--426
+\T1/Roboto-LF/regular/n/8 y es-ta-do ac-tua-li-za-do en
+ []
+
+
+Underfull \hbox (badness 1072) in paragraph at lines 427--427
+[]|\T1/Roboto-LF/regular/n/8 Docente; sec. co-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 427--427
+[]|\T1/cmtt/m/n/8 ID_Seccion\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_Caso\
+T1/Roboto-LF/regular/n/8 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 427--427
+\T1/cmtt/m/n/8 Modalidad\T1/Roboto-LF/regular/n/8 , aper-tu-ra y cie-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 429--430
+[]|\T1/Roboto-LF/regular/n/8 Fila en \T1/cmtt/m/n/8 respuesta_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 429--430
+\T1/cmtt/m/n/8 asignacion \T1/Roboto-LF/regular/n/8 con \T1/cmtt/m/n/8 Fecha_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+[]|\T1/Roboto-LF/regular/n/8 Metadatos, he-chos, com-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 431--431
+\T1/Roboto-LF/regular/n/8 pe-ten-cias, for-mu-la-cio-nes,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 433--433
+[]|\T1/Roboto-LF/regular/n/8 Docente re-vi-sor,
+ []
+
+
+Underfull \hbox (badness 1077) in paragraph at lines 433--433
+\T1/Roboto-LF/regular/n/8 Do-cen-te au-tor de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 433--433
+[]|\T1/cmtt/m/n/8 ID_Version\T1/Roboto-LF/regular/n/8 , ac-ción (en-viar,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 433--434
+[]|\T1/Roboto-LF/regular/n/8 Estado ac-tua-li-za-do,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 433--434
+\T1/cmtt/m/n/8 ID_Aprobador\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 Fecha_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 433--434
+\T1/cmtt/m/n/8 Aprobacion \T1/Roboto-LF/regular/n/8 y ver-sión pre-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 435--435
+[]|\T1/Roboto-LF/regular/n/8 Gestionar guías clí-ni-cas,
+ []
+
+
+Underfull \hbox (badness 6876) in paragraph at lines 435--435
+\T1/Roboto-LF/regular/n/8 apar-ta-dos y blo-ques de
+ []
+
+
+Underfull \hbox (badness 4096) in paragraph at lines 435--435
+[]|\T1/Roboto-LF/regular/n/8 Docente; sec. al-
+ []
+
+
+Underfull \hbox (badness 1931) in paragraph at lines 435--436
+[]|\T1/Roboto-LF/regular/n/8 PDF con \T1/cmtt/m/n/8 Url_Documento\T1/Roboto-LF/
+regular/n/8 , re-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 439--439
+[]|\T1/cmtt/m/n/8 ID_Caso\T1/Roboto-LF/regular/n/8 , \T1/cmtt/m/n/8 ID_Asignaci
+on \T1/Roboto-LF/regular/n/8 o
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 441--441
+[]|\T1/Roboto-LF/regular/n/8 Realizar anam-ne-sis por
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 441--441
+[]|\T1/Roboto-LF/regular/n/8 Estudiante; sec.
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 441--441
+\T1/Roboto-LF/regular/n/8 ASR, len-gua-je,
+ []
+
+
+Underfull \hbox (badness 8113) in paragraph at lines 441--442
+\T1/Roboto-LF/regular/n/8 ve-la-do si co-rres-pon-de, res-
+ []
+
+
+Underfull \hbox (badness 1902) in paragraph at lines 443--443
+[]|\T1/Roboto-LF/regular/n/8 Solicitar examen fí-si-co o
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 445--445
+\T1/Roboto-LF/regular/n/8 tra-ta-mien-to, \T1/cmtt/m/n/8 Justificacion
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 445--446
+[]|\T1/Roboto-LF/regular/n/8 Filas en \T1/cmtt/m/n/8 decision_
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 445--446
+\T1/cmtt/m/n/8 estudiante \T1/Roboto-LF/regular/n/8 e in-ten-to mar-
+ []
+
+
+Underfull \hbox (badness 4981) in paragraph at lines 447--447
+[]|\T1/Roboto-LF/regular/n/8 Evaluar in-ten-to y re-vi-sar
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 447--447
+\T1/Roboto-LF/regular/n/8 re-tro-ali-men-ta-ción fun-da-
+ []
+
+
+Underfull \hbox (badness 2293) in paragraph at lines 447--447
+[]|\T1/Roboto-LF/regular/n/8 Intento fi-na-li-za-do, in-ter-ac-cio-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 447--448
+[]|\T1/Roboto-LF/regular/n/8 Puntajes par-cia-les, to-tal
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 447--448
+\T1/Roboto-LF/regular/n/8 tos/omisiones y ci-tas de
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--449
+[]|\T1/cmtt/m/n/8 ID_Intento \T1/Roboto-LF/regular/n/8 asig-na-do y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--450
+[]|\T1/Roboto-LF/regular/n/8 Observación, \T1/cmtt/m/n/8 ID_Revisor
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 449--450
+\T1/Roboto-LF/regular/n/8 y \T1/cmtt/m/n/8 Fecha_Revision \T1/Roboto-LF/regular
+/n/8 en
+ []
+
+
+Underfull \hbox (badness 5667) in paragraph at lines 451--451
+[]|\T1/Roboto-LF/regular/n/8 Consultar his-to-rial in-di-vi-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 453--453
+[]|\T1/Roboto-LF/regular/n/8 Consultar se-gui-mien-to y
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[42 <./images/Diagrama_Casos_Uso.png>]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[43]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[44]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[45]
+Underfull \hbox (badness 2922) in paragraph at lines 574--575
+\T1/Roboto-LF/regular/n/12 (\T1/cmtt/m/n/12 docente_asignatura\T1/Roboto-LF/reg
+ular/n/12 , \T1/cmtt/m/n/12 respuesta_asignacion\T1/Roboto-LF/regular/n/12 , \T
+1/cmtt/m/n/12 caso_tema\T1/Roboto-LF/regular/n/12 , \T1/cmtt/m/n/12 alternativa
+_hecho\T1/Roboto-LF/regular/n/12 , \T1/cmtt/m/n/12 resultado_
+ []
+
+
+Underfull \hbox (badness 3884) in paragraph at lines 574--575
+\T1/cmtt/m/n/12 competencia\T1/Roboto-LF/regular/n/12 , \T1/cmtt/m/n/12 decisio
+n_estudiante \T1/Roboto-LF/regular/n/12 y \T1/cmtt/m/n/12 bloque_apartado\T1/Ro
+boto-LF/regular/n/12 ); \T1/cmtt/m/n/12 inscripcion \T1/Roboto-LF/regular/n/12 
+y \T1/cmtt/m/n/12 hecho_revelado
+ []
+
+
+Underfull \hbox (badness 1748) in paragraph at lines 576--577
+\T1/Roboto-LF/regular/n/12 quién emi-tió ca-da in-vi-ta-ción (\T1/cmtt/m/n/12 I
+D_Invitador\T1/Roboto-LF/regular/n/12 , obli-ga-to-rio) en \T1/cmtt/m/n/12 insc
+ripcion\T1/Roboto-LF/regular/n/12 ; la jus-ti-fi-ca-ción
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[46]
+Underfull \hbox (badness 10000) in paragraph at lines 584--585
+\T1/cmtt/m/n/12 alternativa_hecho\T1/Roboto-LF/regular/n/12 , \T1/cmtt/m/n/12 h
+echo_revelado\T1/Roboto-LF/regular/n/12 , \T1/cmtt/m/n/12 decision_estudiante\T
+1/Roboto-LF/regular/n/12 , \T1/cmtt/m/n/12 resultado_competencia \T1/Roboto-LF/
+regular/n/12 y
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 611--611
+[]|\T1/cmtt/m/n/10 perfil_usuario\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 611--611
+\T1/cmtt/m/n/10 dominio_institucional\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 611--611
+\T1/cmtt/m/n/10 carrera\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 asignatura\
+T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 611--611
+\T1/cmtt/m/n/10 docente_asignatura\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 
+seccion\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 611--611
+\T1/cmtt/m/n/10 inscripcion\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 asignac
+ion_caso\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 1762) in paragraph at lines 611--612
+[]|\T1/Roboto-LF/regular/n/10 Gestiona iden-ti-dad, rol, es-ta-do del
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 613--613
+[]|\T1/cmtt/m/n/10 tema_clinico\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 cas
+o\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 613--613
+\T1/cmtt/m/n/10 caso_tema\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 version_c
+aso\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 613--613
+\T1/cmtt/m/n/10 categoria_ficha\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 hec
+ho_clinico\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 613--613
+\T1/cmtt/m/n/10 formulacion_hecho\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 a
+lternativa\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 3514) in paragraph at lines 613--613
+\T1/cmtt/m/n/10 alternativa_hecho\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 g
+uia_clinica\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 3525) in paragraph at lines 613--614
+\T1/Roboto-LF/regular/n/10 ver-sio-nes, su apro-ba-ción do-cen-te,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 615--615
+[]|\T1/Roboto-LF/regular/n/10 Módulo 3: Prác-ti-ca
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 615--615
+[]|\T1/cmtt/m/n/10 intento\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 interacc
+ion\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 615--615
+\T1/cmtt/m/n/10 hecho_revelado\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 617--617
+[]|\T1/cmtt/m/n/10 evaluacion_intento\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 619--619
+[]|\T1/Roboto-LF/regular/n/10 Módulo 5: Re-tro-ali-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 619--619
+[]|\T1/cmtt/m/n/10 bloque_retro\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 blo
+que_apartado\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 621--621
+[]|\T1/Roboto-LF/regular/n/10 Progreso y se-gui-
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[47]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[48]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[49]
+Underfull \hbox (badness 10000) in paragraph at lines 684--685
+[]|\T1/cmtt/m/n/10 perfil_usuario\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 d
+ominio_institucional\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 docente_asigna
+tura\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 698--699
+[]|\T1/cmtt/m/n/10 tema_clinico\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 cas
+o_tema\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 hecho_clinico\T1/Roboto-LF/r
+egular/n/10 , \T1/cmtt/m/n/10 formulacion_hecho\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 704--705
+[]|\T1/cmtt/m/n/10 bloque_retro\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 blo
+que_apartado\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 apartado_guia\T1/Robot
+o-LF/regular/n/10 , \T1/cmtt/m/n/10 hecho_clinico\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 706--707
+[]|\T1/cmtt/m/n/10 guia_clinica\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 apa
+rtado_guia\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 version_caso\T1/Roboto-L
+F/regular/n/10 , \T1/cmtt/m/n/10 hecho_clinico\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 730--731
+[]|\T1/cmtt/m/n/10 caso\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 version_cas
+o\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 asignacion_caso\T1/Roboto-LF/regu
+lar/n/10 , \T1/cmtt/m/n/10 inscripcion\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n
+/10 intento\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 4229) in paragraph at lines 748--748
+[]|\T1/Roboto-LF/regular/n/10 Evaluación y re-tro-ali-
+ []
+
+
+Underfull \hbox (badness 4229) in paragraph at lines 750--750
+[]|\T1/Roboto-LF/regular/n/10 Evaluación y re-tro-ali-
+ []
+
+
+Underfull \hbox (badness 4229) in paragraph at lines 752--752
+[]|\T1/Roboto-LF/regular/n/10 Evaluación y re-tro-ali-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 752--753
+[]|\T1/cmtt/m/n/10 retroalimentacion_intento\T1/Roboto-LF/regular/n/10 , \T1/cm
+tt/m/n/10 bloque_retro\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 bloque_apart
+ado\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 4229) in paragraph at lines 754--754
+[]|\T1/Roboto-LF/regular/n/10 Evaluación y re-tro-ali-
+ []
+
+
+Underfull \hbox (badness 4229) in paragraph at lines 756--756
+[]|\T1/Roboto-LF/regular/n/10 Evaluación y re-tro-ali-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 756--757
+[]|\T1/cmtt/m/n/10 evaluacion_intento\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/
+10 intento\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 asignacion_caso\T1/Robot
+o-LF/regular/n/10 , \T1/cmtt/m/n/10 seccion\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 758--759
+[]|\T1/cmtt/m/n/10 intento\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 evaluaci
+on_intento\T1/Roboto-LF/regular/n/10 , \T1/cmtt/m/n/10 retroalimentacion_intent
+o\T1/Roboto-LF/regular/n/10 ,
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[50]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[51]
+<images/Modelo_Entidad_Relacion.png, id=1152, 9130.11pt x 5926.14pt>
+File: images/Modelo_Entidad_Relacion.png Graphic file (type png)
+<use images/Modelo_Entidad_Relacion.png>
+Package pdftex.def Info: images/Modelo_Entidad_Relacion.png  used on input line
+ 772.
+(pdftex.def)             Requested size: 583.44739pt x 378.702pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[52
+
+ <./images/Modelo_Entidad_Relacion.png>]
+<images/ModeloRelacional.png, id=1158, 9367.99875pt x 5817.735pt>
+File: images/ModeloRelacional.png Graphic file (type png)
+<use images/ModeloRelacional.png>
+Package pdftex.def Info: images/ModeloRelacional.png  used on input line 781.
+(pdftex.def)             Requested size: 583.35434pt x 362.27597pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[53
+
+
+ <./images/ModeloRelacional.png>]) (Capitulo5.tex
+Cap\'{\i }tulo 5.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[54
+
+
+]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[55]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[56]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[57]
+<images/Reemplazar.png, id=1189, 2826.56pt x 1541.76pt>
+File: images/Reemplazar.png Graphic file (type png)
+<use images/Reemplazar.png>
+Package pdftex.def Info: images/Reemplazar.png  used on input line 86.
+(pdftex.def)             Requested size: 491.32906pt x 267.97707pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[58
+
+ <./images/Reemplazar.png>]
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/n' aliased to
+(Font)              `T1/Roboto-LF/regular/n' on input line 94.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/n' will be
+(Font)              scaled to size 10.95pt on input line 94.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/b/n' aliased to
+(Font)              `T1/Roboto-LF/bold/n' on input line 96.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/bold/n' will be
+(Font)              scaled to size 10.95pt on input line 96.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[59
+
+
+]) (Capitulo6.tex
+Cap\'{\i }tulo 6.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[60
+
+
+]) (Capitulo7.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[61]
+Cap\'{\i }tulo 7.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[62
+
+]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[63]) (Conclusion.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[64]
+Cap\'{\i }tulo 8.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[65
+
+])
+(C:\Users\victo\Downloads\Proyecto_de_Titulacion\build\TrabajoTitulacion.bbl
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[66]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[67
+
+]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[68]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[69]) (Anexos.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[70]
+LaTeX Font Info:    Font shape `T1/Roboto-LF/m/n' aliased to
+(Font)              `T1/Roboto-LF/regular/n' on input line 5.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/regular/n' will be
+(Font)              scaled to size 6.0pt on input line 5.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[71]
+Anexos A.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[72
+
+]
+Anexos B.
+
+Underfull \hbox (badness 1048) in paragraph at lines 42--43
+\T1/cmtt/m/n/12 ID_Usuario \T1/Roboto-LF/regular/n/12 e \T1/cmtt/m/n/12 ID_Cuen
+ta \T1/Roboto-LF/regular/n/12 (y las cla-ves fo-rá-neas que re-fe-ren-cian a \T
+1/cmtt/m/n/12 perfil_usuario\T1/Roboto-LF/regular/n/12 ),
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[73
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 76--77
+[]|\T1/Roboto-LF/regular/n/8 Rol asig-na-do al usua-rio. Va-lo-res per-mi-ti-do
+s:
+ []
+
+
+Underfull \hbox (badness 6741) in paragraph at lines 78--79
+[]|\T1/Roboto-LF/regular/n/8 Estado ope-ra-ti-vo del per-fil. Va-lo-res per-mi-
+ti-dos:
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[74]
+Underfull \hbox (badness 2818) in paragraph at lines 286--287
+[]|\T1/Roboto-LF/regular/n/8 Modalidad de la asig-na-ción. Va-lo-res per-mi-ti-
+dos:
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[75]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[76]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[77]
+Underfull \hbox (badness 1681) in paragraph at lines 538--539
+[]|\T1/Roboto-LF/regular/n/8 Clave fo-rá-nea a \T1/cmtt/m/n/8 tema_clinico \T1/
+Roboto-LF/regular/n/8 con \T1/cmtt/m/n/8 Tipo \T1/Roboto-LF/regular/n/8 igual a
+
+ []
+
+
+Underfull \hbox (badness 1681) in paragraph at lines 606--607
+[]|\T1/Roboto-LF/regular/n/8 Clave fo-rá-nea a \T1/cmtt/m/n/8 tema_clinico \T1/
+Roboto-LF/regular/n/8 con \T1/cmtt/m/n/8 Tipo \T1/Roboto-LF/regular/n/8 igual a
+
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[78]
+Underfull \hbox (badness 3536) in paragraph at lines 660--661
+[]|\T1/Roboto-LF/regular/n/8 Título de la guía clí-ni-ca; in-te-gra \T1/cmtt/m/
+n/8 UQ1 \T1/Roboto-LF/regular/n/8 jun-to con
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[79]
+Underfull \hbox (badness 1048) in paragraph at lines 734--735
+[]|\T1/Roboto-LF/regular/n/8 Estado del in-ten-to. Va-lo-res per-mi-ti-dos: \T1
+/cmtt/m/n/8 en_curso\T1/Roboto-LF/regular/n/8 ,
+ []
+
+) (Ejemplos.tex
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[80]
+Anexos C.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/b/n' aliased to
+(Font)              `T1/Roboto-LF/bold/n' on input line 3.
+LaTeX Font Info:    Font shape `T1/Roboto-LF/bold/n' will be
+(Font)              scaled to size 20.74pt on input line 3.
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
+)
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
+nput line 10.
+LaTeX Font Info:    Font shape `T1/cmtt/bx/n' in size <12> not available
+(Font)              Font shape `T1/cmtt/m/n' tried instead on input line 11.
+
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[81
+
+]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[82]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[83]
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang2.sty
+File: lstlang2.sty 2025/11/14 1.11b listings language file
+)
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[84]
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang2.sty
+File: lstlang2.sty 2025/11/14 1.11b listings language file
+)
+(C:\Users\victo\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2025/11/14 1.11b listings language file
+)
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[85]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[86]
+Underfull \hbox (badness 2486) in paragraph at lines 253--254
+\T1/Roboto-LF/regular/n/12 MN103, PA-RISC, Po-werPC, s390, S+core, Su-perH,
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[87]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[88]
+<images/Logo-ULagos.png, id=1569, 530.2209pt x 172.2435pt>
+File: images/Logo-ULagos.png Graphic file (type png)
+<use images/Logo-ULagos.png>
+Package pdftex.def Info: images/Logo-ULagos.png  used on input line 364.
+(pdftex.def)             Requested size: 250.24199pt x 81.29086pt.
+File: images/Logo-ULagos.png Graphic file (type png)
+<use images/Logo-ULagos.png>
+Package pdftex.def Info: images/Logo-ULagos.png  used on input line 372.
+(pdftex.def)             Requested size: 155.1488pt x 50.39876pt.
+File: images/Logo-ULagos.png Graphic file (type png)
+<use images/Logo-ULagos.png>
+Package pdftex.def Info: images/Logo-ULagos.png  used on input line 378.
+(pdftex.def)             Requested size: 155.1488pt x 50.39876pt.
+File: images/Logo-ULagos.png Graphic file (type png)
+<use images/Logo-ULagos.png>
+Package pdftex.def Info: images/Logo-ULagos.png  used on input line 384.
+(pdftex.def)             Requested size: 155.1488pt x 50.39876pt.
+File: images/Logo-ULagos.png Graphic file (type png)
+<use images/Logo-ULagos.png>
+Package pdftex.def Info: images/Logo-ULagos.png  used on input line 395.
+(pdftex.def)             Requested size: 227.62204pt x 73.94235pt.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[89 <./images/Logo-ULagos.png>])
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[90]
+(C:\Users\victo\Downloads\Proyecto_de_Titulacion\build\TrabajoTitulacion.aux
+LaTeX Info: Redefining \. on input line 13.
+LaTeX Info: Redefining \% on input line 13.
+)
+ ***********
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-11-26>
+ ***********
+Package rerunfilecheck Info: File `TrabajoTitulacion.out' has not changed.
+(rerunfilecheck)             Checksum: E81EA98CC58146C3103337D9E8C77600;20960.
+ ) 
+Here is how much of TeX's memory you used:
+ 36860 strings out of 467231
+ 692673 string characters out of 5400834
+ 1895321 words of memory out of 5000000
+ 65121 multiletter control sequences out of 15000+600000
+ 752529 words of font info for 139 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 97i,12n,134p,3949b,2417s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\victo\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tctt
+0800.pk> <C:\Users\victo\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi60
+0\tctt1200.pk> <C:\Users\victo\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec
+/dpi600\ectt1000.pk> <C:\Users\victo\AppData\Local\MiKTeX\fonts/pk/ljfour/jknap
+pen/ec/dpi600\ectt0800.pk> <C:\Users\victo\AppData\Local\MiKTeX\fonts/pk/ljfour
+/jknappen/ec/dpi600\ectt1200.pk><C:/Users/victo/AppData/Local/Programs/MiKTeX/f
+onts/type1/google/roboto/Roboto-Bold.pfb><C:/Users/victo/AppData/Local/Programs
+/MiKTeX/fonts/type1/google/roboto/Roboto-Italic.pfb><C:/Users/victo/AppData/Loc
+al/Programs/MiKTeX/fonts/type1/google/roboto/Roboto-Regular.pfb><C:/Users/victo
+/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Us
+ers/victo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pf
+b><C:/Users/victo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/
+cmr12.pfb><C:/Users/victo/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsf
+onts/cm/cmr8.pfb><C:/Users/victo/AppData/Local/Programs/MiKTeX/fonts/type1/publ
+ic/amsfonts/cm/cmsy10.pfb><C:/Users/victo/AppData/Local/Programs/MiKTeX/fonts/t
+ype1/public/amsfonts/cm/cmsy8.pfb>
+Output written on C:\Users\victo\Downloads\Proyecto_de_Titulacion\build\Trabajo
+Titulacion.pdf (100 pages, 7555237 bytes).
+PDF statistics:
+ 1950 PDF objects out of 2073 (max. 8388607)
+ 533 named destinations out of 1000 (max. 500000)
+ 803 words of extra memory for PDF output out of 10000 (max. 10000000)
+

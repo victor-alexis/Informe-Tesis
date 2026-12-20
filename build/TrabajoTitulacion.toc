@@ -1,0 +1,96 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{Resumen}{\es@scroman {ii}}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Formulación del Proyecto}{2}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Propósito}{2}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Identificación del Problema}{4}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Justificación y Aporte}{4}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Utilidad del Sistema}{5}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Impacto y Aporte}{6}{subsection.1.3.2}%
+\contentsline {section}{\numberline {1.4}Marco Teórico}{7}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Razonamiento clínico y toma de decisiones clínicas}{7}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Aprendizaje colaborativo}{8}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}Gamificación}{9}{subsection.1.4.3}%
+\contentsline {subsection}{\numberline {1.4.4}Reconocimiento de voz (Speech-to-Text)}{10}{subsection.1.4.4}%
+\contentsline {subsection}{\numberline {1.4.5}Sistema de Apoyo a la Decisión Clínica (SADC)}{11}{subsection.1.4.5}%
+\contentsline {section}{\numberline {1.5}Estado del Arte}{12}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Comparativa Frente a Soluciones Actuales}{14}{subsection.1.5.1}%
+\contentsline {chapter}{\numberline {2}Metodología de Trabajo: Arquitectura y Planificación}{16}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Alcance: Delimitación de la Intervención}{16}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Incluye el software}{16}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Queda fuera del alcance}{17}{subsection.2.1.2}%
+\contentsline {section}{\numberline {2.2}Objetivos}{17}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Objetivo General}{17}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Objetivos Específicos}{17}{subsection.2.2.2}%
+\contentsline {section}{\numberline {2.3}Desglose de Actividades y Tareas}{18}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Planificación Temporal}{19}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Carta Gantt}{20}{subsection.2.4.1}%
+\contentsline {section}{\numberline {2.5}Análisis de Viabilidad del Proyecto}{21}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Viabilidad Técnica y Tecnológica}{21}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Viabilidad Operativa y Social}{22}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.5.3}Viabilidad de Plazos y Costos}{22}{subsection.2.5.3}%
+\contentsline {section}{\numberline {2.6}Marco Metodológico de Desarrollo}{22}{section.2.6}%
+\contentsline {chapter}{\numberline {3}Descripción General de la Solución}{23}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Perspectiva del Artefacto o Solución}{23}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Funciones Principales del Sistema}{24}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Caracterización de Usuarios u Operadores}{25}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Restricciones de Diseño e Implementación}{25}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Suposiciones y Dependencias}{26}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Suposiciones}{26}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Dependencias}{26}{subsection.3.5.2}%
+\contentsline {chapter}{\numberline {4}Especificación de Requisitos del Software}{27}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Interfaces Externas}{27}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Interfaces de Usuario}{27}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Interfaces de Hardware}{28}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}Interfaces de Software}{28}{subsection.4.1.3}%
+\contentsline {subsection}{\numberline {4.1.4}Interfaces de Comunicación}{29}{subsection.4.1.4}%
+\contentsline {section}{\numberline {4.2}Requisitos Funcionales}{29}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Requisitos Tecnológicos}{37}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Seguridad Informática}{39}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Casos de Uso}{41}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Modelamiento de Datos}{46}{section.4.6}%
+\contentsline {chapter}{\numberline {5}Análisis Económico y Presupuestario}{54}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Naturaleza del Proyecto y Enfoque Económico}{54}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Presupuesto Detallado de la Investigación}{55}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Costos de Personal y Horas de Investigación}{55}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Infraestructura, Equipamiento y Recursos Computacionales}{55}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}Costos de Difusión Científica y Propiedad Intelectual}{55}{subsection.5.2.3}%
+\contentsline {section}{\numberline {5.3}Análisis de Costo-Efectividad y Fuentes de Financiamiento}{56}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Indicadores de Costo-Efectividad Académica}{56}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Identificación de Fondos y Sostenibilidad}{56}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}Presupuestación Temporal del Camino Crítico (CPM/Gantt)}{56}{section.5.4}%
+\contentsline {chapter}{\numberline {6}Desarrollo e Implementación de la Solución}{60}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Selección de Herramientas, Materiales o Lenguajes}{60}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Propiedades Técnicas y Justificación}{60}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Ventajas y Desventajas Comparativas}{61}{subsection.6.1.2}%
+\contentsline {section}{\numberline {6.2}Arquitectura y Diseño Detallado de la Solución}{61}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Construcción e Integración de Componentes}{61}{section.6.3}%
+\contentsline {chapter}{\numberline {7}Aseguramiento de la Calidad y Validación}{62}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Aseguramiento de la Calidad (QA) (\textcolor [RGB]{202,54,37}{Opcional})}{62}{section.7.1}%
+\contentsline {subsection}{\numberline {7.1.1}Modelo o Estándar de Calidad}{62}{subsection.7.1.1}%
+\contentsline {subsection}{\numberline {7.1.2}Técnica y Plan de Implementación}{62}{subsection.7.1.2}%
+\contentsline {section}{\numberline {7.2}Proceso de Prueba y Ensayos de Verificación (\textcolor [RGB]{202,54,37}{Opcional})}{63}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Criterios y Enfoques de Prueba}{63}{subsection.7.2.1}%
+\contentsline {section}{\numberline {7.3}Niveles de Prueba y Ensayos Sistemáticos}{63}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Pruebas Unitarias o Ensayos de Componentes}{63}{subsection.7.3.1}%
+\contentsline {subsection}{\numberline {7.3.2}Pruebas de Integración}{63}{subsection.7.3.2}%
+\contentsline {subsection}{\numberline {7.3.3}Pruebas de Sistema, Rendimiento y Resistencia}{63}{subsection.7.3.3}%
+\contentsline {subsection}{\numberline {7.3.4}Pruebas de Aceptación y Validación por el Usuario}{64}{subsection.7.3.4}%
+\contentsline {chapter}{\numberline {8}Conclusiones}{65}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Principales Aportes de la Ingeniería}{65}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Contraste de Resultados y Cumplimiento de Objetivos}{65}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Limitaciones y Trabajos Futuros}{66}{section.8.3}%
+\contentsline {chapter}{\numberline {A}Definiciones, Acrónimos y Abreviaturas}{72}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Definiciones}{72}{appendix.A.1}%
+\contentsline {section}{\numberline {A.2}Acrónimos y Abreviaturas}{72}{appendix.A.2}%
+\contentsline {chapter}{\numberline {B}Material Complementario y Configuraciones}{73}{appendix.B}%
+\contentsline {section}{\numberline {B.1}Convenciones del diccionario}{73}{appendix.B.1}%
+\contentsline {section}{\numberline {B.2}Módulo 1: Usuarios y gestión académica}{74}{appendix.B.2}%
+\contentsline {section}{\numberline {B.3}Módulo 2: Casos clínicos y su contenido}{76}{appendix.B.3}%
+\contentsline {section}{\numberline {B.4}Módulo 3: Práctica del estudiante}{80}{appendix.B.4}%
+\contentsline {chapter}{\numberline {C}Ejemplos de Usos de \LaTeX }{81}{appendix.C}%
+\contentsline {section}{\numberline {C.1}Códigos de Programación}{81}{appendix.C.1}%
+\contentsline {section}{\numberline {C.2}Entornos}{85}{appendix.C.2}%
+\contentsline {section}{\numberline {C.3}Tablas}{87}{appendix.C.3}%
+\contentsline {section}{\numberline {C.4}Formulas Matemáticas}{88}{appendix.C.4}%
+\contentsline {section}{\numberline {C.5}Items, Descripciones y Enumeraciones}{88}{appendix.C.5}%
+\contentsline {section}{\numberline {C.6}Figuras}{89}{appendix.C.6}%
