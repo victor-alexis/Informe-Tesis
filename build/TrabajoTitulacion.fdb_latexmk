@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex build/TrabajoTitulacion"] 1797773720.80416 "build/TrabajoTitulacion.aux" "build/TrabajoTitulacion.bbl" "build/TrabajoTitulacion" 1797773774.78054 0
+["bibtex build/TrabajoTitulacion"] 1797773720.80416 "build/TrabajoTitulacion.aux" "build/TrabajoTitulacion.bbl" "build/TrabajoTitulacion" 1798042139.06641 0
   "./bibliografia.bib" 1797727938 15844 55fdcbc26918cfe14ee1fe5d10e24dd0 ""
   "C:/Users/victo/AppData/Local/Programs/MiKTeX/bibtex/bst/bibtex/ieeetr.bst" 1291864344 18361 1a00e58565e7f19bf2b3e1bfb82254ae ""
-  "build/TrabajoTitulacion.aux" 1797773771 46372 42f8fcb111fd117c261d4d8795329934 "pdflatex"
+  "build/TrabajoTitulacion.aux" 1798042136 46372 42f8fcb111fd117c261d4d8795329934 "pdflatex"
   (generated)
   "build/TrabajoTitulacion.bbl"
   "build/TrabajoTitulacion.blg"
   (rewritten before read)
-["pdflatex"] 1797773744.73175 "TrabajoTitulacion.tex" "build/TrabajoTitulacion.pdf" "TrabajoTitulacion" 1797773774.78304 0
+["pdflatex"] 1798042105.3911 "c:/Users/dev/Git(Victor-Alexis)/Informe-Tesis/TrabajoTitulacion.tex" "build/TrabajoTitulacion.pdf" "TrabajoTitulacion" 1798042139.0678 0
   "Agradecimientos.tex" 1797727938 140 ad11637addb60a1bf8b369163d7e12c4 ""
   "Anexos.tex" 1797732526 39748 b1839d0d34ed1af3f29d6c1205e5c1fd ""
   "C:/Users/victo/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1797732186 337996 5cdb3e71d0a644f44dde0b2ea49e368c ""
@@ -284,13 +284,14 @@
   "Macros.tex" 1797727939 18542 c497932ba87d33b02127a057aa79c13d ""
   "Resumen.tex" 1797727939 3020 2c81316d0d11ea91216f63db91f4a66f ""
   "TrabajoTitulacion.tex" 1797773513 3329 9e4aed1de3eebb3ec116024402c1e42c ""
-  "build/TrabajoTitulacion.aux" 1797773771 46372 42f8fcb111fd117c261d4d8795329934 "pdflatex"
+  "build/TrabajoTitulacion.aux" 1798042136 46372 42f8fcb111fd117c261d4d8795329934 "pdflatex"
   "build/TrabajoTitulacion.bbl" 1797773721 12007 d0b710124503dfebbb47d133817102a4 "bibtex build/TrabajoTitulacion"
-  "build/TrabajoTitulacion.lof" 1797773772 1373 d1cdc0cc62e1ed81522f5142637d571b "pdflatex"
-  "build/TrabajoTitulacion.lol" 1797773772 554 60d9c03b78ca68c3d96ac2b6bd5c7cf6 "pdflatex"
-  "build/TrabajoTitulacion.lot" 1797773772 6131 870bb2f7db2043019b404280e3c34abe "pdflatex"
-  "build/TrabajoTitulacion.out" 1797773771 20960 e81ea98cc58146c3103337d9e8c77600 "pdflatex"
-  "build/TrabajoTitulacion.toc" 1797773772 9171 4f111e724909569332c306abe2612da1 "pdflatex"
+  "build/TrabajoTitulacion.lof" 1798042136 1373 d1cdc0cc62e1ed81522f5142637d571b "pdflatex"
+  "build/TrabajoTitulacion.lol" 1798042136 554 60d9c03b78ca68c3d96ac2b6bd5c7cf6 "pdflatex"
+  "build/TrabajoTitulacion.lot" 1798042136 6131 870bb2f7db2043019b404280e3c34abe "pdflatex"
+  "build/TrabajoTitulacion.out" 1798042136 20960 e81ea98cc58146c3103337d9e8c77600 "pdflatex"
+  "build/TrabajoTitulacion.toc" 1798042136 9171 4f111e724909569332c306abe2612da1 "pdflatex"
+  "c:/Users/dev/Git(Victor-Alexis)/Informe-Tesis/TrabajoTitulacion.tex" 1797773513 3329 9e4aed1de3eebb3ec116024402c1e42c ""
   "images/Diagrama_Casos_Uso.png" 1797727939 399310 d79ede7472a2046c41761314e75e1711 ""
   "images/Logo-ULagos.png" 1797727939 40691 5faee6d5f283390b5ea69ee312846458 ""
   "images/ModeloRelacional.png" 1797727939 3021344 a0bc222c9a601052c342e0c8620e9d51 ""
