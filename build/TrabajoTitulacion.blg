@@ -5,36 +5,36 @@ Reallocating 'name_of_file' (item size: 1) to 7 items.
 The style file: ieeetr.bst
 Reallocating 'name_of_file' (item size: 1) to 13 items.
 Database file #1: bibliografia.bib
-You've used 45 entries,
+You've used 67 entries,
             1876 wiz_defined-function locations,
-            735 strings with 13297 characters,
-and the built_in function-call counts, 12088 in all, are:
-= -- 1142
-> -- 623
+            831 strings with 17380 characters,
+and the built_in function-call counts, 15080 in all, are:
+= -- 1450
+> -- 711
 < -- 0
-+ -- 226
-- -- 181
-* -- 879
-:= -- 1766
-add.period$ -- 59
-call.type$ -- 45
-change.case$ -- 42
++ -- 270
+- -- 203
+* -- 989
+:= -- 2206
+add.period$ -- 103
+call.type$ -- 67
+change.case$ -- 64
 chr.to.int$ -- 0
-cite$ -- 45
-duplicate$ -- 606
-empty$ -- 1073
-format.name$ -- 181
-if$ -- 2931
+cite$ -- 67
+duplicate$ -- 694
+empty$ -- 1469
+format.name$ -- 203
+if$ -- 3701
 int.to.chr$ -- 0
-int.to.str$ -- 45
+int.to.str$ -- 67
 missing$ -- 50
-newline$ -- 152
-num.names$ -- 47
-pop$ -- 146
+newline$ -- 240
+num.names$ -- 69
+pop$ -- 278
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 400
+skip$ -- 466
 stack$ -- 0
 substring$ -- 582
 swap$ -- 257
@@ -43,6 +43,6 @@ text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
 warning$ -- 0
-while$ -- 104
-width$ -- 47
-write$ -- 458
+while$ -- 126
+width$ -- 69
+write$ -- 678

@@ -1,105 +1,478 @@
 \chapter{Análisis Económico y Presupuestario}\label{economico}
 
-\azul{Este capítulo evalúa la factibilidad económica y la asignación eficiente de recursos del proyecto. Dependiendo de la naturaleza de la iniciativa, el estudiante debe aplicar el enfoque correspondiente:
-	\begin{enumerate}
-		\item \textbf{Proyectos de Desarrollo Tecnológico o Aplicados:} Requieren un estudio de mercado, flujo de caja comercial e indicadores financieros tradicionales (VAN, TIR, PRI) \cite[p. ~15]{sapag1989preparacion}.
-		\item \textbf{Proyectos de Investigación Científica / Publicación (Paper):} Sustituyen la venta comercial por la estructuración detallada del costo de la investigación, el análisis de costo-efectividad, la presupuestación de la difusión científica (tarifas APC, congresos) y la valoración del retorno académico e institucional.
-	\end{enumerate}
-}
+Este capítulo evalúa la factibilidad económica y presupuestaria del software descrito en los capítulos anteriores. Para ello, se cuantifican los recursos necesarios para su desarrollo y operación, se compara el producto con alternativas existentes en el mercado, se construyen flujos de caja en tres escenarios y se vincula el presupuesto con la planificación temporal del proyecto. Todos los montos se expresan en pesos chilenos (CLP) de diciembre de 2026. Cuando una fuente original publica sus precios en dólares estadounidenses (USD), se muestra el valor original y su conversión al dólar observado del Banco Central de Chile del 30 y 31 de diciembre de 2026, equivalente a \$1.021,95 CLP por USD \cite{bcentral2026dolar}.
 
 \section{Naturaleza del Proyecto y Enfoque Económico}
 
-\azul{El documento define la orientación del trabajo. En iniciativas investigativas cuyo entregable principal sea una publicación en una revista indexada (WoS/Scopus), un congreso o una patente, se justifica la omisión del flujo de caja de ventas. En su lugar, el análisis argumenta cómo los recursos financieros y de cómputo invertidos garantizan la viabilidad metodológica y la transferencia del conocimiento generado.}
+El proyecto corresponde a un desarrollo tecnológico aplicado cuyo entregable principal es un software funcional para la práctica autónoma de casos clínicos en Obstetricia y Puericultura. Su propósito no es la publicación de un artículo científico ni la obtención de una patente, por lo que corresponde aplicar el enfoque tradicional de evaluación de proyectos tecnológicos: estudio de mercado acotado, estimación de costos de inversión y operación, construcción de flujo de caja y cálculo de indicadores financieros \cite{sapag1989preparacion}.
 
-\moradoc{Ejemplo: El presente proyecto postula una investigación aplicada enfocada en la optimización de algoritmos de reparación de datos inconsistentes. Dado que el resultado primario corresponde a un artículo científico destinado a una conferencia internacional indexada y a la liberación de código abierto, el análisis económico no contempla la comercialización directa del software, sino la evaluación de costo-efectividad del desarrollo y la asignación del presupuesto de investigación.}
+Dado que la Universidad de Los Lagos es una institución estatal sin fines de lucro, el proyecto no busca necesariamente generar utilidades comerciales, pero sí transparentar el costo real de desarrollar, operar y sostener la solución en el tiempo. La evaluación se realiza a precios constantes (sin inflación proyectada) en un horizonte compuesto por el año 0 de desarrollo (22 semanas, entre noviembre de 2026 y abril de 2027) más 3 años de operación \textbf{[SUPUESTO POR CONFIRMAR]}, coherente con la rápida evolución de las tecnologías web y de los servicios externos de inteligencia artificial.
 
-\section{Presupuesto Detallado de la Investigación}
+Para el caso base se utiliza una tasa de descuento real anual de 6\,\% \textbf{[SUPUESTO POR CONFIRMAR]}, en línea con el criterio histórico de evaluación social en Chile. Como antecedente actualizado, el Ministerio de Desarrollo Social y Familia rebajó la Tasa Social de Descuento (TSD) desde 6\,\% a 5,5\,\% en el marco del Sistema Nacional de Inversiones \cite{mds2026tasa}, por lo que en el análisis de sensibilidad se evalúan además las tasas de 5,5\,\%, 10\,\% y 12\,\% (estas dos últimas como referencia de tasa privada). No se consideran impuestos a la renta ni valor residual al término del año 3 \textbf{[SUPUESTO POR CONFIRMAR]}.
 
-\azul{Esta sección sistematiza la totalidad de los costos directos e indirectos requeridos para concebir, ejecutar y validar la investigación. La cuantificación rigurosa de los recursos evita subestimaciones presupuestarias durante la fase experimental.}
-
-\subsection{Costos de Personal y Horas de Investigación}
-
-\azul{Se valoriza el tiempo asignado por los investigadores, estudiantes tesistas y personal técnico de apoyo, calculando la tarifa horaria académica sobre la dedicación semanal comprometida.}
-
-\moradoc{Ejemplo de Costos de Personal:
-	\begin{itemize}
-		\item \textbf{Investigador/a Principal / Estudiante Tesista:} 20 horas/semana durante 16 semanas a \$12.000 CLP/hora = \$3.840.000 CLP.
-		\item \textbf{Asesoría Externa / Co-autoría:} 10 horas de consultoría especializada a \$25.000 CLP/hora = \$250.000 CLP.
-\end{itemize}}
-
-\subsection{Infraestructura, Equipamiento y Recursos Computacionales}
-
-\azul{Incluye la depreciación de hardware, adquisición de componentes, licencias de software, alquiler de instancias de cómputo en la nube (AWS, GCP, Azure) o uso de laboratorios especializados requeridos para las simulaciones y experimentos.}
-
-\moradoc{Ejemplo: Uso de instancias en la nube con aceleración por GPU (NVIDIA A100) para el entrenamiento y validación de los modelos analíticos durante 150 horas de cómputo = \$450.000 CLP.}
-
-\subsection{Costos de Difusión Científica y Propiedad Intelectual}
-
-\azul{Un proyecto enfocado en la producción de un \textit{paper} exige presupuestar los desembolsos asociados a la comunicación de los resultados. Esto contempla:}
+Los tres indicadores financieros utilizados se definen a continuación:
 
 \begin{itemize}
-	\item \azul{\textbf{Derechos de Publicación (APC - Article Processing Charge):} Tarifas de acceso abierto en revistas internacionales o congresos.}
-	\item \azul{\textbf{Inscripción y Asistencia a Eventos Académicos:} Registro en conferencias, pasajes, viáticos y alojamiento.}
-	\item \azul{\textbf{Servicios de Edición y Traducción Científica:} Corrección de estilo y traducción técnica al idioma inglés por servicios profesionales.}
+	\item \textbf{Valor Actual Neto (VAN):} mide la diferencia entre el valor presente de los flujos de caja futuros y la inversión inicial, descontados a la tasa $r$. Un VAN positivo indica que los beneficios superan los costos al costo de oportunidad elegido; un VAN negativo indica lo contrario. Su fórmula se presenta en la Ecuación~\ref{eq:van}.
+	\item \textbf{Tasa Interna de Retorno (TIR):} corresponde a la tasa de descuento que hace que el VAN sea exactamente igual a cero, según la Ecuación~\ref{eq:tir}. Si los flujos de caja posteriores al año 0 no cambian de signo o resultan siempre negativos, la TIR no se encuentra definida.
+	\item \textbf{Período de Recuperación de la Inversión (PRI):} indica el tiempo necesario para que la suma de los flujos de caja futuros descontados iguale la inversión inicial. Con interpolación lineal entre el último año con acumulado negativo ($t-1$) y el primer año con acumulado no negativo ($t$), se calcula según la Ecuación~\ref{eq:pri}.
 \end{itemize}
 
-\moradoc{Ejemplo de Difusión:
-	\begin{itemize}
-		\item \textbf{Traducción y Edición Científica en Inglés:} \$180.000 CLP.
-		\item \textbf{Inscripción a Conferencia Internacional (ej. IEEE / SCCC):} \$350.000 CLP.
-		\item \textbf{Tarifa de Publicación Open Access (APC):} \$850.000 CLP.
-\end{itemize}}
+\begin{equation}\label{eq:van}
+	\mathrm{VAN}(r) = -I_0 + \sum_{t=1}^{n} \frac{F_t}{(1+r)^t}
+\end{equation}
 
-\section{Análisis de Costo-Efectividad y Fuentes de Financiamiento}
+\begin{equation}\label{eq:tir}
+	-I_0 + \sum_{t=1}^{n} \frac{F_t}{(1+\mathrm{TIR})^t} = 0
+\end{equation}
 
-\azul{En ausencia de ingresos monetarios, se evalúa la relación entre el presupuesto ejecutado y el impacto académico esperado. Se analizan indicadores indirectos y se identifican las fuentes de financiamiento que soportan el desarrollo (proyectos FONDECYT, fondos de investigación internos o becas institucionales).}
+\begin{equation}\label{eq:pri}
+	\mathrm{PRI} = (t - 1) + \frac{\left|\sum_{k=0}^{t-1} \frac{F_k}{(1+r)^k}\right|}{\frac{F_t}{(1+r)^t}}
+\end{equation}
 
-\subsection{Indicadores de Costo-Efectividad Académica}
+\noindent donde $I_0$ es la inversión inicial en el año 0, $F_t$ es el flujo de caja neto del período $t$, $n = 3$ es el horizonte de operación en años y $r$ es la tasa de descuento anual.
 
-\azul{Se sugiere calcular métricas de eficiencia que relacionen el costo total de la investigación con los productos generados, tales como:}
+Adicionalmente, para vincular los costos con la planificación temporal, se utiliza el Método de la Ruta Crítica (CPM, \textit{Critical Path Method}), técnica de programación de redes que determina la duración mínima de un proyecto e identifica las actividades sin holgura cuyo retraso afecta la fecha de término \cite[p.~192]{pmi2021pmbok}.
+
+\section{Estudio de Mercado Acotado}
+
+El estudio de mercado acotado dimensiona los usuarios potenciales de la solución en Chile y revisa los precios públicos de plataformas comparables.
+
+\subsection{Usuarios Potenciales}
+
+En el contexto nacional, la carrera de Obstetricia y Puericultura se imparte en aproximadamente 22 a 25 universidades (entre 34 y 37 programas o sedes), con una matrícula total acumulada cercana a 12.000 a 13.000 estudiantes \cite{sies2026matricula}. En la Universidad de Los Lagos (Sede Osorno, código DEMRE 32131), los registros del Servicio de Información de Educación Superior (SIES) reportan 55 vacantes regulares anuales (más cupos de vías especiales) y una matrícula total aproximada de 469 estudiantes \cite{sies2026matricula} \textbf{[SUPUESTO POR CONFIRMAR]} \textbf{[PENDIENTE: confirmar matrícula vigente en planilla oficial del SIES]}.
+
+Conforme a la revisión de literatura de la Sección~\ref{alternativas}, los mayores beneficios de los pacientes virtuales se concentran en estudiantes de cursos intermedios y avanzados (3.er a 5.º año), que se aproximan como el 60\,\% de la matrícula total de la carrera \textbf{[SUPUESTO POR CONFIRMAR]}. Con esta base, la Tabla~\ref{tab:usuarios_escenarios} define el número de usuarios activos anuales en cada escenario de evaluación.
+
+\begin{table}[hbt]
+	\centering
+	\footnotesize
+	\setlength{\tabcolsep}{4pt}
+	\renewcommand{\arraystretch}{1.15}
+	\caption{Usuarios potenciales por escenario de evaluación anual.}
+	\label{tab:usuarios_escenarios}
+	\begin{tabular}{p{2.3cm}p{2.1cm}p{2.1cm}p{2.1cm}p{6.0cm}}
+		\toprule
+		\textbf{Escenario} & \textbf{Estudiantes ULagos} & \textbf{Estudiantes externos} & \textbf{Total usuarios ($N$)} & \textbf{Justificación del supuesto} \\
+		\midrule
+		Pesimista & 40 & 0 & 40 & Uso acotado a una sola sección piloto de asignatura \textbf{[SUPUESTO POR CONFIRMAR]}. \\
+		Base & 281 & 0 & 281 & 60\,\% de la matrícula estimada de ULagos (469 $\times$ 0,60), equivalente a 3.er a 5.º año \textbf{[SUPUESTO POR CONFIRMAR]}. \\
+		Optimista & 281 & 281 & 562 & Cobertura base en ULagos más una segunda carrera o institución mediante licencia \textbf{[SUPUESTO POR CONFIRMAR]}. \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+\subsection{Alternativas Existentes y Precios de Referencia}
+
+En complemento a la comparativa funcional de la Tabla~\ref{tab:comparativa} del Capítulo 1, se revisaron cinco plataformas comerciales de simulación clínica virtual para conocer sus esquemas de precios vigentes al 31 de diciembre de 2026. La mayoría de los proveedores orientados a universidades no publica tarifas fijas y exige cotización institucional según cantidad de estudiantes y duración del contrato. La Tabla~\ref{tab:precios_mercado} resume la información recopilada.
+
+\begin{table}[hbt]
+	\centering
+	\footnotesize
+	\setlength{\tabcolsep}{3.5pt}
+	\renewcommand{\arraystretch}{1.15}
+	\caption{Precios de referencia de plataformas comerciales de simulación clínica (consulta: 31 de diciembre de 2026).}
+	\label{tab:precios_mercado}
+	\begin{tabular}{p{3.0cm}p{2.9cm}p{2.7cm}p{2.6cm}p{4.0cm}}
+		\toprule
+		\textbf{Plataforma} & \textbf{Modelo de cobro} & \textbf{Precio original (USD)} & \textbf{Equivalente CLP} & \textbf{Observaciones y fuente} \\
+		\midrule
+		Full Code (\textit{Program Tier}) & Anual por estudiante (hasta 100 cupos y 5 docentes) & US\$120/estudiante/año; creador de casos +US\$15.000/año & \$122.634/est./año (+ \$15.329.250/año) & Único precio institucional por asiento público comparable \cite{fullcode2026pricing}. \\
+		Oxford Medical Simulation (OMS) & Licencia anual de programa & Desde US\$5.000/año & Desde \$5.109.750/año & Mínimo anual para programas pequeños; escala por usuarios \cite{oms2026pricing}. \\
+		Body Interact & Individual mensual o paquete institucional & Individual aprox. US\$50/mes (US\$600/año) & aprox. \$51.098/mes (\$613.170/año) & Paquetes institucionales sujetos a cotización por campus \cite{bodyinteract2026pricing}. \\
+		i-Human Patients (Kaplan) & Contrato institucional & Requiere cotización & No disponible & Orientada a enfermería y medicina; sin tarifa pública \cite{ihuman2026pricing}. \\
+		DxR Clinician & Por caso o cohorte académica & Requiere cotización & No disponible & Orientada a razonamiento diagnóstico; sin tarifa pública \cite{dxr2026pricing}. \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+Como se aprecia en la Tabla~\ref{tab:precios_mercado}, el único precio institucional público por estudiante comparable corresponde a Full Code (US\$120 anuales por cupo, equivalentes a \$122.634 CLP), valor que además exige un pago adicional de US\$15.000 anuales si la institución desea crear casos propios adaptados a su currículo \cite{fullcode2026pricing}. Ninguna de estas alternativas integra simultáneamente anamnesis por voz en español, evaluación determinista basada en reglas y guías clínicas oficiales del MINSAL de Chile.
+
+\section{Costos de Inversión (Año 0)}
+
+Los costos de inversión corresponden a todos los recursos requeridos durante las 22 semanas de desarrollo y evaluación piloto del proyecto (del 23 de noviembre de 2026 a la semana del 19 de abril de 2027). Es importante distinguir entre \textbf{costos valorizados no desembolsados} (horas de los tesistas, asesoría de la co-guía y depreciación de equipos propios) y \textbf{costos potencialmente desembolsables} (consumo de APIs durante el piloto y servicios básicos prorrateados). Para calcular tarifas horarias consistentes con la normativa laboral chilena vigente desde el 26 de abril de 2026, la jornada ordinaria legal de 42 horas semanales establecida por la Ley N.$^{\circ}$ 21.561 equivale a 182 horas mensuales ($42 \times 52 / 12$) \cite{ley21561}.
+
+\subsection{Horas de los Tesistas}
+
+El equipo está compuesto por dos estudiantes tesistas de Ingeniería Civil en Informática. Se estima una dedicación de 20 horas semanales por estudiante durante las 22 semanas de planificación, lo que equivale a 440 horas por tesista y 880 horas totales del equipo \textbf{[SUPUESTO POR CONFIRMAR]} \textbf{[PENDIENTE: contrastar con los créditos SCT oficiales del Proyecto de Título]}.
+
+Como costo de oportunidad de la hora de trabajo, se utiliza el punto medio del rango de ingreso bruto mensual promedio al primer año de titulación de Ingeniería Civil en Computación e Informática publicado por MiFuturo.cl (\$1.376.000 a \$1.646.000, punto medio \$1.511.000) \cite{mifuturo2026ingresos} \textbf{[SUPUESTO POR CONFIRMAR]}. Dividido por 182 horas mensuales, resulta una tarifa de \$8.302 CLP/hora. Multiplicada por 880 horas, la valorización del equipo tesista asciende a \$7.305.760 CLP.
+
+\subsection{Asesoría de la Co-guía y Profesor Guía}
+
+La revisión clínica de casos, respuestas correctas y retroalimentación se estima en 1 hora semanal de dedicación de la profesora co-guía durante las 22 semanas del proyecto (22 horas en total) \textbf{[SUPUESTO POR CONFIRMAR]}. Ante la falta de una tarifa horaria académica institucional publicada \textbf{[PENDIENTE: confirmar valor hora académico en ULagos]}, se utiliza como referencia el ingreso bruto mensual promedio al quinto año de Obstetricia y Puericultura (\$1.815.000) \cite{mifuturo2026ingresos}, equivalente a \$9.973 CLP/hora (182 horas mensuales). El costo valorizado de la co-guía totaliza \$219.406 CLP.
+
+Las horas del profesor guía no se valorizan en el presupuesto adicional, pues se asumen cubiertas dentro de su carga académica institucional regular \textbf{[SUPUESTO POR CONFIRMAR]}.
+
+\subsection{Depreciación de Equipos}
+
+El desarrollo se ejecuta en dos computadores portátiles propios de los tesistas. Al no disponerse de facturas de compra ni especificaciones homogéneas \textbf{[PENDIENTE: registrar valor comercial real de los equipos]}, se adopta un valor de referencia de \$700.000 CLP por equipo de gama media \textbf{[SUPUESTO POR CONFIRMAR]}. Según la Tabla de Vida Útil del Servicio de Impuestos Internos (Resolución Exenta N.$^{\circ}$ 43), los computadores y sistemas computacionales tienen una vida útil normal de 6 años \cite{sii2026vidautil}. Aplicando depreciación lineal proporcional a las 22 semanas de uso (Ecuación~\ref{eq:depreciacion}), el costo imputable al proyecto asciende a \$98.718 CLP.
+
+\begin{equation}\label{eq:depreciacion}
+	D = N_{\mathrm{eq}} \times \frac{V_0}{VU} \times \frac{S}{52} = 2 \times \frac{\$700.000}{6} \times \frac{22}{52} = \$98.718
+\end{equation}
+
+\noindent donde $N_{\mathrm{eq}}$ es la cantidad de equipos, $V_0$ es el valor unitario de referencia, $VU$ es la vida útil normal en años y $S$ es la duración del proyecto en semanas.
+
+\subsection{Otros Costos Directos, Piloto e Imprevistos}
+
+Dentro de otros costos directos se incluyen:
 
 \begin{itemize}
-	\item \azul{\textbf{Costo por Publicación Indexada:} Inversión total dividida por la cantidad de artículos aceptados.}
-	\item \azul{\textbf{Costo por Incremento de Rendimiento:} Relación entre el costo en recursos de cómputo y el porcentaje de optimización o precisión alcanzado por el algoritmo/sistema.}
+	\item \textbf{Internet domiciliario prorrateado:} tarifa referencial de \$20.000 CLP/mes por persona, imputando un 50\,\% de uso al proyecto durante 5,08 meses ($22 \times 12 / 52$), lo que totaliza \$101.538 CLP para ambos tesistas \textbf{[SUPUESTO POR CONFIRMAR]}.
+	\item \textbf{Energía eléctrica:} consumo estimado de 65 W por computador durante 880 horas totales del equipo (57,2 kWh), valorizado a la tarifa BT1 residencial de referencia en Osorno de \$266,42 CLP/kWh con IVA incluido \cite{saesa2026bt1} \textbf{[SUPUESTO POR CONFIRMAR]}, lo que suma \$15.239 CLP.
+	\item \textbf{Servicios en la nube durante desarrollo (semanas 1 a 16):} \$0 CLP, utilizando los planes gratuitos de Supabase, Vercel, Brevo y Expo EAS para pruebas internas del equipo estudiantil sin fines comerciales.
+	\item \textbf{APIs durante la evaluación piloto (Actividad 4.1, semanas 17 a 22):} pruebas con 40 estudiantes resolviendo 1 caso semanal durante 6 semanas (240 casos y 6.000 preguntas) más 10 borradores docentes de prueba, con Google Cloud Speech-to-Text V2 (500 min, US\$8,00), Gemini 2.5 Flash-Lite en plan pagado para resguardar privacidad conforme al requisito RS-08 (9,2 millones de tokens de entrada y 0,14 millones de salida, US\$0,98) y Google Cloud Text-to-Speech Neural2 sin descontar cuota gratuita (900.000 caracteres, US\$14,40). El subtotal de APIs del piloto es US\$23,38 (\$23.889 CLP).
+	\item \textbf{Imprevistos (contingencia):} 10\,\% sobre el subtotal de inversión como reserva estándar de gestión de riesgos \cite[p.~124]{pmi2021pmbok} \textbf{[SUPUESTO POR CONFIRMAR]}, equivalente a \$776.456 CLP.
 \end{itemize}
 
-\moradoc{Ejemplo: La inversión total de \$5.870.000 CLP se traduce en la producción de un artículo WoS Q2 y la liberación de un repositorio de código abierto, lo que representa una relación costo-efectividad óptima al contrastarse contra el costo promedio de proyectos de I+D universitarios.}
+\subsection{Resumen de la Inversión Inicial}
 
-\subsection{Identificación de Fondos y Sostenibilidad}
+La Tabla~\ref{tab:resumen_inversion} consolida la inversión inicial total del año 0 ($I_0$). El ítem dominante corresponde a las horas valorizadas de los tesistas (85,5\,\% del total), mientras que el desembolso efectivo mínimo en servicios externos durante el piloto representa menos del 0,3\,\% de la inversión valorizada.
 
-\azul{Se explican los mecanismos de financiamiento del proyecto, declarando si los fondos provienen de asignaciones del Departamento de Ciencias de la Ingeniería, proyectos de investigación adjudicados o recursos propios, garantizando la sostenibilidad financiera de las actividades.}
+\begin{table}[hbt]
+	\centering
+	\footnotesize
+	\setlength{\tabcolsep}{4pt}
+	\renewcommand{\arraystretch}{1.15}
+	\caption{Resumen de costos de inversión inicial (año 0, 22 semanas).}
+	\label{tab:resumen_inversion}
+	\begin{tabular}{p{5.5cm}p{4.1cm}r r p{2.3cm}}
+		\toprule
+		\textbf{Categoría} & \textbf{Detalle de cálculo} & \textbf{Monto (CLP)} & \textbf{\%} & \textbf{Tipo de costo} \\
+		\midrule
+		Horas de los tesistas & 880 h $\times$ \$8.302 CLP/h & \$7.305.760 & 85,5\,\% & Valorizado \\
+		Asesoría co-guía & 22 h $\times$ \$9.973 CLP/h & \$219.406 & 2,6\,\% & Valorizado \\
+		Depreciación de equipos & 2 notebooks, vida útil 6 años & \$98.718 & 1,2\,\% & Valorizado \\
+		Internet y energía eléctrica & Prorrateo 22 semanas & \$116.777 & 1,4\,\% & Prorrateado \\
+		APIs del piloto (Actividad 4.1) & STT, Gemini pagado y TTS & \$23.889 & 0,3\,\% & Desembolsable \\
+		\midrule
+		\textbf{Subtotal} & & \textbf{\$7.764.550} & \textbf{90,9\,\%} & \\
+		Imprevistos (10\,\%) & Contingencia proporcional & \$776.456 & 9,1\,\% & Reserva \\
+		\midrule
+		\textbf{Inversión total ($I_0$)} & & \textbf{\$8.541.006} & \textbf{100,0\,\%} & \\
+		\bottomrule
+	\end{tabular}
+\end{table}
 
-\section{Presupuestación Temporal del Camino Crítico (CPM/Gantt)}
+\section{Costos de Operación (Años 1 a 3)}
 
-\azul{Se exige vincular directamente cada tarea de la fase investigativa (revisión bibliográfica, diseño del modelo, ejecución de pruebas de laboratorio, redacción del manuscrito) con su costo financiero correspondiente. Esto permite construir el flujo de caja presupuestario a lo largo del tiempo \cite[p.~112]{pmi2021pmbok}.}
+Una vez finalizado el piloto, la operación institucional continua exige revisar el consumo esperado, la idoneidad técnica y legal de los planes gratuitos frente a los planes pagados, y los costos variables de las APIs de voz e inteligencia artificial.
 
-\moradoc{Ejemplo de descripción e integración narrativa:}
-	
-	\moradoc{La distribución temporal de las fases del proyecto y sus interdependencias operativas se sintetizan en el grafo CPM de la Figura~\ref{fig:CPM_investigacion}. En esta representación de red se aprecian las relaciones de precedencia entre la revisión bibliográfica, el modelado del sistema y la fase experimental, identificando la secuencia continua de actividades que condicionan la duración total del trabajo.}
-	
-\moradoc{	A su vez, la cuantificación monetaria pormenorizada por cada hito de trabajo se presenta en la Tabla~\ref{tab:presupuesto_investigacion}. La estructura de datos evidencia que las tareas de experimentación y redacción del artículo concentran la mayor proporción de los costos directos, debido a la asignación de recursos de cómputo de alto rendimiento y los aranceles de difusión científica. Puesto que estas actividades pertenecen a la ruta crítica identificada en la Figura~\ref{fig:CPM_investigacion}, cualquier desfase temporal o presupuestario en su ejecución afectará directamente el cumplimiento de los plazos comprometidos.
-}
+\subsection{Supuestos de Consumo}
+
+Se asume un año académico compuesto por dos semestres. Cada estudiante resuelve 4 casos por semestre (8 casos/año) y realiza 25 preguntas por caso (200 preguntas/año), utilizando voz en el 100\,\% de las preguntas como cota superior conservadora, con un promedio de 5 segundos de audio por pregunta \textbf{[SUPUESTO POR CONFIRMAR]}. Esta carga es coherente con los escenarios breves de simulación reportados en la literatura \cite{fica2022gamificacion,lopezroyo2021room}. La Tabla~\ref{tab:supuestos_consumo} detalla los parámetros unitarios y el volumen anual por escenario.
+
+\begin{table}[hbt]
+	\centering
+	\footnotesize
+	\setlength{\tabcolsep}{3.5pt}
+	\renewcommand{\arraystretch}{1.15}
+	\caption{Supuestos de consumo anual de APIs y correo electrónico por escenario.}
+	\label{tab:supuestos_consumo}
+	\begin{tabular}{p{4.8cm}p{2.7cm}r r r}
+		\toprule
+		\textbf{Parámetro} & \textbf{Base unitaria} & \textbf{Pesimista ($N=40$)} & \textbf{Base ($N=281$)} & \textbf{Optimista ($N=562$)} \\
+		\midrule
+		Preguntas anuales de estudiantes & 8 casos $\times$ 25 preg. & 8.000 & 56.200 & 112.400 \\
+		Minutos de audio ASR & 5 s/pregunta & 666,7 & 4.683,3 & 9.366,7 \\
+		Borradores docentes (RF-17) & 10/doc./sem. (5/5/10 doc.) & 100 & 100 & 200 \\
+		Tokens entrada LLM (millones) & 1.500/preg.; 20.000/borr. & 14,00 & 86,30 & 172,60 \\
+		Tokens salida LLM (millones) & 20/preg.; 2.000/borr. & 0,36 & 1,32 & 2,65 \\
+		Caracteres TTS (millones) & 150 car./respuesta & 1,20 & 8,43 & 16,86 \\
+		Correos transaccionales/día (prom.) & 4 OTP + 2 avisos/est./mes & 8,0 & 56,2 & 112,4 \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+\subsection{Comparación entre Planes Gratuitos y Pagados}
+
+En la Tabla~\ref{tab:planes_infra} se comparan las condiciones vigentes al 31 de diciembre de 2026 de los cuatro servicios de infraestructura declarados en los requisitos tecnológicos (Sección~\ref{requtec}).
+
+\begin{table}[hbt]
+	\centering
+	\footnotesize
+	\setlength{\tabcolsep}{3pt}
+	\renewcommand{\arraystretch}{1.15}
+	\caption{Comparación entre plan gratuito y pagado de infraestructura (consulta: 31 de diciembre de 2026).}
+	\label{tab:planes_infra}
+	\begin{tabular}{p{2.0cm}p{3.4cm}p{3.0cm}p{1.9cm}p{4.8cm}}
+		\toprule
+		\textbf{Servicio} & \textbf{Plan gratuito (límites)} & \textbf{Plan pagado (USD/mes)} & \textbf{¿Gratis sirve en operación?} & \textbf{Motivo técnico o contractual} \\
+		\midrule
+		Supabase \cite{supabase2026pricing} & 500 MB BD, 1 GB archivos, 50.000 MAU; pausa tras 7 días sin uso; sin respaldos & Pro: US\$25/mes (\$25.549 CLP/mes); 8 GB BD, 100 GB, respaldos diarios (7 días) & No & La pausa automática en recesos (febrero) y la falta de respaldos impiden operación institucional confiable. \\
+		Vercel \cite{vercel2026pricing,vercel2026fairuse} & Hobby: 100 GB tráfico, 1M invocaciones; uso solo personal y no comercial & Pro: US\$20/mes por miembro (\$20.439 CLP/mes) & No & Las condiciones de Hobby prohíben despliegue institucional o comercial; requiere Pro (1 miembro). \\
+		Brevo \cite{brevo2026pricing} & 300 correos/día (aprox. 9.000/mes), API/SMTP, marca Brevo & Starter: US\$9/mes (\$9.198 CLP/mes); 5.000/mes sin tope diario & Sí & Incluso en el escenario optimista el promedio es 112,4 correos/día, bajo el límite de 300/día. \\
+		Expo EAS \cite{expo2026pricing} & 15 builds Android y 15 iOS/mes; cola baja prioridad & Starter: US\$19/mes (\$19.417 CLP/mes); US\$45 crédito & Sí & La distribución del APK piloto requiere pocas compilaciones mensuales. \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+Respecto al cumplimiento del requisito de seguridad RS-08 (Sección~\ref{sec:seguridad}), la API de Gemini en su \textbf{plan gratuito} establece en sus términos que Google puede revisar y utilizar los datos enviados para mejorar sus productos y entrenar modelos de aprendizaje automático \cite{gemini2026terms}. Dado que esta condición resulta incompatible con RS-08 (no reutilizar datos en entrenamiento), tanto el piloto como los años de operación consideran el \textbf{plan pagado} de Gemini API, donde los datos procesados no se utilizan para entrenar modelos \cite{gemini2026terms}. De forma similar, aunque Vercel Hobby cubre holgadamente el tráfico esperado, sus términos limitan su uso a proyectos personales no comerciales \cite{vercel2026fairuse}, por lo que en operación se presupuesta Vercel Pro (1 miembro desplegador).
+
+\subsection{Comparación de APIs de Voz y Modelo de Lenguaje}
+
+Los requisitos RT-07 y RT-09 no fijan aún un proveedor definitivo de reconocimiento y síntesis de voz \textbf{[PENDIENTE: selección final de proveedores tras pruebas piloto de precisión clínica]}. Para costear la operación de forma conservadora se seleccionan Google Cloud Speech-to-Text V2 (con soporte de español de Chile y sin registro de audio para entrenamiento por defecto) \cite{googlestt2026pricing}, Gemini 2.5 Flash-Lite en plan pagado \cite{gemini2026pricing} y Google Cloud Text-to-Speech Neural2 \cite{googletts2026pricing}. La Tabla~\ref{tab:apis_voz_llm} muestra sus precios unitarios y compara alternativas más económicas o recientes.
+
+\begin{table}[hbt]
+	\centering
+	\footnotesize
+	\setlength{\tabcolsep}{3pt}
+	\renewcommand{\arraystretch}{1.15}
+	\caption{Precios unitarios y costo anual estimado de APIs de voz y lenguaje (consulta: 31 de diciembre de 2026).}
+	\label{tab:apis_voz_llm}
+	\begin{tabular}{p{3.6cm}p{2.9cm}r r r p{2.7cm}}
+		\toprule
+		\textbf{Servicio / Modelo} & \textbf{Tarifa oficial (USD)} & \textbf{Pesimista (CLP)} & \textbf{Base (CLP)} & \textbf{Optimista (CLP)} & \textbf{Rol en el cálculo} \\
+		\midrule
+		Google Cloud STT V2 estándar \cite{googlestt2026pricing} & US\$0,016/min & \$10.901 & \$76.578 & \$153.156 & Base de costeo ASR (sin descontar 60 min/mes gratis). \\
+		OpenAI \texttt{gpt-transcribe} \cite{openai2026pricing} & US\$0,0045/min & \$3.066 & \$21.538 & \$43.075 & Alternativa ASR (reemplaza \texttt{whisper-1}, retirado en feb. 2027). \\
+		Gemini 2.5 Flash-Lite (pagado) \cite{gemini2026pricing} & US\$0,10/1M in; US\$0,40/1M out & \$1.578 & \$9.361 & \$18.721 & Base de costeo LLM (cumple RS-08). \\
+		Gemini 3.5 Flash-Lite (pagado) \cite{gemini2026pricing} & US\$0,30/1M in; US\$2,50/1M out & \$5.212 & \$29.841 & \$59.682 & Alternativa LLM de generación más reciente. \\
+		Google Cloud TTS Neural2 \cite{googletts2026pricing} & US\$16,00/1M car. & \$19.621 & \$137.841 & \$275.681 & Base de costeo TTS (sin caché y sin cuota gratis). \\
+		Google Cloud TTS WaveNet \cite{googletts2026pricing} & US\$4,00/1M car. & \$4.905 & \$34.460 & \$68.920 & Alternativa TTS más económica. \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+Cabe señalar dos opciones de reducción de costo no descontadas en el flujo conservador. Primero, Google Cloud Text-to-Speech incluye una cuota gratuita mensual de 1 millón de caracteres en voces Neural2 (y 4 millones en WaveNet) \cite{googletts2026pricing}; con el consumo promedio del escenario base (unos 702.500 caracteres/mes), el gasto efectivo de TTS podría ser cercano a cero mientras el proveedor mantenga esa cuota. Segundo, debido a que las respuestas de la paciente virtual son preescritas por versión del caso, almacenar el audio generado una sola vez (por ejemplo, 10 casos con 30 respuestas cada uno) reduciría el costo anual de síntesis a aproximadamente US\$0,72 (\$736 CLP) \textbf{[PENDIENTE: definir política de caché de audio con el equipo docente]}.
+
+\subsection{Costo Anual de Operación por Escenario}
+
+La mantención correctiva y preventiva post-titulación se estima en 4 horas mensuales valorizadas a la tarifa de referencia de informático (\$8.302 CLP/hora), es decir, \$398.496 CLP/año \textbf{[SUPUESTO POR CONFIRMAR]}. La Tabla~\ref{tab:costo_operacion} resume el costo anual total de operación por escenario.
+
+\begin{table}[hbt]
+	\centering
+	\footnotesize
+	\setlength{\tabcolsep}{4pt}
+	\renewcommand{\arraystretch}{1.15}
+	\caption{Costo anual de operación estimado por escenario (años 1 a 3, CLP constantes).}
+	\label{tab:costo_operacion}
+	\begin{tabular}{p{5.2cm}r r r}
+		\toprule
+		\textbf{Concepto} & \textbf{Pesimista ($N=40$)} & \textbf{Base ($N=281$)} & \textbf{Optimista ($N=562$)} \\
+		\midrule
+		Supabase Pro (US\$25/mes $\times$ 12) & \$306.585 & \$306.585 & \$306.585 \\
+		Vercel Pro (US\$20/mes $\times$ 12) & \$245.268 & \$245.268 & \$245.268 \\
+		Brevo Free (bajo 300 correos/día) & \$0 & \$0 & \$0 \\
+		Expo EAS Free & \$0 & \$0 & \$0 \\
+		\midrule
+		\textbf{Subtotal infraestructura fija} & \textbf{\$551.853} & \textbf{\$551.853} & \textbf{\$551.853} \\
+		\midrule
+		Reconocimiento de voz (Google STT V2) & \$10.901 & \$76.578 & \$153.156 \\
+		Modelo de lenguaje (Gemini 2.5 Flash-Lite) & \$1.578 & \$9.361 & \$18.721 \\
+		Síntesis de voz (Google TTS Neural2) & \$19.621 & \$137.841 & \$275.681 \\
+		\midrule
+		\textbf{Subtotal APIs variables} & \textbf{\$32.100} & \textbf{\$223.780} & \textbf{\$447.558} \\
+		\midrule
+		Mantención técnica (4 h/mes) & \$398.496 & \$398.496 & \$398.496 \\
+		\midrule
+		\textbf{Costo total anual de operación} & \textbf{\$982.449} & \textbf{\$1.174.129} & \textbf{\$1.397.907} \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+Los resultados de la Tabla~\ref{tab:costo_operacion} muestran que la infraestructura fija y la mantención técnica representan entre el 68\,\% y el 97\,\% del costo operativo anual, mientras que el consumo marginal de las APIs de voz e inteligencia artificial es reducido (entre \$803 CLP/estudiante/año en el escenario pesimista y \$796 CLP/estudiante/año en el base y optimista).
+
+\section{Evaluación Económica}
+
+\subsection{Hipótesis de Beneficios e Ingresos}
+
+En coherencia con la naturaleza formativa del proyecto, los beneficios económicos se plantean como hipótesis explícitas que deben contrastarse durante la etapa de evaluación:
+
+\begin{itemize}
+	\item \textbf{Ahorro de tiempo docente (todos los escenarios):} conforme a la hipótesis de la Sección 1.3.1, se estima que la evaluación automática basada en reglas reduce el tiempo de revisión y corrección manual en 0,1 horas (6 minutos) por caso y estudiante \textbf{[SUPUESTO POR CONFIRMAR]} \textbf{[PENDIENTE: medir el tiempo actual de corrección junto a la profesora co-guía]}. Valorizado a la tarifa horaria de Obstetricia (\$9.973 CLP/hora), equivale a \$319.136 CLP/año en el escenario pesimista (32,0 horas) y \$2.241.930 CLP/año en los escenarios base y optimista (224,8 horas en ULagos).
+	\item \textbf{Ingresos por licenciamiento externo (solo escenario optimista):} se plantea la hipótesis de licenciar la plataforma a una segunda carrera o institución externa con 281 estudiantes a un precio anual equivalente al 25\,\% de la alternativa comercial pública más baja (Full Code: US\$120/año), es decir, US\$30/estudiante/año (\$30.659 CLP/estudiante/año) \textbf{[SUPUESTO POR CONFIRMAR]}. Esto generaría ingresos hipotéticos por \$8.615.179 CLP/año. En los escenarios pesimista y base no se consideran ingresos por ventas.
+\end{itemize}
+
+\subsection{Flujo de Caja por Escenario}
+
+La Tabla~\ref{tab:flujo_caja} presenta los flujos de caja netos anuales para los tres escenarios, considerando que los costos de operación y beneficios se mantienen constantes en términos reales entre los años 1 y 3.
+
+\begin{table}[hbt]
+	\centering
+	\footnotesize
+	\setlength{\tabcolsep}{4pt}
+	\renewcommand{\arraystretch}{1.15}
+	\caption{Flujo de caja neto en tres escenarios (CLP constantes de diciembre de 2026).}
+	\label{tab:flujo_caja}
+	\begin{tabular}{p{4.6cm}r r r r}
+		\toprule
+		\textbf{Escenario / Concepto} & \textbf{Año 0} & \textbf{Año 1} & \textbf{Año 2} & \textbf{Año 3} \\
+		\midrule
+		\multicolumn{5}{l}{\textbf{Escenario Pesimista ($N=40$)}} \\
+		Inversión / Beneficios & $-\$8.541.006$ & \$319.136 & \$319.136 & \$319.136 \\
+		Costos de operación & \$0 & $-\$982.449$ & $-\$982.449$ & $-\$982.449$ \\
+		\textbf{Flujo neto ($F_t$)} & $\mathbf{-\$8.541.006}$ & $\mathbf{-\$663.313}$ & $\mathbf{-\$663.313}$ & $\mathbf{-\$663.313}$ \\
+		Flujo acumulado descontado (6\,\%) & $-\$8.541.006$ & $-\$9.166.773$ & $-\$9.757.119$ & $-\$10.314.049$ \\
+		\midrule
+		\multicolumn{5}{l}{\textbf{Escenario Base ($N=281$)}} \\
+		Inversión / Beneficios & $-\$8.541.006$ & \$2.241.930 & \$2.241.930 & \$2.241.930 \\
+		Costos de operación & \$0 & $-\$1.174.129$ & $-\$1.174.129$ & $-\$1.174.129$ \\
+		\textbf{Flujo neto ($F_t$)} & $\mathbf{-\$8.541.006}$ & $\mathbf{\$1.067.801}$ & $\mathbf{\$1.067.801}$ & $\mathbf{\$1.067.801}$ \\
+		Flujo acumulado descontado (6\,\%) & $-\$8.541.006$ & $-\$7.533.647$ & $-\$6.583.308$ & $-\$5.686.762$ \\
+		\midrule
+		\multicolumn{5}{l}{\textbf{Escenario Optimista ($N=562$, incluye licencias)}} \\
+		Inversión / Beneficios & $-\$8.541.006$ & \$10.857.109 & \$10.857.109 & \$10.857.109 \\
+		Costos de operación & \$0 & $-\$1.397.907$ & $-\$1.397.907$ & $-\$1.397.907$ \\
+		\textbf{Flujo neto ($F_t$)} & $\mathbf{-\$8.541.006}$ & $\mathbf{\$9.459.202}$ & $\mathbf{\$9.459.202}$ & $\mathbf{\$9.459.202}$ \\
+		Flujo acumulado descontado (6\,\%) & $-\$8.541.006$ & \$382.769 & \$8.801.425 & \$16.743.553 \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+\subsection{Indicadores Financieros y Sensibilidad}
+
+Aplicando las Ecuaciones~\ref{eq:van} a~\ref{eq:pri} a los flujos de caja de la Tabla~\ref{tab:flujo_caja}, la Tabla~\ref{tab:indicadores} sintetiza el VAN (a las tasas de 5,5\,\%, 6\,\%, 10\,\% y 12\,\%), la TIR y el PRI descontado (al 6\,\%). Las diferencias de \$1 respecto de la última fila acumulada de la Tabla~\ref{tab:flujo_caja} responden al redondeo entero de cada período.
+
+\begin{table}[hbt]
+	\centering
+	\footnotesize
+	\setlength{\tabcolsep}{3.5pt}
+	\renewcommand{\arraystretch}{1.15}
+	\caption{Indicadores económicos y análisis de sensibilidad a tasa de descuento y número de usuarios.}
+	\label{tab:indicadores}
+	\begin{tabular}{p{3.2cm}r r r r c p{2.3cm}}
+		\toprule
+		\textbf{Escenario} & \textbf{VAN 5,5\,\%} & \textbf{VAN 6\,\% (base)} & \textbf{VAN 10\,\%} & \textbf{VAN 12\,\%} & \textbf{TIR} & \textbf{PRI (6\,\%)} \\
+		\midrule
+		Pesimista ($N=40$) & $-\$10.330.580$ & $-\$10.314.050$ & $-\$10.190.567$ & $-\$10.134.172$ & No definida & No se recupera \\
+		Base ($N=281$) & $-\$5.660.150$ & $-\$5.686.761$ & $-\$5.885.543$ & $-\$5.976.328$ & $-36,63$\,\% & No se recupera \\
+		Optimista ($N=562$) & \$16.979.291 & \$16.743.554 & \$14.982.629 & \$14.178.401 & 96,05\,\% & 0,96 años \\
+		\midrule
+		Base $-50$\,\% ($N=141$) & $-\$8.373.265$ & $-\$8.374.814$ & $-\$8.386.388$ & $-\$8.391.675$ & $-79,11$\,\% & No se recupera \\
+		Base $+50$\,\% ($N=422$) & $-\$2.927.651$ & $-\$2.979.503$ & $-\$3.366.829$ & $-\$3.543.725$ & $-14,18$\,\% & No se recupera \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+Los resultados de la Tabla~\ref{tab:indicadores} muestran que, al incorporar la totalidad de las horas de desarrollo valorizadas ($I_0 = \$8.541.006$ CLP), el proyecto presenta un \textbf{VAN negativo} tanto en el escenario pesimista ($-\$10.314.050$ CLP) como en el base ($-\$5.686.761$ CLP), incluso al reducir la tasa de descuento al 5,5\,\% vigente en el Sistema Nacional de Inversiones o al aumentar un 50\,\% la cantidad de estudiantes en ULagos. En el escenario base, el flujo anual neto es positivo (\$1.067.801 CLP/año), lo que significa que la operación se autofinancia frente al ahorro docente estimado, pero no logra recuperar la inversión valorizada inicial dentro de 3 años (se requeriría un flujo anual neto cercano a \$3.195.274 CLP/año para alcanzar $\mathrm{VAN}$ igual a cero al 6\,\%).
+
+Solo el escenario optimista, que incorpora licenciamiento externo a terceros, obtiene un VAN positivo (\$16.743.554 CLP al 6\,\%), una TIR de 96,05\,\% y un PRI de 0,96 años. En consecuencia, si el software opera únicamente en la carrera de Obstetricia y Puericultura de la Universidad de Los Lagos, no se justifica por rentabilidad financiera directa, sino por su aporte formativo, pedagógico e institucional (mejor preparación previa a campos clínicos, trazabilidad basada en evidencia y fortalecimiento del razonamiento clínico). Por otra parte, el desembolso efectivo anual de infraestructura y APIs en el escenario base (\$775.633 CLP/año, sin contar horas de mantención valorizadas) resulta significativamente inferior al costo de licenciar alternativas comerciales equivalentes como Full Code (cerca de \$12.263.400 CLP/año para 100 estudiantes, sin incluir creación de casos propios) \cite{fullcode2026pricing}.
+
+\section{Financiamiento y Sostenibilidad}
+
+A la fecha de elaboración de este informe \textbf{no existen fondos internos ni externos confirmados} para financiar el proyecto \textbf{[PENDIENTE: definir fuente de financiamiento para piloto y operación]}. No se declaran becas, adjudicaciones ni aportes presupuestarios comprometidos.
+
+Durante la etapa de desarrollo (año 0), el 99,7\,\% de la inversión estimada corresponde a costos valorizados no desembolsados (horas de los tesistas, asesoría de la co-guía, depreciación de equipos propios y prorrateo de servicios básicos ya contratados). El único desembolso incremental directo del piloto son las APIs de voz y lenguaje (\$23.889 CLP; \$26.278 CLP con 10\,\% de imprevistos), cuyo responsable de pago se encuentra \textbf{[PENDIENTE: confirmar si lo asumen los tesistas o la institución]}.
+
+Para garantizar la sostenibilidad operativa posterior a la titulación se identifican tres alternativas viables, ninguna confirmada a la fecha:
+
+\begin{enumerate}
+	\item \textbf{Presupuesto operacional de la carrera o departamento:} financiar las suscripciones de Supabase Pro y Vercel Pro más las APIs variables (\$775.633 CLP/año en escenario base) y asignar la mantención técnica a personal o ayudantes de informática de la universidad.
+	\item \textbf{Convenios con otras carreras de la salud:} compartir los costos fijos de infraestructura entre carreras de la Universidad de Los Lagos (por ejemplo, Enfermería o Kinesiología), reduciendo el costo por estudiante.
+	\item \textbf{Licenciamiento externo de bajo costo:} ofrecer la herramienta a otras instituciones de educación superior chilenas a una fracción del precio de plataformas internacionales, siempre sujeto a validación legal y de propiedad intelectual institucional.
+\end{enumerate}
+
+Finalmente, como riesgo económico relevante identificado en la Sección 3.5 (Dependencias), el proyecto depende de proveedores externos (Supabase, Vercel, Brevo, Expo y proveedores de IA y voz) cuyas tarifas o cuotas gratuitas pueden modificarse sin previo aviso. La arquitectura modular basada en inyección de dependencias declarada en RT-02 mitiga parcialmente este riesgo al facilitar el reemplazo de proveedores de voz o lenguaje ante cambios bruscos de precio o términos de servicio.
+
+\section{Presupuesto Temporalizado y Grafo CPM}
+
+El presupuesto inicial se distribuye sobre las exactamente siete actividades, duraciones, predecesoras, holguras y ruta crítica establecidas en la Tabla~\ref{tab:caminocritico} y en la Carta Gantt de la Figura~\ref{fig:gantt} del Capítulo 2 (22 semanas, desde la semana del 23 de noviembre de 2026 hasta la semana del 19 de abril de 2027).
+
+Para asignar los costos semanales de manera trazable cuando dos actividades se ejecutan en paralelo (semanas 4 y 5: actividades 1.2 y 2.1; semanas 7 a 9: actividades 2.2 y 3.1), cada semana se divide en partes iguales entre las actividades activas ($1 / k$, donde $k$ es el número de actividades simultáneas). El consumo variable de APIs del piloto se asigna íntegramente a la actividad 4.1, y la contingencia de 10\,\% se aplica proporcionalmente sobre el subtotal de cada actividad.
+
+El grafo CPM de la Figura~\ref{fig:cpm} representa las relaciones de precedencia, los tiempos tempranos y tardíos (ES, EF, LS, LF), la holgura total ($H$) y el presupuesto total asignado a cada actividad. Las actividades de la ruta crítica (1.1, 2.1, 3.1, 3.2 y 4.1) se destacan con borde grueso azul oscuro, mientras que las actividades con holgura (1.2 y 2.2) aparecen con fondo azul claro. Cualquier retraso en las actividades críticas compromete el plazo total de 22 semanas y extiende la permanencia de los costos semanales del proyecto.
 
 \begin{landscape}
-	\begin{figure}[hbt]
-		\centering
-		\includegraphics[width=0.8\linewidth]{Reemplazar.png}
-		\caption{Grafo CPM del proyecto de investigación con distribución de duraciones y costos}
-		\label{fig:CPM_investigacion}
-	\end{figure}
+\begin{figure}[hbt]
+\centering
+\shorthandoff{<>}%
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[font=\scriptsize, >=latex]
+	\definecolor{cpmdark}{RGB}{31,56,100}
+	\definecolor{cpmlight}{RGB}{157,195,230}
+	% Estilos base sin librerias externas
+	\tikzset{
+		critnode/.style={rectangle, draw=cpmdark, line width=1.4pt, fill=white, align=center, text width=2.85cm, inner sep=4pt},
+		normnode/.style={rectangle, draw=cpmdark, line width=0.8pt, fill=cpmlight!65, align=center, text width=2.85cm, inner sep=4pt},
+		milestone/.style={circle, draw=cpmdark, line width=1.2pt, fill=cpmdark, text=white, align=center, minimum size=1.05cm, inner sep=1pt},
+		critedge/.style={->, cpmdark, line width=1.4pt},
+		normedge/.style={->, cpmdark!85, line width=0.7pt}
+	}
+	% Nodos
+	\node[milestone] (ini) at (0,0) {\textbf{Inicio}};
+	\node[critnode] (a11) at (3.2,0) {\textbf{1.1 Requerimientos}\\D = 3 sem. $|$ H = 0\\ES-EF: 1-3\\LS-LF: 1-3\\\$1.161.100};
+	\node[normnode] (a12) at (6.9,-2.2) {\textbf{1.2 Criterios eval.}\\D = 2 sem. $|$ H = 4\\ES-EF: 4-5\\LS-LF: 8-9\\\$387.033};
+	\node[critnode] (a21) at (6.9,2.2) {\textbf{2.1 Arquitectura}\\D = 3 sem. $|$ H = 0\\ES-EF: 4-6\\LS-LF: 4-6\\\$774.066};
+	\node[normnode] (a22) at (10.6,-2.2) {\textbf{2.2 Interacc. y reglas}\\D = 3 sem. $|$ H = 3\\ES-EF: 7-9\\LS-LF: 10-12\\\$580.550};
+	\node[critnode] (a31) at (10.6,2.2) {\textbf{3.1 Mod. individual}\\D = 6 sem. $|$ H = 0\\ES-EF: 7-12\\LS-LF: 7-12\\\$1.741.649};
+	\node[critnode] (a32) at (14.3,0) {\textbf{3.2 Eval. y retroalim.}\\D = 4 sem. $|$ H = 0\\ES-EF: 13-16\\LS-LF: 13-16\\\$1.548.132};
+	\node[critnode] (a41) at (18.0,0) {\textbf{4.1 Eval. estudiantes}\\D = 6 sem. $|$ H = 0\\ES-EF: 17-22\\LS-LF: 17-22\\\$2.348.476};
+	\node[milestone] (fin) at (21.1,0) {\textbf{Fin}};
+	% Aristas
+	\draw[critedge] (ini) -- (a11);
+	\draw[normedge] (a11.south east) -- (a12.west);
+	\draw[critedge] (a11.north east) -- (a21.west);
+	\draw[normedge] (a12.east) -- (a22.west);
+	\draw[normedge] (a21.south east) -- (a22.north west);
+	\draw[critedge] (a21.east) -- (a31.west);
+	\draw[normedge] (a22.north east) -- (a32.south west);
+	\draw[critedge] (a31.south east) -- (a32.north west);
+	\draw[critedge] (a32) -- (a41);
+	\draw[critedge] (a41) -- (fin);
+	% Leyenda
+	\node[anchor=west, font=\scriptsize] at (0,-4.0) {\textbf{Ruta crítica (borde grueso):} Inicio $\rightarrow$ 1.1 $\rightarrow$ 2.1 $\rightarrow$ 3.1 $\rightarrow$ 3.2 $\rightarrow$ 4.1 $\rightarrow$ Fin (22 semanas; \$7.573.423 CLP, 88,7\,\% de $I_0$).};
+	\node[anchor=west, font=\scriptsize] at (0,-4.55) {\textbf{Actividades con holgura (fondo azul claro):} 1.2 (H = 4 sem.) y 2.2 (H = 3 sem.). Presupuesto total: \$8.541.006 CLP.};
+\end{tikzpicture}}%
+\shorthandon{<>}
+\caption{Grafo CPM del proyecto con duraciones, holguras y presupuesto asignado por actividad.}
+\label{fig:cpm}
+\end{figure}
 \end{landscape}
+
+La Tabla~\ref{tab:presupuesto_temporal} desglosa el costo de cada actividad por categoría presupuestaria, junto con su duración, holgura y pertenencia a la ruta crítica. Su suma coincide exactamente con la inversión inicial total de la Tabla~\ref{tab:resumen_inversion} (\$8.541.006 CLP).
+
 \begin{landscape}
 \begin{table}[hbt]
 	\centering
-	\small
-	\begin{tabular}{|c|c|c|c|c|}\hline
-		\textbf{Tarea de Investigación} & \textbf{Duración (días)} & \textbf{Costo Directo (\$)} & \textbf{Costo Indirecto (\$)} & \textbf{Ruta Crítica} \\\hline
-		Tarea 1.1 (Revision Bibliográfica) & 15 & \$200.000 & \$30.000 & Sí \\\hline
-		Tarea 2.1 (Diseño del Modelo) & 20 & \$600.000 & \$80.000 & Sí \\\hline
-		Tarea 3.1 (Experimentación y Cómputo) & 25 & \$1.200.000 & \$150.000 & Sí \\\hline
-		Tarea 4.1 (Redacción y Envío Paper) & 15 & \$1.380.000 & \$50.000 & Sí \\\hline
-		\textbf{Total} & \textbf{75} & \textbf{\$3.380.000} & \textbf{\$310.000} & -- \\\hline
+	\scriptsize
+	\setlength{\tabcolsep}{3.5pt}
+	\renewcommand{\arraystretch}{1.15}
+	\caption{Presupuesto por actividad y categoría de costo (CLP de diciembre de 2026).}
+	\label{tab:presupuesto_temporal}
+	\begin{tabular}{p{3.9cm}c c c r r r r r r r c}
+		\toprule
+		\textbf{Actividad} & \textbf{Dur.} & \textbf{Holg.} & \textbf{Horas} & \textbf{Tesistas} & \textbf{Co-guía} & \textbf{Equipos} & \textbf{Otros} & \textbf{Piloto} & \textbf{Imprev.} & \textbf{Total} & \textbf{Crítica} \\
+		\midrule
+		1.1 Identificación de req. & 3 sem. & 0 & 120 & \$996.240 & \$29.919 & \$13.462 & \$15.924 & \$0 & \$105.555 & \$1.161.100 & Sí \\
+		1.2 Criterios de evaluación & 2 sem. & 4 & 40 & \$332.080 & \$9.973 & \$4.487 & \$5.308 & \$0 & \$35.185 & \$387.033 & No \\
+		2.1 Arquitectura y flujo & 3 sem. & 0 & 80 & \$664.160 & \$19.946 & \$8.974 & \$10.616 & \$0 & \$70.370 & \$774.066 & Sí \\
+		2.2 Interacción y reglas & 3 sem. & 3 & 60 & \$498.120 & \$14.960 & \$6.731 & \$7.962 & \$0 & \$52.777 & \$580.550 & No \\
+		3.1 Modalidad individual & 6 sem. & 0 & 180 & \$1.494.360 & \$44.879 & \$20.192 & \$23.886 & \$0 & \$158.332 & \$1.741.649 & Sí \\
+		3.2 Eval. y retroalimentación & 4 sem. & 0 & 160 & \$1.328.320 & \$39.892 & \$17.949 & \$21.232 & \$0 & \$140.739 & \$1.548.132 & Sí \\
+		4.1 Eval. con estudiantes & 6 sem. & 0 & 240 & \$1.992.480 & \$59.837 & \$26.923 & \$31.849 & \$23.889 & \$213.498 & \$2.348.476 & Sí \\
+		\midrule
+		\textbf{Total} & \textbf{22} & \textbf{Ning.} & \textbf{880} & \textbf{\$7.305.760} & \textbf{\$219.406} & \textbf{\$98.718} & \textbf{\$116.777} & \textbf{\$23.889} & \textbf{\$776.456} & \textbf{\$8.541.006} & \textbf{Ning.} \\
+		\bottomrule
 	\end{tabular}
-	\caption{Presupuesto temporalizado por tareas del ciclo de investigación}
-	\label{tab:presupuesto_investigacion}
-\end{table}\end{landscape}
+\end{table}
+\end{landscape}
+
+Finalmente, la Tabla~\ref{tab:flujo_mensual} distribuye el mismo presupuesto a lo largo de los seis meses calendario que abarca la Carta Gantt de la Figura~\ref{fig:gantt}: noviembre (semanas 1 y 2), diciembre (semanas 3 a 6), enero (semanas 7 a 10), febrero (semanas 11 a 14), marzo (semanas 15 a 19) y abril (semanas 20 a 22). La suma horizontal y vertical coincide exactamente con la inversión total inicial (\$8.541.006 CLP). Se advierte que el calendario supone trabajo continuo durante febrero (semanas 11 a 14) \textbf{[SUPUESTO POR CONFIRMAR: confirmar disponibilidad real del equipo y docentes durante el receso de verano]}.
+
+\begin{table}[hbt]
+	\centering
+	\footnotesize
+	\setlength{\tabcolsep}{3.5pt}
+	\renewcommand{\arraystretch}{1.15}
+	\caption{Distribución mensual del presupuesto de inversión (CLP, noviembre de 2026 a abril de 2027).}
+	\label{tab:flujo_mensual}
+	\begin{tabular}{p{3.9cm}r r r r r r r}
+		\toprule
+		\textbf{Actividad} & \textbf{Nov} & \textbf{Dic} & \textbf{Ene} & \textbf{Feb} & \textbf{Mar} & \textbf{Abr} & \textbf{Total} \\
+		\midrule
+		1.1 Identificación de req. & \$774.067 & \$387.033 & \$0 & \$0 & \$0 & \$0 & \$1.161.100 \\
+		1.2 Criterios de evaluación & \$0 & \$387.033 & \$0 & \$0 & \$0 & \$0 & \$387.033 \\
+		2.1 Arquitectura y flujo & \$0 & \$774.066 & \$0 & \$0 & \$0 & \$0 & \$774.066 \\
+		2.2 Interacción y reglas & \$0 & \$0 & \$580.550 & \$0 & \$0 & \$0 & \$580.550 \\
+		3.1 Modalidad individual & \$0 & \$0 & \$967.583 & \$774.066 & \$0 & \$0 & \$1.741.649 \\
+		3.2 Eval. y retroalimentación & \$0 & \$0 & \$0 & \$774.066 & \$774.066 & \$0 & \$1.548.132 \\
+		4.1 Eval. con estudiantes & \$0 & \$0 & \$0 & \$0 & \$1.174.238 & \$1.174.238 & \$2.348.476 \\
+		\midrule
+		\textbf{Total mensual} & \textbf{\$774.067} & \textbf{\$1.548.132} & \textbf{\$1.548.133} & \textbf{\$1.548.132} & \textbf{\$1.948.304} & \textbf{\$1.174.238} & \textbf{\$8.541.006} \\
+		\bottomrule
+	\end{tabular}
+\end{table}
+
+Como se observa en la Tabla~\ref{tab:flujo_mensual}, marzo concentra el mayor gasto mensual (\$1.948.304 CLP, 22,8\,\% del total) por el cierre de la implementación de la evaluación y retroalimentación (actividad 3.2) y el inicio del piloto con estudiantes (actividad 4.1), que incorpora los costos variables de las APIs. En conjunto, las actividades de la ruta crítica concentran el 88,7\,\% del presupuesto de inversión (\$7.573.423 CLP), lo que confirma la importancia del seguimiento periódico junto al profesor guía y la profesora co-guía para evitar desviaciones de plazo y costo.

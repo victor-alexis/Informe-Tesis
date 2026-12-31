@@ -50,47 +50,59 @@
 \contentsline {section}{\numberline {4.6}Modelamiento de Datos}{46}{section.4.6}%
 \contentsline {chapter}{\numberline {5}Análisis Económico y Presupuestario}{54}{chapter.5}%
 \contentsline {section}{\numberline {5.1}Naturaleza del Proyecto y Enfoque Económico}{54}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Presupuesto Detallado de la Investigación}{55}{section.5.2}%
-\contentsline {subsection}{\numberline {5.2.1}Costos de Personal y Horas de Investigación}{55}{subsection.5.2.1}%
-\contentsline {subsection}{\numberline {5.2.2}Infraestructura, Equipamiento y Recursos Computacionales}{55}{subsection.5.2.2}%
-\contentsline {subsection}{\numberline {5.2.3}Costos de Difusión Científica y Propiedad Intelectual}{55}{subsection.5.2.3}%
-\contentsline {section}{\numberline {5.3}Análisis de Costo-Efectividad y Fuentes de Financiamiento}{56}{section.5.3}%
-\contentsline {subsection}{\numberline {5.3.1}Indicadores de Costo-Efectividad Académica}{56}{subsection.5.3.1}%
-\contentsline {subsection}{\numberline {5.3.2}Identificación de Fondos y Sostenibilidad}{56}{subsection.5.3.2}%
-\contentsline {section}{\numberline {5.4}Presupuestación Temporal del Camino Crítico (CPM/Gantt)}{56}{section.5.4}%
-\contentsline {chapter}{\numberline {6}Desarrollo e Implementación de la Solución}{60}{chapter.6}%
-\contentsline {section}{\numberline {6.1}Selección de Herramientas, Materiales o Lenguajes}{60}{section.6.1}%
-\contentsline {subsection}{\numberline {6.1.1}Propiedades Técnicas y Justificación}{60}{subsection.6.1.1}%
-\contentsline {subsection}{\numberline {6.1.2}Ventajas y Desventajas Comparativas}{61}{subsection.6.1.2}%
-\contentsline {section}{\numberline {6.2}Arquitectura y Diseño Detallado de la Solución}{61}{section.6.2}%
-\contentsline {section}{\numberline {6.3}Construcción e Integración de Componentes}{61}{section.6.3}%
-\contentsline {chapter}{\numberline {7}Aseguramiento de la Calidad y Validación}{62}{chapter.7}%
-\contentsline {section}{\numberline {7.1}Aseguramiento de la Calidad (QA) (\textcolor [RGB]{202,54,37}{Opcional})}{62}{section.7.1}%
-\contentsline {subsection}{\numberline {7.1.1}Modelo o Estándar de Calidad}{62}{subsection.7.1.1}%
-\contentsline {subsection}{\numberline {7.1.2}Técnica y Plan de Implementación}{62}{subsection.7.1.2}%
-\contentsline {section}{\numberline {7.2}Proceso de Prueba y Ensayos de Verificación (\textcolor [RGB]{202,54,37}{Opcional})}{63}{section.7.2}%
-\contentsline {subsection}{\numberline {7.2.1}Criterios y Enfoques de Prueba}{63}{subsection.7.2.1}%
-\contentsline {section}{\numberline {7.3}Niveles de Prueba y Ensayos Sistemáticos}{63}{section.7.3}%
-\contentsline {subsection}{\numberline {7.3.1}Pruebas Unitarias o Ensayos de Componentes}{63}{subsection.7.3.1}%
-\contentsline {subsection}{\numberline {7.3.2}Pruebas de Integración}{63}{subsection.7.3.2}%
-\contentsline {subsection}{\numberline {7.3.3}Pruebas de Sistema, Rendimiento y Resistencia}{63}{subsection.7.3.3}%
-\contentsline {subsection}{\numberline {7.3.4}Pruebas de Aceptación y Validación por el Usuario}{64}{subsection.7.3.4}%
-\contentsline {chapter}{\numberline {8}Conclusiones}{65}{chapter.8}%
-\contentsline {section}{\numberline {8.1}Principales Aportes de la Ingeniería}{65}{section.8.1}%
-\contentsline {section}{\numberline {8.2}Contraste de Resultados y Cumplimiento de Objetivos}{65}{section.8.2}%
-\contentsline {section}{\numberline {8.3}Limitaciones y Trabajos Futuros}{66}{section.8.3}%
-\contentsline {chapter}{\numberline {A}Definiciones, Acrónimos y Abreviaturas}{72}{appendix.A}%
-\contentsline {section}{\numberline {A.1}Definiciones}{72}{appendix.A.1}%
-\contentsline {section}{\numberline {A.2}Acrónimos y Abreviaturas}{72}{appendix.A.2}%
-\contentsline {chapter}{\numberline {B}Material Complementario y Configuraciones}{73}{appendix.B}%
-\contentsline {section}{\numberline {B.1}Convenciones del diccionario}{73}{appendix.B.1}%
-\contentsline {section}{\numberline {B.2}Módulo 1: Usuarios y gestión académica}{74}{appendix.B.2}%
-\contentsline {section}{\numberline {B.3}Módulo 2: Casos clínicos y su contenido}{76}{appendix.B.3}%
-\contentsline {section}{\numberline {B.4}Módulo 3: Práctica del estudiante}{80}{appendix.B.4}%
-\contentsline {chapter}{\numberline {C}Ejemplos de Usos de \LaTeX }{81}{appendix.C}%
-\contentsline {section}{\numberline {C.1}Códigos de Programación}{81}{appendix.C.1}%
-\contentsline {section}{\numberline {C.2}Entornos}{85}{appendix.C.2}%
-\contentsline {section}{\numberline {C.3}Tablas}{87}{appendix.C.3}%
-\contentsline {section}{\numberline {C.4}Formulas Matemáticas}{88}{appendix.C.4}%
-\contentsline {section}{\numberline {C.5}Items, Descripciones y Enumeraciones}{88}{appendix.C.5}%
-\contentsline {section}{\numberline {C.6}Figuras}{89}{appendix.C.6}%
+\contentsline {section}{\numberline {5.2}Estudio de Mercado Acotado}{55}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Usuarios Potenciales}{56}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Alternativas Existentes y Precios de Referencia}{56}{subsection.5.2.2}%
+\contentsline {section}{\numberline {5.3}Costos de Inversión (Año 0)}{57}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Horas de los Tesistas}{57}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Asesoría de la Co-guía y Profesor Guía}{58}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.3.3}Depreciación de Equipos}{58}{subsection.5.3.3}%
+\contentsline {subsection}{\numberline {5.3.4}Otros Costos Directos, Piloto e Imprevistos}{58}{subsection.5.3.4}%
+\contentsline {subsection}{\numberline {5.3.5}Resumen de la Inversión Inicial}{59}{subsection.5.3.5}%
+\contentsline {section}{\numberline {5.4}Costos de Operación (Años 1 a 3)}{59}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}Supuestos de Consumo}{60}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}Comparación entre Planes Gratuitos y Pagados}{60}{subsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.4.3}Comparación de APIs de Voz y Modelo de Lenguaje}{61}{subsection.5.4.3}%
+\contentsline {subsection}{\numberline {5.4.4}Costo Anual de Operación por Escenario}{62}{subsection.5.4.4}%
+\contentsline {section}{\numberline {5.5}Evaluación Económica}{62}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Hipótesis de Beneficios e Ingresos}{62}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}Flujo de Caja por Escenario}{63}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}Indicadores Financieros y Sensibilidad}{64}{subsection.5.5.3}%
+\contentsline {section}{\numberline {5.6}Financiamiento y Sostenibilidad}{65}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Presupuesto Temporalizado y Grafo CPM}{66}{section.5.7}%
+\contentsline {chapter}{\numberline {6}Desarrollo e Implementación de la Solución}{71}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Selección de Herramientas, Materiales o Lenguajes}{71}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Propiedades Técnicas y Justificación}{71}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Ventajas y Desventajas Comparativas}{72}{subsection.6.1.2}%
+\contentsline {section}{\numberline {6.2}Arquitectura y Diseño Detallado de la Solución}{72}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Construcción e Integración de Componentes}{72}{section.6.3}%
+\contentsline {chapter}{\numberline {7}Aseguramiento de la Calidad y Validación}{73}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Aseguramiento de la Calidad (QA) (\textcolor [RGB]{202,54,37}{Opcional})}{73}{section.7.1}%
+\contentsline {subsection}{\numberline {7.1.1}Modelo o Estándar de Calidad}{73}{subsection.7.1.1}%
+\contentsline {subsection}{\numberline {7.1.2}Técnica y Plan de Implementación}{73}{subsection.7.1.2}%
+\contentsline {section}{\numberline {7.2}Proceso de Prueba y Ensayos de Verificación (\textcolor [RGB]{202,54,37}{Opcional})}{74}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Criterios y Enfoques de Prueba}{74}{subsection.7.2.1}%
+\contentsline {section}{\numberline {7.3}Niveles de Prueba y Ensayos Sistemáticos}{74}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Pruebas Unitarias o Ensayos de Componentes}{74}{subsection.7.3.1}%
+\contentsline {subsection}{\numberline {7.3.2}Pruebas de Integración}{74}{subsection.7.3.2}%
+\contentsline {subsection}{\numberline {7.3.3}Pruebas de Sistema, Rendimiento y Resistencia}{74}{subsection.7.3.3}%
+\contentsline {subsection}{\numberline {7.3.4}Pruebas de Aceptación y Validación por el Usuario}{75}{subsection.7.3.4}%
+\contentsline {chapter}{\numberline {8}Conclusiones}{76}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Principales Aportes de la Ingeniería}{76}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Contraste de Resultados y Cumplimiento de Objetivos}{76}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Limitaciones y Trabajos Futuros}{77}{section.8.3}%
+\contentsline {chapter}{\numberline {A}Definiciones, Acrónimos y Abreviaturas}{85}{appendix.Alph1}%
+\contentsline {section}{\numberline {A.1}Definiciones}{85}{section.Alph1.1}%
+\contentsline {section}{\numberline {A.2}Acrónimos y Abreviaturas}{85}{section.Alph1.2}%
+\contentsline {chapter}{\numberline {B}Material Complementario y Configuraciones}{86}{appendix.Alph2}%
+\contentsline {section}{\numberline {B.1}Convenciones del diccionario}{86}{section.Alph2.1}%
+\contentsline {section}{\numberline {B.2}Módulo 1: Usuarios y gestión académica}{87}{section.Alph2.2}%
+\contentsline {section}{\numberline {B.3}Módulo 2: Casos clínicos y su contenido}{89}{section.Alph2.3}%
+\contentsline {section}{\numberline {B.4}Módulo 3: Práctica del estudiante}{93}{section.Alph2.4}%
+\contentsline {chapter}{\numberline {C}Ejemplos de Usos de \LaTeX }{94}{appendix.Alph3}%
+\contentsline {section}{\numberline {C.1}Códigos de Programación}{94}{section.Alph3.1}%
+\contentsline {section}{\numberline {C.2}Entornos}{98}{section.Alph3.2}%
+\contentsline {section}{\numberline {C.3}Tablas}{100}{section.Alph3.3}%
+\contentsline {section}{\numberline {C.4}Formulas Matemáticas}{101}{section.Alph3.4}%
+\contentsline {section}{\numberline {C.5}Items, Descripciones y Enumeraciones}{101}{section.Alph3.5}%
+\contentsline {section}{\numberline {C.6}Figuras}{102}{section.Alph3.6}%
